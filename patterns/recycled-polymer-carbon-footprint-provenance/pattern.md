@@ -36,7 +36,7 @@ The integrated operation carries the asserted input/output and inventory boundar
 
 Each of the **six top-level recycling subprocesses** has an inventory document and a sourced electricity datum. The extrusion and melt-filtration inventory describes the integrated operation as a whole. Constituent-level inventory is unspecified. Washing illustrates additional quantities of 450 L water, 1.5 kg detergent and 430 L wastewater alongside 18 kWh electricity. The life cycle inventory analysis (`MATSUS_0000066`) compiles six inventory records and the batch weighing record into an inventory document.
 
-![Washing measurement datum](diagrams/bb-pmdco-measurement-datum.svg)
+![Washing electricity measurement datum — P2 local profile](diagrams/p2-sourced-measurement-datum.svg)
 
 ![Washing scalar quantity value](diagrams/bb-pmdco-value-specification.svg)
 

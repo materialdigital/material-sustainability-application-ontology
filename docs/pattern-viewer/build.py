@@ -170,11 +170,11 @@ def schematic(path, title, topics, aspect):
 </section>'''
 
 
-def semantic(topics):
+def semantic(topics, initial_topic=''):
     options = '<option value="">All assertions</option>' + ''.join(
         f'<option value="{html.escape(key)}">{html.escape(key)}</option>' for key in topics)
-    return f'''<section id="semantic" class="card semantic">
-<h2>Semantic graph</h2>
+    return f'''<section class="card semantic" data-initial-topic="{html.escape(initial_topic, quote=True)}">
+<h3>Corresponding source-RDF graph</h3>
 <div class="controls" role="group" aria-label="Semantic graph controls">
 <label>View <select class="hierarchy"><option value="pattern">Pattern Only</option>
 <option value="direct">Direct Parents</option><option value="full">Full Hierarchy</option></select></label>
@@ -219,27 +219,49 @@ def build_pattern(key, config, ontology, output):
     asserted = to_canonical_graph(parse(source / 'shape-data.ttl'))
     data = serialize(asserted, ontology, config.get('topics', {}))
     (dest / 'graph.json').write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
-    figures = []
+    figures = {}
     topic_map = config.get('figures', {})
     for svg in sorted((source / 'diagrams').glob('*.svg')):
         document = ET.parse(svg).getroot()
         title = document.findtext('{http://www.w3.org/2000/svg}title') or svg.stem
         _, _, width, height = map(float, document.attrib['viewBox'].replace(',', ' ').split())
         topics = topic_map.get(svg.name, [])
-        figures.append(schematic('diagrams/' + svg.name, title, [topics] if isinstance(topics, str) else topics,
-                                  width / height))
-    layout = 'integrated' if 'topics' in config else 'paired'
+        if isinstance(topics, str):
+            topics = [topics]
+        figures[svg.name] = (schematic('diagrams/' + svg.name, title, topics,
+                                      width / height), topics)
+    integrated = 'topics' in config
     raw = (source / 'pattern.md').read_text(encoding='utf-8')
     raw = re.sub(r'^# .*\n', '', raw, count=1)
-    raw = re.sub(r'^!\[[^\]]*\]\(diagrams/[^)]+\)\s*$', '', raw, flags=re.M)
+    if integrated:
+        # Keep figures in the sections where the documentation explains them.
+        # Every local semantic panel starts at the corresponding focus topic.
+        def inline_pair(match):
+            filename = match.group(1)
+            if filename not in figures:
+                raise ValueError(f'Unlisted figure: {filename}')
+            conceptual, _focus = figures[filename]
+            return '\n<div class="pattern-pair">\n' + conceptual + '</div>\n'
+        raw = re.sub(r'^!\[[^\]]*\]\(diagrams/([^\)]+)\)\s*$',
+                     inline_pair, raw, flags=re.M)
+    else:
+        raw = re.sub(r'^!\[[^\]]*\]\(diagrams/[^)]+\)\s*$', '', raw, flags=re.M)
     raw = re.sub(r'\]\(\.\./([^/]+)/pattern\.md\)', r'](../\1/index.html)', raw)
     guidance = markdown.markdown(raw, extensions=['fenced_code', 'tables', 'toc'])
     links = '<a href="shape-data.ttl">Source Turtle</a> · <a href="shape.ttl">SHACL profile</a>'
     if (source / 'validation').is_dir():
         links += ' · <a href="#reproducible-validation">Validation instructions</a>'
-    body = (f'<nav class="sources" aria-label="Pattern sources">{links}</nav>'
-            f'<div class="{layout}"><div class="figures">{"".join(figures)}</div>'
-            f'{semantic(config.get("topics", {}))}</div><article id="guidance">{guidance}</article>')
+    if integrated:
+        # Only one semantic graph per large pattern. JS docks it beneath whichever
+        # conceptual figure is selected, instead of rendering many expensive graphs.
+        body = (f'<nav class="sources" aria-label="Pattern sources">{links}</nav>'
+                f'<article class="integrated-guidance" id="guidance">{guidance}</article>'
+                f'{semantic(config.get("topics", {}))}')
+    else:
+        only_figures = ''.join(item[0] for item in figures.values())
+        body = (f'<nav class="sources" aria-label="Pattern sources">{links}</nav>'
+                f'<div class="paired"><div class="figures">{only_figures}</div>'
+                f'{semantic(config.get("topics", {}))}</div><article id="guidance">{guidance}</article>')
     (dest / 'index.html').write_text(page(config['title'], body, '../../', True), encoding='utf-8')
     print(f'{key}: {data["assertedCount"]} asserted triples, {len(data["edges"])} graph records')
 

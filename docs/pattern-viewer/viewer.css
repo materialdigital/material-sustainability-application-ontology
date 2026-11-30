@@ -37,3 +37,12 @@ article { max-width: 75rem; margin: 2rem auto; overflow-wrap: anywhere; }
 article pre { overflow: auto; background: white; border: 1px solid #ddd; padding: .6rem; }
 article td, article th { padding: .4rem; border-bottom: 1px solid #d9dbea; text-align: left; }
 @media (max-width: 850px) { .paired { grid-template-columns: minmax(0, 1fr); gap: .15rem; } }
+/* Large examples keep diagrams in the relevant text section and dock ONE graph
+   beneath the selected diagram; this avoids multiple full-closure graph instances. */
+.pattern-pair { display: block; margin: 1.2rem 0 1.8rem; }
+.pattern-pair .schematic, .pattern-pair .semantic { width: 100%; }
+.pattern-pair .semantic { margin-top: .7rem; }
+.pattern-pair .graph-host { height: clamp(26rem, 67vh, 53rem); }
+.integrated-guidance { max-width: none; }
+.integrated-guidance > p, .integrated-guidance > ul, .integrated-guidance > ol,
+.integrated-guidance > table { max-width: 75rem; }

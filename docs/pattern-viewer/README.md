@@ -44,6 +44,7 @@ The checker also accepts `--chromium PATH` for an installed Chrome executable an
   including the PMDco 3.1.2 and OBI modules. Definitions and property types come
   from the same closure. Displayed ontology statements are asserted axioms.
   The viewer does not materialize reasoner entailments or treat SHACL as OWL.
+- Integrated pages now keep each conceptual diagram within its documentation section. A single semantic graph docks beneath the selected diagram, with its matching topic activated; switch to All assertions for the complete graph.
 - Integrated pages have topic filters. Each topic exposes the triples touching
   the named example resources selected in [patterns.json](patterns.json).
   Choose **All assertions** for complete coverage. Hierarchy modes cover the

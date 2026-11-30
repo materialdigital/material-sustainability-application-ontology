@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="435" viewBox="0 0 1200 435" role="img" aria-labelledby="title desc">
 <title id="title">Sourced measurement datum for washing electricity</title>
-<desc id="desc">Pattern 2 links a washing electricity datum to a process, a source record and a scalar value.</desc>
+<desc id="desc">P2 local sourced-datum representation. It is not an instantiation of PMDco's closed measurement-datum SHACL profile.</desc>
 <style>
 text{font-family:Arial,Helvetica,sans-serif;fill:#17223a;text-anchor:middle}
 .title{font-size:28px;font-weight:700;text-anchor:start}.name{font-size:19px;font-weight:700}.detail{font-size:16px}.relation{font-size:15px;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round}

@@ -211,6 +211,7 @@ async function semantic(card) {
   const status = card.querySelector('.graph-status');
   const hierarchy = card.querySelector('.hierarchy');
   const topic = card.querySelector('.topic');
+  if (card.dataset.initialTopic) topic.value = card.dataset.initialTopic;
   const inspection = card.querySelector('.inspection');
   const details = card.querySelector('.triple-details');
   const search = card.querySelector('.triple-search');
@@ -267,10 +268,28 @@ async function semantic(card) {
   async function render() {
     const request = ++generation;
     const mode = hierarchy.value;
-    visible = graph.edges.filter(e =>
-      (e.asserted && (!topic.value || e.topics.includes(topic.value))) ||
-      (mode !== 'pattern' && (e.hierarchy === 'direct' || mode === 'full' && e.hierarchy))
-    );
+    const focus = graph.edges.filter(e =>
+      e.asserted && (!topic.value || e.topics.includes(topic.value)));
+    let hierarchyEdges = graph.edges.filter(e =>
+      !e.asserted && mode !== 'pattern' &&
+      (e.hierarchy === 'direct' || (mode === 'full' && e.hierarchy)));
+    if (topic.value) {
+      // Expand hierarchy only from terms in the currently visible ABox excerpt.
+      const reached = new Set(focus.flatMap(e => [e.source, e.target]));
+      let grew = true;
+      while (grew) {
+        grew = false;
+        for (const edge of hierarchyEdges) {
+          if (reached.has(edge.source) && !reached.has(edge.target)) {
+            reached.add(edge.target);
+            grew = true;
+          }
+        }
+      }
+      hierarchyEdges = hierarchyEdges.filter(e =>
+        reached.has(e.source) && reached.has(e.target));
+    }
+    visible = focus.concat(hierarchyEdges);
     const count = visible.filter(e => e.asserted).length;
     const description = count + ' of ' + graph.assertedCount + ' asserted triples · '
       + visible.filter(e => e.hierarchy).length + ' ontology triples';
@@ -309,6 +328,7 @@ async function semantic(card) {
       boxSelectionEnabled: false, userZoomingEnabled: false,
       layout: {name: positions ? 'preset' : 'grid'}
     });
+    host._cyreg = {cy};
     cy.on('tap mouseover', 'node', e => { inspection.textContent = describe(node(e.target.id())); });
     cy.on('tap mouseover', 'edge', e => showEdge(e.target.data()));
     fit();
@@ -322,12 +342,20 @@ async function semantic(card) {
   hierarchy.onchange = topic.onchange = update;
   details.ontoggle = search.oninput = listTriples;
   document.querySelectorAll('[data-topic]').forEach(button => button.onclick = () => {
+    const target = button.closest('.pattern-pair');
+    if (target) target.appendChild(card);
     topic.value = button.dataset.topic;
     hierarchy.value = 'pattern';
     update();
     card.scrollIntoView();
     topic.focus({preventScroll: true});
   });
+  const firstPair = document.querySelector('.integrated-guidance .pattern-pair');
+  if (firstPair) {
+    firstPair.appendChild(card);
+    const firstButton = firstPair.querySelector('[data-topic]');
+    if (firstButton) topic.value = firstButton.dataset.topic;
+  }
   host.onkeydown = e => keyboard(e, zoom, (x, y) => cy?.panBy({x, y}), fit);
   host.addEventListener('wheel', e => {
     if (!cy) return;
@@ -358,7 +386,8 @@ async function semantic(card) {
 }
 
 document.querySelectorAll('.schematic').forEach(schematic);
-const graphCard = document.querySelector('.semantic');
-if (graphCard) semantic(graphCard).catch(error => {
-  graphCard.querySelector('.graph-status').textContent = error.message;
+document.querySelectorAll('.semantic').forEach(graphCard => {
+  semantic(graphCard).catch(error => {
+    graphCard.querySelector('.graph-status').textContent = error.message;
+  });
 });
