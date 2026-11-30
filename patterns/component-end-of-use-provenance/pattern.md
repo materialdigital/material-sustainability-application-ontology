@@ -22,13 +22,13 @@ The **same housing individual** is typed as both `object (BFO_0000030)` and `alu
 
 ## 3. End-of-use assessments and recommendations
 
-Each component is evaluated in a separate **end-of-use disposition assessment**, which outputs a condition result and a recommendation. The housing recommendation identifies a recycling process that is also independently modelled as executed. The gear's potential-reuse recommendation does **not** identify an executed reuse process.
+Each component is evaluated in a separate **end-of-use disposition assessment**, which outputs a finding classified as assessment result information and an end-of-use disposition recommendation. The housing recommendation identifies a recycling process that is also independently modelled as executed. The gear's potential-reuse recommendation does **not** identify an executed reuse process.
 
 ![Component assessments and recommendations](diagrams/03-assessment-pathways.svg)
 
 ## 4. Recycling provenance
 
-The housing and additional **primary aluminium raw material** are inputs to recycling. The model records remelting, an intermediate melt, casting/solidification and a recovered aluminium-alloy ingot. A recycling document is explicitly *about* the housing, recycling process, ingot and operator.
+The housing and additional **primary aluminium raw material** are inputs to recycling. The model records remelting, an intermediate melt, casting/solidification and a recovered aluminium-alloy ingot. The document-provenance panel shows the four asserted `is about (IAO_0000136)` relationships from the recycling record to the housing, recycling process, recovered ingot and operator.
 
 ![Recycling process, inputs, outputs, subprocesses and record](diagrams/04-recycling-provenance.svg)
 
@@ -42,7 +42,7 @@ This gearbox story is an integrated application demonstration, **not** a generic
 
 The [P1 SHACL profile](shape.ttl) illustrates carefully scoped data requirements for complete disposition assessments, recommendations and executed recycling provenance. Its conditions are **application-profile rules**, not additional universal OWL restrictions. In particular, P1's gear-reuse recommendation must remain distinct from an executed reuse process. SHACL is not evidence of scientific validity or execution.
 
-## Appendix — example, reuse and validation
+## Reproducible validation
 
 - **Example ABox:** [`shape-data.ttl`](shape-data.ttl) — 98 asserted triples in a synthetic scenario; component identity is preserved across disassembly, sorting and assessment.
 - **Executable checks:** [eight competency questions and two structural checks](validation/queries/); [runner](validation/run_queries.py) and [expected answers](validation/expected_rows.json). From this directory run `python validation/run_queries.py`.

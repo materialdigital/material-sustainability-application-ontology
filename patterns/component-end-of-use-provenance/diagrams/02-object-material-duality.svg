@@ -5,12 +5,12 @@
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#34495e"/></marker>
     <marker id="calloutArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7f8c8d"/></marker>
     <style>
-      text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#17212b}.title{font-size:29px;font-weight:700}.subtitle{font-size:16px;fill:#506070}.section{font-size:18px;font-weight:700}.name{font-size:17px;font-weight:700}.type{font-size:13.5px;fill:#405466}.note{font-size:13.5px;fill:#46525e}.material{fill:#e8f2fb;stroke:#2d6f9f}.quality{fill:#e8f6ed;stroke:#3b8b5a}.site{fill:#fdebea;stroke:#b64e49}.role{fill:#fff8d8;stroke:#aa8a20}.annotation{fill:#f7f8f8;stroke:#7f8c8d;stroke-dasharray:7 5}.node{stroke-width:2}.edge{fill:none;stroke:#34495e;stroke-width:2.2;marker-end:url(#arrow)}.callout{fill:none;stroke:#7f8c8d;stroke-width:1.8;stroke-dasharray:7 5;marker-end:url(#calloutArrow)}.edgeLabel{font-size:13.5px;font-weight:600;fill:#283747;paint-order:stroke;stroke:white;stroke-width:5px;stroke-linejoin:round}.badge{font-size:11.5px;font-weight:700}.legend{font-size:13px;fill:#334455}
+      text{font-family:Inter,Segoe UI,Arial,sans-serif;fill:#17212b}.title{font-size:29px;font-weight:700}.subtitle{font-size:16px;fill:#506070}.section{font-size:18px;font-weight:700}.name{font-size:17px;font-weight:700}.type{font-size:13.5px;fill:#405466}.note{font-size:13.5px;fill:#46525e}.material{fill:#dff2ff;stroke:#0284c7}.quality{fill:#eef8ff;stroke:#70beec}.site{fill:#eef8ff;stroke:#70beec}.role{fill:#eef8ff;stroke:#70beec}.annotation{fill:#f7f8f8;stroke:#7f8c8d;stroke-dasharray:7 5}.node{stroke-width:2}.edge{fill:none;stroke:#34495e;stroke-width:2.2;marker-end:url(#arrow)}.callout{fill:none;stroke:#7f8c8d;stroke-width:1.8;stroke-dasharray:7 5;marker-end:url(#calloutArrow)}.edgeLabel{font-size:13.5px;font-weight:600;fill:#283747;paint-order:stroke;stroke:white;stroke-width:5px;stroke-linejoin:round}.badge{font-size:11.5px;font-weight:700}.legend{font-size:13px;fill:#334455}
     </style>
   </defs>
   <rect width="1420" height="840" fill="#ffffff"/>
-  <text class="title" x="48" y="48">Object–material duality and damage</text>
-  <text class="subtitle" x="48" y="76">All solid arrows and listed rdf:type assertions occur in shape-data.ttl. Classification boxes identify the asserted types of one ABox individual.</text>
+  <text class="title" x="48" y="48">Gearbox object and material identity</text>
+
 
   <g id="gearbox">
     <rect class="node material" x="70" y="310" width="230" height="90" rx="12"/>
@@ -24,9 +24,9 @@
     <text class="name" x="452" y="201">Damaged gearbox housing</text>
     <text class="type" x="452" y="226">ex:housing — one physical individual</text>
     <line x1="452" y1="240" x2="738" y2="240" stroke="#a9c8df"/>
-    <text class="badge" x="452" y="262" fill="#1f5e8b">ASSERTED TYPE 1</text>
+    <text class="badge" x="452" y="262" fill="#1f5e8b">ASSERTED TYPE</text>
     <text class="type" x="452" y="282">object (BFO_0000030)</text>
-    <text class="badge" x="602" y="262" fill="#1f5e8b">ASSERTED TYPE 2</text>
+    <text class="badge" x="602" y="262" fill="#1f5e8b">ASSERTED TYPE</text>
     <text class="type" x="602" y="282">aluminium alloy</text>
     <text class="type" x="602" y="302">(PMD_0020186)</text>
   </g>
@@ -62,11 +62,11 @@
   </g>
 
   <path class="edge" d="M300 335 C345 300 382 270 430 250"/>
-  <text class="edgeLabel" x="320" y="287">has part (BFO_0000051)</text>
+  <text class="edgeLabel" x="320" y="266">has part<tspan x="320" dy="17">(BFO_0000051)</tspan></text>
   <path class="edge" d="M300 380 C350 430 382 525 430 555"/>
-  <text class="edgeLabel" x="315" y="475">has part (BFO_0000051)</text>
+  <text class="edgeLabel" x="316" y="457">has part<tspan x="316" dy="17">(BFO_0000051)</tspan></text>
   <path class="edge" d="M760 210 C820 174 855 155 920 155"/>
-  <text class="edgeLabel" x="778" y="165">has quality (RO_0000086)</text>
+  <text class="edgeLabel" x="784" y="144">has quality<tspan x="784" dy="17">(RO_0000086)</tspan></text>
   <path class="edge" d="M760 273 C825 294 858 330 920 330"/>
   <text class="edgeLabel" x="770" y="305">location of (RO_0001015)</text>
   <path class="edge" d="M1085 384 L1085 465"/>

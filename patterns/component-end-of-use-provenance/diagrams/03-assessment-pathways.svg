@@ -11,8 +11,8 @@
       .type{font-size:13.5px;fill:#405466}.note{font-size:14px;fill:#46525e}
       .edgeLabel{font-size:14px;font-weight:600;fill:#283747;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
       .legend{font-size:13px;fill:#334455}.badge{font-size:12px;font-weight:700}
-      .material{fill:#e8f2fb;stroke:#2d6f9f}.process{fill:#fff1d8;stroke:#b66a17}
-      .info{fill:#f2eafa;stroke:#76539c}.site{fill:#fdebea;stroke:#b64e49}
+      .material{fill:#dff2ff;stroke:#0284c7}.process{fill:#ffeac9;stroke:#e77c00}
+      .info{fill:#f3e6fc;stroke:#870CFB}.site{fill:#eef8ff;stroke:#70beec}
       .annotation{fill:#f7f8f8;stroke:#7f8c8d;stroke-dasharray:7 5}
       .node{stroke-width:2}.edge{fill:none;stroke:#34495e;stroke-width:2.2;marker-end:url(#arrow)}
       .callout{fill:none;stroke:#7f8c8d;stroke-width:2;stroke-dasharray:8 6;marker-end:url(#arrowNote)}
@@ -20,7 +20,7 @@
   </defs>
   <rect width="1360" height="1240" fill="#fff"/>
   <text class="title" x="42" y="45">End-of-use assessments and recommendations</text>
-  <text class="subtitle" x="42" y="73">Each solid row follows asserted RDF subject &#8594; predicate &#8594; object direction. Repeated cards denote the same ABox individuals.</text>
+
 
   <rect x="35" y="96" width="1290" height="680" rx="18" fill="#fbfafc" stroke="#ded8e8"/>
   <text class="panelTitle" x="58" y="130">Housing pathway &#8212; recommendation plus independently asserted recycling</text>
@@ -47,7 +47,7 @@
   </g>
   <g id="h2-result">
     <rect class="node info" x="530" y="255" width="300" height="62" rx="11"/>
-    <text class="name" x="548" y="280">Housing condition result</text>
+    <text class="name" x="548" y="280">Housing assessment finding</text>
     <text class="type" x="548" y="302">ex:housingConditionResult</text>
   </g>
   <g id="h2-housing">
@@ -64,7 +64,7 @@
 
   <g id="h3-result">
     <rect class="node info" x="55" y="335" width="300" height="62" rx="11"/>
-    <text class="name" x="73" y="360">Housing condition result</text>
+    <text class="name" x="73" y="360">Housing assessment finding</text>
     <text class="type" x="73" y="382">ex:housingConditionResult</text>
   </g>
   <g id="h3-crack">
@@ -169,7 +169,7 @@
   </g>
   <g id="g2-result">
     <rect class="node info" x="530" y="960" width="300" height="62" rx="11"/>
-    <text class="name" x="548" y="985">Gear condition result</text>
+    <text class="name" x="548" y="985">Gear assessment finding</text>
     <text class="type" x="548" y="1007">ex:gearConditionResult</text>
   </g>
   <g id="g2-gear">

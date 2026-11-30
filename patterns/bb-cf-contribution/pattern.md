@@ -1,10 +1,11 @@
-# Building block: Qualitative upstream carbon-footprint contribution
+# Carbon-footprint contribution relationships
 
-**Scope:** Two CF result-information individuals are connected via Mat.Sus `contributes to (MATSUS_0000077)` to a downstream CF result-information individual. It is a relationship between represented assessment results.
+[contributes to (MATSUS_0000077)](https://w3id.org/pmd/matsus/MATSUS_0000077) connects assessment result information to other assessment result information whose represented result it contributes to. Both endpoints in this application profile are **carbon footprint results** (`MATSUS_0000076`).
 
-![Qualitative upstream CF contributions](diagrams/bb-matsus-upstream-cf-contribution.svg)
+![Carbon-footprint contribution relationships](diagrams/bb-matsus-upstream-cf-contribution.svg)
 
-- [Example ABox](shape-data.ttl)
-- [SHACL data profile](shape.ttl)
-- **Not supported by this relation:** arithmetic sum, transitive contribution, exhaustive system coverage, methodological comparability, allocation, units conversion or absence of double counting.
-- **Reuse decision:** Use this building block for provenance only. Add a separate calculation/validation profile where numerical reproducibility is actually required.
+Read the two generic upstream results in the minimal Turtle as the recycled-pellet result and the virgin-resin supply result, with the bottle result downstream. These example names illustrate the three corresponding roles. The [recycled-polymer pattern](../recycled-polymer-carbon-footprint-provenance/pattern.md) asserts the concrete counterpart. Arithmetic, allocation, scope completeness, methodological comparability and transitive contribution require separate evidence.
+
+The relation is most useful as an **extension to [carbon-footprint result and value representation](../bb-cf-result-provenance/pattern.md)**. This page retains the existing example, profile and identifiers so the link can be tested and reused independently.
+
+[Example Turtle](shape-data.ttl) · [SHACL profile](shape.ttl)
