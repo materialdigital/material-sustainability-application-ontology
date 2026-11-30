@@ -1,12 +1,16 @@
-# Building block: End-of-use disposition assessment and recommendation
+# End-of-use disposition assessment and recommendation
 
-**Scope:** A minimal Mat.Sus application profile for evaluating a material entity, recording a finding and issuing a recommendation. Unlike integrated P1, this block has no disassembly or executed recycling.
+This building block describes a used component evaluated by an **end of use disposition assessment** (`MATSUS_0000062`). Its two outputs are a finding typed as **assessment result information** (`MATSUS_0000055`) and an **end of use disposition recommendation** (`MATSUS_0000063`). “Condition finding” describes the content of this example. The asserted finding uses the generic result class.
 
-The assessment `MATSUS_0000062` `evaluates (MATSUS_0000060)` the component and has specified output (`OBI_0000299`) of result information. The recommendation `MATSUS_0000063` can use `recommends (MATSUS_0000064)` when a genuine management-process occurrence is separately represented. The minimal example omits the link and deliberately **does not invent an unexecuted process individual** merely from an intended pathway.
+![End-of-use disposition assessment and recommendation](diagrams/bb-matsus-end-of-use-assessment.svg)
 
-![Minimal assessment and recommendation](diagrams/bb-matsus-end-of-use-assessment.svg)
+| Relation | Use in the example |
+| --- | --- |
+| [evaluates (MATSUS_0000060)](https://w3id.org/pmd/matsus/MATSUS_0000060) | The assessment evaluates the used component. |
+| [has specified output (OBI_0000299)](http://purl.obolibrary.org/obo/OBI_0000299) | The assessment produces the finding and recommendation information. |
+| [is about (IAO_0000136)](http://purl.obolibrary.org/obo/IAO_0000136) | Both information entities are about the same component. |
+| [recommends (MATSUS_0000064)](https://w3id.org/pmd/matsus/MATSUS_0000064) | An optional relationship to a represented end-of-use management process. The minimal example omits the relationship. |
 
-- [Example ABox](shape-data.ttl)
-- [SHACL data profile](shape.ttl)
-- **Reuse:** This shape defines a *complete record profile*, not universal OWL necessities. As a data-profile decision, it requires explicit `evaluates` even though equivalent OWL entailments need not be explicitly asserted in every dataset.
-- **Modelling decision:** A recommendation does not equal authorization or execution. Do not create a BFO process occurrence merely to represent a possible, unexecuted pathway; use suitable information representations instead. Avoid a global SHACL requirement for `recommends` when no process occurrence is justified.
+The recommendation identifies a suitable course of action. Evidence of execution must come from a separately modelled process occurrence, as illustrated for the housing in the [gearbox pattern](../component-end-of-use-provenance/pattern.md).
+
+[Example Turtle](shape-data.ttl) · [SHACL profile](shape.ttl)

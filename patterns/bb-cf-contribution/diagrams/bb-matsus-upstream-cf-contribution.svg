@@ -1,22 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img">
-<title>Mat.Sus building block · qualitative CF contribution</title><desc>MATSUS_0000077 relates result information; NOT arithmetic aggregation</desc>
-<style>text{font-family:Arial,Helvetica,sans-serif;fill:#1e293b} .title{font-size:27px;font-weight:700}.subtitle{font-size:16px;fill:#475569}.head{font-size:19px;font-weight:700}.small{font-size:15px;fill:#334155}.fine{font-size:14px;fill:#64748b}.pmdbox{fill:#e0f2fe;stroke:#0284c7;stroke-width:2}.matbox{fill:#f3e8ff;stroke:#870cfb;stroke-width:2}.process{fill:#fff3cf;stroke:#d97706;stroke-width:2}.note{fill:#f8fafc;stroke:#94a3b8;stroke-width:1.5}.edge{stroke:#475569;stroke-width:2.3;fill:none;marker-end:url(#arr)}.dashed{stroke-dasharray:8 6}.legend{font-size:13px;fill:#64748b}</style>
-<defs><marker id="arr" markerWidth="11" markerHeight="8" refX="10" refY="4" orient="auto"><polygon points="0,0 11,4 0,8" fill="#475569"/></marker></defs>
-<rect width="100%" height="100%" fill="#ffffff"/>
-<text class="title" x="32" y="47">Mat.Sus building block · qualitative CF contribution</text>
-<text class="subtitle" x="32" y="78">MATSUS_0000077 relates result information; NOT arithmetic aggregation</text>
-<rect x="70" y="140" rx="12" width="300" height="86" class="matbox"/>
-<text x="220.0" y="177.5" text-anchor="middle" font-size="16" font-weight="700">Upstream CF result A</text>
-<text x="220.0" y="200.5" text-anchor="middle" font-size="16" font-weight="400">MATSUS_0000076</text>
-<rect x="70" y="252" rx="12" width="300" height="86" class="matbox"/>
-<text x="220.0" y="289.5" text-anchor="middle" font-size="16" font-weight="700">Upstream CF result B</text>
-<text x="220.0" y="312.5" text-anchor="middle" font-size="16" font-weight="400">MATSUS_0000076</text>
-<rect x="805" y="180" rx="12" width="310" height="100" class="matbox"/>
-<text x="960.0" y="224.5" text-anchor="middle" font-size="16" font-weight="700">Downstream CF result</text>
-<text x="960.0" y="247.5" text-anchor="middle" font-size="16" font-weight="400">MATSUS_0000076</text>
-<path d="M 370 183 L 805 224" class="edge"/>
-<text x="587.5" y="196.5" text-anchor="middle" class="fine">contributes to</text>
-<path d="M 370 294 L 805 241" class="edge"/>
-<text x="587.5" y="260.5" text-anchor="middle" class="fine">contributes to</text>
-<text class="fine" x="32" y="350">No implied addition, transitivity, completeness, source comparability, allocation or double-counting check.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Carbon-footprint contribution relationships</title>
+<desc id="desc">Each arrow represents a qualitative relation between two carbon footprint results.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17223a;text-anchor:middle}
+.title{font-size:28px;font-weight:700;text-anchor:start}.name{font-size:19px;font-weight:700}.detail{font-size:16px}.relation{font-size:15px;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round}
+.material{fill:#dff2ff;stroke:#0284c7}.aux{fill:#eef8ff;stroke:#70beec}.process{fill:#ffeac9;stroke:#e77c00}.info{fill:#f3e6fc;stroke:#870CFB}
+.edge{stroke:#354A60;stroke-width:2;fill:none;marker-end:url(#arrow)}.optional{stroke-dasharray:6 5}
+</style>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#354A60"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text class="title" x="30" y="49">Carbon-footprint contribution relationships</text>
+<rect x="66" y="90" width="365" height="84" rx="12" class="info" stroke-width="2"/>
+<text x="248.5" y="127" class="name">Recycled pellet result · upstream A</text>
+<text x="248.5" y="149" class="detail">carbon footprint result (MATSUS_0000076)</text>
+<rect x="66" y="204" width="365" height="84" rx="12" class="info" stroke-width="2"/>
+<text x="248.5" y="241" class="name">Virgin resin result · upstream B</text>
+<text x="248.5" y="263" class="detail">carbon footprint result (MATSUS_0000076)</text>
+<rect x="797" y="147" width="365" height="84" rx="12" class="info" stroke-width="2"/>
+<text x="979.5" y="184" class="name">Bottle result · downstream</text>
+<text x="979.5" y="206" class="detail">carbon footprint result (MATSUS_0000076)</text>
+<path class="edge" d="M431 134L797 173"/>
+<text x="610" y="135" class="relation">contributes to<tspan x="610" dy="18">(MATSUS_0000077)</tspan></text>
+<path class="edge" d="M431 246L797 205"/>
+<text x="610" y="224" class="relation">contributes to<tspan x="610" dy="18">(MATSUS_0000077)</tspan></text>
 </svg>

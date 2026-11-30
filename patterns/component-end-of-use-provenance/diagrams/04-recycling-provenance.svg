@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="975" viewBox="0 0 1400 975" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100" role="img" aria-labelledby="title desc">
 <title id="title">P1 recycling provenance: one housing-recycling process and its RDF relationships</title>
 <desc id="desc">A single housing recycling individual has two material inputs, one recovered ingot output, two occurrent subprocesses and one operator. Remelting produces melt, which is casting input. A recycling record is about four modelled entities. All relationships shown are in the accepted RDF data.</desc>
 <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#354A60"/></marker></defs>
@@ -9,14 +9,12 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#1B2937}
 .edge{font-size:17px;font-weight:600;fill:#354A60}.panel{fill:#FCFDFE;stroke:#D9E1E8;stroke-width:1.7}
 .path{stroke:#354A60;stroke-width:2.5;fill:none;marker-end:url(#arr)}
 </style>
-<rect width="1400" height="975" fill="white"/>
-<text class="t" x="45" y="58">Recycling provenance — one process, several asserted relations</text>
-<text class="sub" x="45" y="88">Solid arrows follow RDF subject → object direction (not the direction of physical material flow).</text>
+<rect width="1400" height="1100" fill="white"/>
+<text class="t" x="45" y="58">Gearbox housing recycling and document provenance</text>
 <rect class="panel" x="35" y="112" width="1330" height="344" rx="19"/>
 <text class="heading" x="60" y="150">Overall recycling process</text>
 <rect class="panel" x="35" y="477" width="1330" height="300" rx="19"/>
-<text class="heading" x="60" y="515">Subprocess and intermediate material</text>
-<rect x="35" y="802" width="1330" height="133" rx="18" fill="#FBF8FF" stroke="#D8C7EB" stroke-width="1.5"/>
+<text class="heading" x="520" y="515">Subprocesses and intermediate material</text>
 <path class="path" d="M 580 252 C 490 252, 465 229, 366 229"/><path class="path" d="M 580 321 C 480 321, 462 350, 366 350"/><path class="path" d="M 930 252 C 990 252, 1005 232, 1090 232"/><path class="path" d="M 930 323 C 990 323, 1010 368, 1090 368"/><path class="path" d="M 690 362 V 467 H 211 V 570"/><path class="path" d="M 818 362 V 467 H 1190 V 570"/><path class="path" d="M 370 640 H 550"/><path class="path" d="M 1050 640 H 850"/><text class="edge" x="470" y="199" text-anchor="middle">has specified input</text>
 <text class="tiny" x="470" y="220" text-anchor="middle">(OBI_0000293)</text>
 <text class="edge" x="472" y="365" text-anchor="middle">has specified input</text>
@@ -32,17 +30,31 @@ text{font-family:Arial,Helvetica,sans-serif;fill:#1B2937}
 <text class="tiny" x="459" y="626" text-anchor="middle">output (OBI_0000299)</text>
 <text class="edge" x="950" y="607" text-anchor="middle">has specified</text>
 <text class="tiny" x="950" y="626" text-anchor="middle">input (OBI_0000293)</text>
-<rect x="50" y="185" width="316" height="86" rx="13" fill="#E8F2FC" stroke="#2B6B9E" stroke-width="2"/>
-<text x="68" y="219" class="nodeTitle">Damaged housing</text><text x="68" y="246" class="nodeInfo">ex:housing · object / aluminium alloy</text><rect x="50" y="303" width="316" height="86" rx="13" fill="#E8F2FC" stroke="#2B6B9E" stroke-width="2"/>
-<text x="68" y="337" class="nodeTitle">Primary Al charge</text><text x="68" y="364" class="nodeInfo">ex:otherAluminiumCharge</text><rect x="580" y="213" width="350" height="149" rx="13" fill="#FFF0DA" stroke="#C87915" stroke-width="2"/>
-<text x="598" y="247" class="nodeTitle">Housing recycling process</text><text x="598" y="274" class="nodeInfo">ex:housingRecycling</text><text x="598" y="296" class="tiny">CEON RecycleProcess; MatSus process</text><rect x="1090" y="185" width="270" height="94" rx="13" fill="#E8F2FC" stroke="#2B6B9E" stroke-width="2"/>
-<text x="1108" y="219" class="nodeTitle">Recovered ingot</text><text x="1108" y="246" class="nodeInfo">ex:recoveredIngot</text><rect x="1090" y="326" width="270" height="92" rx="13" fill="#E8F6F2" stroke="#2F877D" stroke-width="2"/>
-<text x="1108" y="360" class="nodeTitle">Recycling operator</text><text x="1108" y="387" class="nodeInfo">ex:recyclingOperator</text><rect x="50" y="570" width="320" height="137" rx="13" fill="#FFF0DA" stroke="#C87915" stroke-width="2"/>
-<text x="68" y="604" class="nodeTitle">Remelting</text><text x="68" y="631" class="nodeInfo">ex:remelting · PMD_0000053</text><text x="68" y="653" class="tiny">Inputs: housing + primary charge</text><rect x="550" y="570" width="300" height="137" rx="13" fill="#E8F2FC" stroke="#2B6B9E" stroke-width="2"/>
-<text x="568" y="604" class="nodeTitle">Aluminium-alloy melt</text><text x="568" y="631" class="nodeInfo">ex:aluminiumMelt</text><rect x="1050" y="570" width="300" height="137" rx="13" fill="#FFF0DA" stroke="#C87915" stroke-width="2"/>
-<text x="1068" y="604" class="nodeTitle">Casting / solidification</text><text x="1068" y="631" class="nodeInfo">ex:castingSolidification</text><text x="1068" y="653" class="tiny">Output: recovered ingot</text><text class="sub" x="65" y="749">Both subprocesses belong to the same housing-recycling process; the melt is output of remelting and input to casting.</text>
-<rect x="60" y="834" width="1280" height="70" rx="12" fill="#F2EBFB" stroke="#7950A7" stroke-width="2"/>
-<text class="nodeTitle" x="80" y="863">Recycling record (IAO_0000310)</text>
-<text class="nodeInfo" x="80" y="887">is about (IAO_0000136): housing · housing recycling process · recovered ingot · recycling operator</text>
-<text class="sub" x="55" y="958">All displayed links and record targets are asserted in shape-data.ttl; no mass balance, yield, or certification is asserted.</text>
+<rect x="50" y="185" width="316" height="86" rx="13" fill="#dff2ff" stroke="#0284c7" stroke-width="2"/>
+<text x="68" y="219" class="nodeTitle">Damaged housing</text><text x="68" y="246" class="nodeInfo">ex:housing · object / aluminium alloy</text><rect x="50" y="303" width="316" height="86" rx="13" fill="#dff2ff" stroke="#0284c7" stroke-width="2"/>
+<text x="68" y="337" class="nodeTitle">Primary aluminium charge</text><text x="68" y="364" class="nodeInfo">ex:otherAluminiumCharge</text><rect x="580" y="213" width="350" height="149" rx="13" fill="#ffeac9" stroke="#e77c00" stroke-width="2"/>
+<text x="598" y="247" class="nodeTitle">Housing recycling process</text><text x="598" y="274" class="nodeInfo">ex:housingRecycling</text><text x="598" y="296" class="tiny">CEON RecycleProcess; MatSus process</text><rect x="1090" y="185" width="270" height="94" rx="13" fill="#dff2ff" stroke="#0284c7" stroke-width="2"/>
+<text x="1108" y="219" class="nodeTitle">Recovered ingot</text><text x="1108" y="246" class="nodeInfo">ex:recoveredIngot</text><rect x="1090" y="326" width="270" height="92" rx="13" fill="#eef8ff" stroke="#70beec" stroke-width="2"/>
+<text x="1108" y="360" class="nodeTitle">Recycling operator</text><text x="1108" y="387" class="nodeInfo">ex:recyclingOperator</text><rect x="50" y="570" width="320" height="137" rx="13" fill="#ffeac9" stroke="#e77c00" stroke-width="2"/>
+<text x="68" y="604" class="nodeTitle">Remelting</text><text x="68" y="631" class="nodeInfo">ex:remelting · PMD_0000053</text><text x="68" y="653" class="tiny">Inputs: housing + primary charge</text><rect x="550" y="570" width="300" height="137" rx="13" fill="#dff2ff" stroke="#0284c7" stroke-width="2"/>
+<text x="568" y="604" class="nodeTitle">Aluminium-alloy melt</text><text x="568" y="631" class="nodeInfo">ex:aluminiumMelt</text><rect x="1050" y="570" width="300" height="137" rx="13" fill="#ffeac9" stroke="#e77c00" stroke-width="2"/>
+<text x="1068" y="604" class="nodeTitle">Casting / solidification</text><text x="1068" y="631" class="nodeInfo">ex:castingSolidification</text><text x="1068" y="653" class="tiny">Output: recovered ingot</text>
+<rect class="panel" x="35" y="802" width="1330" height="270" rx="18"/>
+<text class="heading" x="60" y="837">Document provenance</text>
+<rect x="490" y="851" width="420" height="58" rx="12" fill="#f3e6fc" stroke="#870CFB" stroke-width="2"/>
+<text class="nodeTitle" x="700" y="887" text-anchor="middle">Recycling record (IAO_0000310)</text>
+<path class="path" d="M700 909V945H208V1000"/>
+<path class="path" d="M700 909V945H536V1000"/>
+<path class="path" d="M700 909V945H864V1000"/>
+<path class="path" d="M700 909V945H1192V1000"/>
+<rect x="598" y="927" width="204" height="30" fill="#FCFDFE"/>
+<text class="edge" x="700" y="949" text-anchor="middle">is about (IAO_0000136)</text>
+<rect x="60" y="1000" width="296" height="47" rx="10" fill="#dff2ff" stroke="#0284c7"/>
+<text class="nodeInfo" x="208" y="1029" text-anchor="middle">Damaged housing</text>
+<rect x="388" y="1000" width="296" height="47" rx="10" fill="#ffeac9" stroke="#e77c00"/>
+<text class="nodeInfo" x="536" y="1029" text-anchor="middle">Housing recycling process</text>
+<rect x="716" y="1000" width="296" height="47" rx="10" fill="#dff2ff" stroke="#0284c7"/>
+<text class="nodeInfo" x="864" y="1029" text-anchor="middle">Recovered ingot</text>
+<rect x="1044" y="1000" width="296" height="47" rx="10" fill="#eef8ff" stroke="#70beec"/>
+<text class="nodeInfo" x="1192" y="1029" text-anchor="middle">Recycling operator</text>
 </svg>

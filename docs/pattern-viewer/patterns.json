@@ -1,0 +1,44 @@
+{
+  "bb-end-of-use-assessment": {
+    "title": "End-of-use disposition assessment and recommendation"
+  },
+  "bb-cf-result-provenance": {
+    "title": "Carbon-footprint result and value representation"
+  },
+  "bb-cf-contribution": {
+    "title": "Carbon-footprint contribution relationships"
+  },
+  "component-end-of-use-provenance": {
+    "title": "Component end-of-use provenance",
+    "topics": {
+      "Object and material": "housing$|gear$|gearbox$|crack|chemicalComposition",
+      "Assessment and recommendation": "assessment|finding|conditionresult|recommendation|damage",
+      "Disassembly and sorting": "disassembl|sort|^gearbox$|^gear$",
+      "Recycling and document provenance": "recycl|recovered|aluminium|traceability|px"
+    },
+    "figures": {
+      "01-overview.svg": ["Disassembly and sorting", "Assessment and recommendation"],
+      "02-object-material-duality.svg": "Object and material",
+      "03-assessment-pathways.svg": "Assessment and recommendation",
+      "bb-matsus-end-of-use-assessment.svg": "Assessment and recommendation",
+      "04-recycling-provenance.svg": "Recycling and document provenance"
+    }
+  },
+  "recycled-polymer-carbon-footprint-provenance": {
+    "title": "Recycled polymer processing and carbon-footprint provenance",
+    "topics": {
+      "Material genealogy and process chain": "batch$|^mechanicalRecycling$|^sorting$|^shredding$|^washing$|^drying$|^extrusion|^meltFiltration$|^pelletizing$|^mixing$",
+      "Inventory and measurements": "inventory|Electricity|MassDatum|MassValue|water|detergent|meter",
+      "Carbon-footprint calculation and contribution": "cf(result|value|specification|quantification)|LCIAnalysis|SystemModel|SupplierDeclaration|EmissionFactor",
+      "Composition": "^pp|characteriz|composition|dryMass"
+    },
+    "figures": {
+      "03-recycling-and-cf-provenance.svg": ["Material genealogy and process chain", "Inventory and measurements", "Carbon-footprint calculation and contribution"],
+      "bb-pmdco-process-chain.svg": "Material genealogy and process chain",
+      "bb-pmdco-process-input-output.svg": "Material genealogy and process chain",
+      "p2-sourced-measurement-datum.svg": "Inventory and measurements",
+      "bb-pmdco-value-specification.svg": "Inventory and measurements",
+      "bb-matsus-upstream-cf-contribution.svg": "Carbon-footprint calculation and contribution"
+    }
+  }
+}
