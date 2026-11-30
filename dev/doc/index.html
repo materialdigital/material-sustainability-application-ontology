@@ -17,7 +17,7 @@
 
 
 <!-- SCHEMA.ORG METADATA -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/pmd/matsus/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/pmd/matsus/","name":"Material Sustainability Application Ontology (Mat.Sus)", "headline":"Document describing the ontology https://w3id.org/pmd/matsus/", "dateReleased":"Fri Nov 20 16:11:42 UTC 2026", "version":"2026-11-20", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Khashayar Razghandi"}], "contributor":[{"@type":"Person","name":"https://github.com/materialdigital","url":"https://github.com/materialdigital"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","url":"https://w3id.org/pmd/matsus/","image":"http://vowl.visualdataweb.org/webvowl/#iri=https://w3id.org/pmd/matsus/","name":"Material Sustainability Application Ontology (Mat.Sus)", "headline":"Document describing the ontology https://w3id.org/pmd/matsus/", "dateReleased":"Mon Nov 30 12:36:39 UTC 2026", "version":"2026-11-30", "license":"https://creativecommons.org/licenses/by/4.0/", "author":[{"@type":"Person","name":"Khashayar Razghandi"}], "contributor":[{"@type":"Person","name":"https://github.com/materialdigital","url":"https://github.com/materialdigital"}]}</script>
 
 <script src="resources/jquery.js"></script> 
 <script src="resources/marked.min.js"></script> 
@@ -72,7 +72,7 @@ $(function(){
 <dt>This version:</dt>
 <dd><a href="https://w3id.org/pmd/matsus/dev/">https://w3id.org/pmd/matsus/dev/</a></dd>
 <dt>Revision:</dt>
-<dd>2026-11-20</dd>
+<dd>2026-11-30</dd>
 <dt>Authors:</dt>
 <dd>Khashayar Razghandi</dd>
 
@@ -87,7 +87,7 @@ $(function(){
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd><dt>License:</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank"><img src="https://img.shields.io/badge/License-https://creativecommons.org/licenses/by/4.0/-blue.svg" alt="https://creativecommons.org/licenses/by/4.0/" /></a>
 </dd><dt>Visualization:</dt><dd><a href="webvowl/index.html#" target="_blank"><img src="https://img.shields.io/badge/Visualize_with-WebVowl-blue.svg" alt="Visualize with WebVowl" /></a></dd>
 <!-- <dt>Evaluation:</dt><dd><a href="OOPSevaluation/oopsEval.html#" target="_blank"><img src="https://img.shields.io/badge/Evaluate_with-OOPS! (OntOlogy Pitfall Scanner!)-blue.svg" alt="Evaluate with OOPS!" /></a></dd> --><dt>Cite as:</dt>
-<dd>Khashayar Razghandi. Material Sustainability Application Ontology (Mat.Sus). Revision: 2026-11-20. Retrieved from: https://w3id.org/pmd/matsus/dev/</dd>
+<dd>Khashayar Razghandi. Material Sustainability Application Ontology (Mat.Sus). Revision: 2026-11-30. Retrieved from: https://w3id.org/pmd/matsus/dev/</dd>
 </dl>
 
 <a href="provenance/provenance-en.html" target="_blank">Provenance of this page</a><hr/>
@@ -6126,16 +6126,16 @@ This ontology has the following classes and properties.</span>
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     class="hlist">
    <li>
-      <a href="#d4e61510">Rule #1</a>
+      <a href="#d4e59129">Rule #1</a>
    </li>
    <li>
-      <a href="#d4e61583">Rule #2</a>
+      <a href="#d4e59202">Rule #2</a>
    </li>
    <li>
-      <a href="#d4e61656">Rule #3</a>
+      <a href="#d4e59275">Rule #3</a>
    </li>
    <li>
-      <a href="#d4e61729">Rule #4</a>
+      <a href="#d4e59348">Rule #4</a>
    </li>
 </ul><iframe src="webvowl/index.html"></iframe> 
 </div>
@@ -8406,14 +8406,6 @@ This section provides details for each class and property defined by Material Su
     Distinguish observed service duration from estimated lifetime. Record start and end events and any interruption or uncertainty. Ongoing service records require explicit treatment of the observation endpoint; do not imply final retirement.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MatSus MKB2 SRC-007/008 human-gate decisions, October 2026
-   </dd>
-  </dl>
   <dl>
    <dt>
     Example
@@ -8594,6 +8586,14 @@ This section provides details for each class and property defined by Material Su
  <div class="entity" id="https://w3id.org/pmd/log/LOG_1000011">
   <h3>agent<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/pmd/log/LOG_1000011</p>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    The LOG agent branch is grounded under material entity. Correspondences to PROV, DC and FOAF agent notions do not import their hierarchies.
+   </dd>
+  </dl>
   <dl class="description">
    <dt>
     is equivalent to
@@ -8633,6 +8633,14 @@ This section provides details for each class and property defined by Material Su
   <div class="comment">
    <span class="markdown">role that someone or something has when they act on behalf of a person, engineered system or a group of agents</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    This agent role uses the BFO role category. Correspondence to web organization roles does not import the external org/SKOS role hierarchy.
+   </dd>
+  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -9499,15 +9507,7 @@ This section provides details for each class and property defined by Material Su
     editorial note
    </dt>
    <dd>
-    This is the broad common category for informational outputs of an assessment. It includes actual findings and documents but is not limited to either, and it does not imply specified-output provenance without an explicit process assertion.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    This information category covers both findings and documents from an assessment. Specified-output provenance requires an explicit process assertion. The SSbD Sign and Data categories do not provide a BFO/IAO category alignment.
    </dd>
   </dl>
   <dl class="description">
@@ -9536,15 +9536,7 @@ This section provides details for each class and property defined by Material Su
     editorial note
    </dt>
    <dd>
-    This class covers ongoing, completed, and incompletely described assessments. It has no universal specification, evaluand, input, or output existential.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    This BFO/COB planned-process class covers ongoing, completed, and incompletely described assessments. No universal specification, evaluand, input, or output existential is asserted. The SSbD correspondence is conceptual and does not inherit its output, assesses, PROV or mereology axioms.
    </dd>
   </dl>
   <dl class="description">
@@ -9582,14 +9574,6 @@ This section provides details for each class and property defined by Material Su
     An assessment report is not identical to an individual result. It may have result information as actual content or be about an external result; those cases require different assertions.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -9610,15 +9594,7 @@ This section provides details for each class and property defined by Material Su
     editorial note
    </dt>
    <dd>
-    This class inherits IAO's truth-intended and reliable-method semantics. It is not the process, specification, or report that generated or communicates it.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    This class inherits IAO data-item semantics for truth-intended information produced by reliable methods, distinct from a process, specification or report. CLEO's result datum is lifecycle-specific and the SSbD datum uses a different upper category. Both correspondences are non-entailing.
    </dd>
   </dl>
   <dl class="description">
@@ -9647,15 +9623,7 @@ This section provides details for each class and property defined by Material Su
     editorial note
    </dt>
    <dd>
-    This is the common parent for quantitative and qualitative findings. A plan, method, or report is not an individual result merely because it discusses one.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    This is the common category for qualitative and quantitative findings. A plan, method or report does not become a result by discussing one. The related SSbD Property denotes a semiotic sign, distinct from a BFO quality or a MatSus result.
    </dd>
   </dl>
   <dl class="description">
@@ -9696,15 +9664,7 @@ This section provides details for each class and property defined by Material Su
     editorial note
    </dt>
    <dd>
-    This is directive information, not a report, result, material input, or process. It inherits the plan-specification requirements for objective- and action-specification parts. A merely retrospective description is not thereby an assessment specification.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    An assessment specification is directive information and inherits plan-specification requirements for objective and action specification parts. A retrospective report, assessment result, material input or assessment process does not satisfy that scope. The CLEO lifecycle calculation request provides a partial correspondence as a parameter specification. SSbD SpecifiedAssessment denotes a process.
    </dd>
   </dl>
   <dl class="description">
@@ -10150,9 +10110,6 @@ This section provides details for each class and property defined by Material Su
    <dd>
     BatteryPass-ready Data Attribute Long List v1.3, attributes 28-35
    </dd>
-   <dd>
-    MKB2 SRC-005/SRC-006 approved legacy indicator-result bridge, 2026-09-16
-   </dd>
   </dl>
   <dl class="description">
    <dt>
@@ -10200,10 +10157,7 @@ This section provides details for each class and property defined by Material Su
     editorial note
    </dt>
    <dd>
-    Lifecycle-stage identifiers, values, units, functional units, and calculation provenance are represented through data/value patterns and later SHACL. The suitability of the generic MatSus contributes-to pattern for this BatteryPass-specific class remains subject to later review.
-   </dd>
-   <dd>
-    The contributes-to existential links this BatteryPass-specific result class to the generic MatSus result-contribution pattern; it does not imply arithmetic summation or that the total result has only one contributing stage.
+    The contributes-to existential relates a stage result to the generic MatSus result-contribution pattern without requiring arithmetic summation or a unique contributing stage. Stage identifiers, values, units, functional units and calculation provenance belong in data and value patterns and can be checked in an application profile.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -10232,6 +10186,14 @@ This section provides details for each class and property defined by Material Su
   <div class="comment">
    <span class="markdown">A material specification that describes a battery model.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    Represent model-level information as a material specification. Distinguish batches and individual items using lot or batch patterns and identifiers, without inferring a new product-batch hierarchy.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -10255,22 +10217,6 @@ This section provides details for each class and property defined by Material Su
   <div class="comment">
    <span class="markdown">A repurposing process whose primary participant is a battery or battery component.</span>
   </div>
-  <dl>
-   <dt>
-    editorial note
-   </dt>
-   <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 implementation. Later: add battery-participant and second-life or new-purpose relations from an approved use case.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000009; SRC-002 Ellen MacArthur Foundation
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -11859,14 +11805,6 @@ This section provides details for each class and property defined by Material Su
   <div class="comment">
    <span class="markdown">An indicator result that quantifies greenhouse gas emissions and removals associated with a specified subject and scope as carbon dioxide equivalents for the climate-change impact category.</span>
   </div>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -12112,6 +12050,14 @@ This section provides details for each class and property defined by Material Su
   <div class="comment">
    <span class="markdown">A piece of DPP information about a certificate concerning a product.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    This is information about a certificate. The certificate document and a compliance result are separate entities.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -13458,15 +13404,7 @@ This section provides details for each class and property defined by Material Su
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. The object-aggregate parent is provisional. Later: model members or components, enabling function, responsible agent, and collection processes when those queries become central. Do not introduce a universal generic system class. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000059
+    The object-aggregate placement groups the physical collection system without committing to fixed membership, function, responsible agents or collection-process relations.
    </dd>
   </dl>
   <dl class="description">
@@ -13644,6 +13582,14 @@ This section provides details for each class and property defined by Material Su
   <div class="comment">
    <span class="markdown">A DPP that is about a component.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    MatSus uses a necessary IAO aboutness restriction to the LOG Component anchor. Aboutness does not make every DPP record mentioning a component an instance of this subtype.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -14207,15 +14153,7 @@ hard metal composites for abrasive tools</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. Retain this local subtype after any upstream anchor migration. Later: add source or provenance criteria only if required by data integration. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000063; SRC-001 Circular Berlin; Master Analysis row 52
+    This class specializes waste material by the scope stated in its definition. It has no additional source or provenance restriction.
    </dd>
   </dl>
   <dl class="description">
@@ -14238,7 +14176,7 @@ hard metal composites for abrasive tools</pre>
     editorial note
    </dt>
    <dd>
-    The source preferred label contains the spelling 'Comsumer'; the corrected label is used and the source spelling is retained as an alternative label.
+    The IAO aboutness restriction to the broader LOG material-product anchor is necessary only. A passport about a material product is not thereby a consumer-product passport. The source spelling 'Comsumer' is retained as an alternative label.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -15025,14 +14963,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     Record the authority, jurisdiction, legal basis, applicable material category and temporal validity. This is not the physical material, CRM role, or technical criticality assessment result. No separate designation-list class is introduced.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MatSus MKB2 SRC-007/008 human-gate decisions, October 2026
-   </dd>
-  </dl>
   <dl>
    <dt>
     Example
@@ -15062,14 +14992,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
    </dt>
    <dd>
     CRM status is contextual, not an intrinsic quality. EU reference: Regulation (EU) 2024/1252, Article 4 and Annex II, as amended. Eligible bearers may include portions of matter, objects and aggregates, but mere containment of a critical raw material does not establish this role. The designation-to-bearer linkage requires contextual evidence.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MatSus MKB2 SRC-007/008 human-gate decisions, October 2026
    </dd>
   </dl>
   <dl>
@@ -15761,15 +15683,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 implementation. This records the established sustainability and resource-efficiency meaning of decoupling, not dismantling, disassembly, or another physical separation process. Later: model absolute and relative classifications, baseline and comparison interval, resource-input or environmental-pressure indicator, economic or service-output indicator, calculation method, ratio, and temporal relations.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000002, SRC-003 European Environment Agency; MKB-000069, SRC-002 Ellen MacArthur Foundation
+    This datum records decoupling in the sustainability and resource-efficiency sense. Interpretation depends on the relationship between resource input or environmental pressure and economic or service output over a comparison interval. It does not describe dismantling, disassembly or physical separation.
    </dd>
   </dl>
   <dl class="description">
@@ -16993,6 +16907,14 @@ using a bonfire, pit or kiln for firing/sintering</pre>
   <div class="comment">
    <span class="markdown">A Digital Product Passport containing information about a product and potentially containing subordinate DPP information.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    A DPP is an IAO information content entity, with no commitment that every passport is a document. Its information can include subordinate DPP information. The omitted source all-values-from restriction on hasPart leaves the types of parts open.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -17626,7 +17548,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    Granularity values are represented as literals and will be constrained in SHACL. The accepted PMD lot/LOG lot alignment and LOG batch identifier remain authoritative; no new batch class is introduced.
+    Granularity is represented with literal values for application-profile validation. Use the existing PMDco/LOG lot alignment and LOG batch identifier to represent batch granularity.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -17652,6 +17574,14 @@ using a bonfire, pit or kiln for firing/sintering</pre>
   <div class="comment">
    <span class="markdown">A piece of information contained in a Digital Product Passport.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    The class is an IAO information content entity. Its subject is represented by IAO is about using the appropriate PMDco or LOG entity, without the source restriction to DPPO Product.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -17698,7 +17628,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    Status values are represented as literals and will be constrained in a later SHACL layer; no OWL or SKOS value vocabulary is introduced here.
+    Status is represented with literal values for application-profile validation. The ontology supplies no controlled OWL or SKOS vocabulary for those values.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -17821,7 +17751,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    FoodOn drying FOODON_03000614 in the FoodOn 2026-09-20 artifact is conceptual inspiration for this materials-oriented definition. No equivalence, mapping, or FoodOn import is asserted. The class is not restricted to polymers, food, recycling, or a particular drying mechanism.
+    Drying specializes material component separation by reducing a material's liquid content. FoodOn drying (FOODON_03000614, release 2026-09-20) provides conceptual inspiration without an import, equivalence, or mapping. The class is not restricted to food, polymers, recycling, or a particular drying mechanism.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -18168,15 +18098,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    This is a thin interoperability anchor. No method, criterion, child, or specialized-result axioms are added in this increment.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    This class provides a general economic sustainability assessment anchor. Its SSbD correspondence is annotation-only, and no method, criterion, specialized result or child is specified.
    </dd>
   </dl>
   <dl class="description">
@@ -19181,14 +19103,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     The assessment is distinct from the subsequent management process and does not imply that a recommended pathway is selected or executed. Functionality assessments, assays, and other analyses may provide evidence for the assessment.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 end-of-use architecture final human decision, 2026-09-20
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -19212,15 +19126,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    No universal is-about existential is asserted in this increment. In complete local records, consistency between the assessment's evaluated material entity and the recommendation's aboutness target is to be checked in the application-profile/SHACL layer.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 end-of-use architecture final human decision, 2026-09-20
+    The ontology asserts no universal is-about existential for a recommendation. For complete records, application-profile validation should check that the recommendation's aboutness target is the material entity evaluated by the associated assessment.
    </dd>
   </dl>
   <dl class="description">
@@ -19247,12 +19153,12 @@ using a bonfire, pit or kiln for firing/sintering</pre>
   <div class="comment">
    <span class="markdown">A planned process that handles a material entity following a use phase.</span>
   </div>
-  <dl class="definedBy">
+  <dl>
    <dt>
-    Source
+    editorial note
    </dt>
    <dd>
-    Mat.Sus CEON Phase 12 approved modelling decision; MKB2 end-of-use architecture refinement, 2026-09-20
+    This branch is grounded in planned process because it covers planned handling following a use phase. Generic process classes can apply in other contexts and do not automatically fall under end-of-use management.
    </dd>
   </dl>
   <dl class="description">
@@ -19290,7 +19196,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    Detailed end-of-life processes and circular value-network semantics are deferred to CEON and BONSAI.
+    This class covers information about end-of-use handling. Use process or circular value-network models for the handling occurrences and their network relationships.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -19628,15 +19534,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    Impact categories, environmental effects, and indicator results are not subclasses of this process. Dedicated life-cycle-assessment process classes are modelled under sustainability assessment.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    Impact categories, environmental effects and indicator results are distinct from the assessment process. Life cycle assessment processes sit under sustainability assessment, and the conceptual SSbD correspondence introduces no SSbD impact-category descendants.
    </dd>
   </dl>
   <dl class="description">
@@ -19903,14 +19801,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     Distinguish expected lifetime from observed service life, warranty, guarantee and the durability disposition. Record assumptions, method, units and uncertainty. It may be an LCA input assumption or an assessment result, but is not universally an indicator result.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MatSus MKB2 SRC-007/008 human-gate decisions, October 2026
-   </dd>
-  </dl>
   <dl>
    <dt>
     Example
@@ -19939,15 +19829,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    SSbD output-like wording is not inherited. No exposure-estimate information-content class is introduced in this increment.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    Exposure assessment denotes the process. SSbD result-like wording does not define the MatSus class, and the model does not introduce a separate exposure-estimate information class.
    </dd>
   </dl>
   <dl class="description">
@@ -21942,14 +21824,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     This is information specifying the reference basis of the assessment, not a physical unit and not the assessed process itself.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -22525,9 +22399,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
   <h3>geospatial location<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/pmd/co/PMD_0040030</p>
   <div class="comment">
-   <span class="markdown">Namespace/version anomaly: this PMDco-namespace class is present in this combined ontology via LOGao, but is absent from the compared PMDco release used for validation (pmdco-full.ttl). It is retained for LOGao compatibility only, must not be treated as a stable PMDco backbone anchor, and should not be used to justify broader PMDco restructuring without manual review.</span>
-  </div>
-  <div class="comment">
    <span class="markdown">geospatial site that is the location of some material entity at some time or the site of some process</span>
   </div>
   <dl>
@@ -22535,7 +22406,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    LOG compatibility exception
+    LOGao supplies this PMDco-namespace class for compatibility. It is absent from the pinned PMDco release and should not be used as an authoritative PMDco backbone class without checking the upstream release.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -22543,7 +22414,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     Source
    </dt>
    <dd>
-    Supplied via LOGao; absent from the PMDco release in use for comparison.
+    <a href="https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e">https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e</a>
    </dd>
   </dl>
   <dl class="description">
@@ -22571,9 +22442,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
   <h3>geospatial site<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/pmd/co/PMD_0040029</p>
   <div class="comment">
-   <span class="markdown">Namespace/version anomaly: this PMDco-namespace class is present in this combined ontology via LOGao, but is absent from the compared PMDco release used for validation (pmdco-full.ttl). It is retained for LOGao compatibility only, must not be treated as a stable PMDco backbone anchor, and should not be used to justify broader PMDco restructuring without manual review.</span>
-  </div>
-  <div class="comment">
    <span class="markdown">site at or near the surface of the earth</span>
   </div>
   <dl>
@@ -22581,7 +22449,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    LOG compatibility exception
+    LOGao supplies this PMDco-namespace class for compatibility. It is absent from the pinned PMDco release and should not be used as an authoritative PMDco backbone class without checking the upstream release.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -22589,7 +22457,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     Source
    </dt>
    <dd>
-    Supplied via LOGao; absent from the PMDco release in use for comparison.
+    <a href="https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e">https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e</a>
    </dd>
   </dl>
   <dl class="description">
@@ -23411,15 +23279,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    This local umbrella is broader than SSbD's environment-, human-health-, and intrinsic-chemical-hazard leaves. Hazard is not modelled here as an assessment result or disposition.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    This umbrella is broader than the SSbD environment, human-health and intrinsic chemical hazard assessment terms. It denotes a process, distinct from an assessment result or a hazard disposition.
    </dd>
   </dl>
   <dl class="description">
@@ -24328,14 +24188,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     An impact category is information used to organize and interpret impact assessment; it is not itself an assessment process or environmental effect.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -24546,15 +24398,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    This class is distinct from metric specification and from the OBI value specification carrying its numeric or structured value. SSbD Indicator has a different input/property meaning.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    An indicator result is distinct from its governing metric specification and from the OBI value specification carrying its value. SSbD Indicator denotes an input or property, and CLEO's climate-specific correspondence does not carry its carbon-dioxide-equivalent disposition restriction into MatSus.
    </dd>
   </dl>
   <dl class="description">
@@ -26502,14 +26346,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     Life cycle inventory analysis and life cycle impact assessment are represented as process parts of a life cycle assessment, not as subclasses of it. No universal specified-output restriction is asserted.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -26525,14 +26361,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
   <div class="comment">
    <span class="markdown">Assessment result information that represents a finding or outcome obtained through a life cycle assessment process.</span>
   </div>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -26556,14 +26384,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     Functional unit, reference flow, and system boundary specifications are represented as information parts of the life cycle assessment specification.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -26584,7 +26404,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    Cost results are distinct from revenues and benefits, which may remain generic indicator results and should be represented separately unless a governing metric specification explicitly calculates a net cost. A monetized externality may be represented as a cost result only when the life cycle costing method treats it as a monetary cost; the underlying physical environmental impact remains distinct. This class inherits the has indicator specification pattern from MATSUS_0000057. Currency vocabulary and monetary-value encoding remain deferred.
+    Cost results are distinct from revenues and benefits, which can be recorded separately as indicator results unless the governing metric specification calculates a net cost. A monetized externality is a cost result only when the costing method treats it as a monetary cost. The underlying physical impact remains distinct. This class inherits the indicator-specification pattern. Currency and monetary-value encoding are not fixed by the class.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -26596,9 +26416,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
    </dd>
    <dd>
     <a href="https://www.setac.org/resource/enviro-life-cycle-costing-code-practice.html">https://www.setac.org/resource/enviro-life-cycle-costing-code-practice.html</a>
-   </dd>
-   <dd>
-    MatSus LCC source gate and approved modelling specification, 2026-10-21
    </dd>
   </dl>
   <dl>
@@ -26648,9 +26465,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
    <dd>
     <a href="https://www.setac.org/resource/enviro-life-cycle-costing-code-practice.html">https://www.setac.org/resource/enviro-life-cycle-costing-code-practice.html</a>
    </dd>
-   <dd>
-    MatSus LCC source gate and approved modelling specification, 2026-10-21
-   </dd>
   </dl>
   <dl>
    <dt>
@@ -26680,7 +26494,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    Relevant parameters include the life cycle costing variant, cost bearers, functional reference, lifecycle boundaries, time horizon, currency, reference year, discounting, cost categories, and externality treatment. These parameters remain at the information or application-profile level; no mandatory OWL restrictions are asserted. This class is distinct from life cycle assessment specification (MATSUS_0000068). A generic relation linking assessment processes to their governing specifications remains deferred.
+    Relevant parameters include the costing variant, cost bearers, functional reference, lifecycle boundaries, time horizon, currency, reference year, discounting, cost categories, and externality treatment. These are information-level or application-profile parameters without mandatory OWL restrictions. The scope is distinct from life cycle assessment specification (MATSUS_0000068). No generic relation from an assessment process to its governing specification is asserted.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -26692,9 +26506,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
    </dd>
    <dd>
     <a href="https://www.setac.org/resource/enviro-life-cycle-costing-code-practice.html">https://www.setac.org/resource/enviro-life-cycle-costing-code-practice.html</a>
-   </dd>
-   <dd>
-    MatSus LCC source gate and approved modelling specification, 2026-10-21
    </dd>
   </dl>
   <dl>
@@ -26728,14 +26539,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     This class is parallel to life cycle assessment under sustainability assessment and may occur as a process part of a life cycle assessment.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -26756,15 +26559,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    This process is modelled under planned process rather than assessment process. Its occurrence may be a process part of a life cycle assessment.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
+    Inventory analysis is a planned process for compiling inputs and outputs. It may occur as part of a life cycle assessment without itself being classified as an assessment process.
    </dd>
   </dl>
   <dl class="description">
@@ -27286,6 +27081,14 @@ using a bonfire, pit or kiln for firing/sintering</pre>
   <div class="comment">
    <span class="markdown">quantity of material entities produced together and sharing the same production history and specifications</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    The shared production history and specifications make this LOG lot narrower than a PMDco lot, so it is a subclass without an equivalence assertion.
+   </dd>
+  </dl>
   <dl class="description">
    <dt>
     is equivalent to
@@ -28006,14 +27809,6 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     Typical bearers are functional objects and assemblies. Maintenance may be preventive or corrective. Maintainability is distinct from repairability; neither is asserted as a subclass of the other.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MatSus MKB2 SRC-007/008 human-gate decisions, October 2026
-   </dd>
-  </dl>
   <dl>
    <dt>
     Example
@@ -28157,6 +27952,14 @@ using a bonfire, pit or kiln for firing/sintering</pre>
   <div class="comment">
    <span class="markdown">organization which has a manufacturer role</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    A LOG manufacturer is an organization in the LOG agent branch that bears a manufacturer role. Its OBI correspondence preserves that LOG agent structure.
+   </dd>
+  </dl>
   <dl class="description">
    <dt>
     is equivalent to
@@ -28241,6 +28044,14 @@ using a bonfire, pit or kiln for firing/sintering</pre>
   <div class="comment">
    <span class="markdown">agent role held by an organization when it produces material products</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    The role of an organization producing material products is aligned with the OBI manufacturer role within the LOG agent-role hierarchy.
+   </dd>
+  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -28843,6 +28654,14 @@ using a bonfire, pit or kiln for firing/sintering</pre>
   <div class="comment">
    <span class="markdown">A DPP that is about a material.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    MatSus uses a necessary IAO aboutness restriction to the PMDco material anchor. Aboutness alone does not establish membership in this passport subtype.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -28921,15 +28740,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    This is a generic disposition whose intended bearer is a material entity. PMDco PMD_0080133 uses a narrower wear-, tear-, and damage-resistance meaning and is classified under PMDco's provisional unclassified property branch; no equivalence or subclass relation is asserted pending separate alignment approval.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-007 consolidated human-gate decision, 2026-10-09
+    Durability here is a generic disposition of a material entity. PMDco PMD_0080133 has the narrower meaning of resistance to wear, tear and damage and sits under PMDco's unclassified property branch. No equivalence or subclass relationship is asserted.
    </dd>
   </dl>
   <dl class="description">
@@ -29186,15 +28997,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 implementation. This is the material-input specialization of resource efficiency datum. Later: constrain the stated resource input to a material quantity and add method, unit, or boundary relations only through an approved pattern.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000137; SRC-003 European Environment Agency
+    This specializes resource efficiency datum by using a material input. The class adds no restriction on the input quantity, method, unit or boundary.
    </dd>
   </dl>
   <dl class="description">
@@ -29376,18 +29179,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    MKB2 SRC-005/SRC-006 final decision: this class denotes a broader sustainability-assessment process rather than an OBI assay. PMDco/OBI assays may be subprocesses or supply evidence in particular assessments, but are not universal parents. Material subject scope may overlap environmental, economic, or social aspect classifications. Resource-input reduction assessment remains its child.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: POST-MKB1-ASS-001 / MKB-000180 supporting anchor
-   </dd>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision 3, 2026-09-16
+    This class denotes a sustainability assessment with a material-related subject. An OBI or PMDco assay may supply evidence or occur within an assessment without being a universal superclass. The subject may be a material, product, process, or represented lifecycle system, and the assessment can also fall under environmental, economic or social aspects. The SSbD correspondence is conceptual and entails no inherited restrictions.
    </dd>
   </dl>
   <dl class="description">
@@ -29853,7 +29645,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    This generic class is not restricted to polymers, recycling, a particular filter geometry, or a particular manufacturing operation. It is distinct from extrusion even when both occur within one integrated operation.
+    Melt filtration specializes OBI filtration because the filter separates particles from a fluid melt. It remains distinct from extrusion, even within an integrated operation. No equivalence or restriction to polymers, recycling, filter geometry, or a particular manufacturing operation is asserted.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -30278,21 +30070,7 @@ using a bonfire, pit or kiln for firing/sintering</pre>
     editorial note
    </dt>
    <dd>
-    In the MKB2 assessment architecture, metric specification is the governing indicator specification linked to an indicator result by has indicator specification. It remains distinct from the result and from any OBI value specification that carries the result's value.
-   </dd>
-   <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 implementation. Metric specifications prescribe methods; resulting metric values remain data items. Later: relate prescribed quantities, calculation method, units, boundary, interpretation, and resulting datum. No further logical restrictions are asserted in this batch.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: ADD-SCO-012; SCO
-   </dd>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision 9, 2026-09-16
+    A metric specification prescribes how a metric is determined. It governs an indicator result through has indicator specification and is distinct from both the result datum and the OBI value specification carrying its value. SSbD Indicator and CLEO lifecycle model datum do not express this directive-information category.
    </dd>
   </dl>
   <dl class="description">
@@ -30552,15 +30330,7 @@ Martensite is a microconstituent that has as part the thermodynamic ferrite phas
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. Predominantly is intentionally not assigned an OWL cutoff. Later: represent thresholds through data or a classification specification. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000144; SRC-003 European Environment Agency; Master Analysis row 69
+    No OWL cutoff is assigned to 'predominantly'. Record any quantitative threshold in the applicable data or classification specification.
    </dd>
   </dl>
   <dl class="description">
@@ -30694,15 +30464,7 @@ Martensite is a microconstituent that has as part the thermodynamic ferrite phas
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 implementation. Modularity is a dependent quality of a bearer, not an object aggregate. Later: model the bearer, measurement datum, degree, method, and any device- or design-specific subclasses.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000146; SRC-002 Ellen MacArthur Foundation
+    Modularity is a dependent quality of a bearer. Its degree and measurement can be recorded separately from the bearer and its physical components.
    </dd>
   </dl>
   <dl class="description">
@@ -31115,15 +30877,7 @@ Martensite is a microconstituent that has as part the thermodynamic ferrite phas
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. Municipal solid waste is an alternative label, not an equivalent class. Later: assert equivalence only if the scopes are confirmed identical. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000148; SRC-003 European Environment Agency; Master Analysis row 71
+    Municipal solid waste is an alternative label. The annotation entails no equivalent-class relationship.
    </dd>
   </dl>
   <dl class="description">
@@ -32061,14 +31815,6 @@ Martensite is a microconstituent that has as part the thermodynamic ferrite phas
     Deprecated historical identifier retained for compatibility. Active use is replaced by ENVO_01000665 waste role, imported through PMDco v3.1.2. No equivalence or subclass mapping is asserted between the deprecated local identifier and ENVO_01000665.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: supporting waste anchor; human-gate Closure; PMDco issue #485
-   </dd>
-  </dl>
   <dl>
    <dt>
     Is deprecated
@@ -32684,6 +32430,14 @@ Martensite is a microconstituent that has as part the thermodynamic ferrite phas
   <div class="comment">
    <span class="markdown">An organization is an immaterial entity that has the organisation role and there exists some sort of legal framework that recognises the entity and its continued existence.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    LOG organization is a distinct specialization of OBI organization. The W3C org:FormalOrganization class supplies no superclass.
+   </dd>
+  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -32972,15 +32726,7 @@ Martensite is a microconstituent that has as part the thermodynamic ferrite phas
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. The selected source scope excludes production residues. Later: represent former packaging status and the exclusion only with a validated pattern. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000155; SRC-003 European Environment Agency; Master Analysis row 74; TransformON exact-label evidence insufficient for reuse
+    The intended scope excludes production residues. The textual definition states that the material was packaging or packaging material before it acquired a waste role. The OWL axioms classify packaging waste under waste material without an explicit production-residue exclusion. A matching label alone does not establish scope agreement.
    </dd>
   </dl>
   <dl class="description">
@@ -33156,7 +32902,7 @@ Martensite is a microconstituent that has as part the thermodynamic ferrite phas
     editorial note
    </dt>
    <dd>
-    This generic class is not restricted to polymers, recycling, a particular pelletizing method, or particular machinery. Regranulation is not an alternative label or equivalent class; its process boundary remains unresolved. PMDco manufacturing process is the minimal parent because cutting or dividing is not common to every pelletizing method.
+    The manufacturing-process parent accommodates different pellet-formation mechanisms, which need not involve dividing. The class is not restricted to polymers, recycling, a particular method, or machinery. Regranulation is not an alternative label or equivalent class because its process boundary has not been established.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -33854,6 +33600,14 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">object aggregate that has a location at some geospatial site and serves as a physical place of operation for an organization</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    Physical premises are a material facility modelled as an object aggregate located at a geospatial site. The correspondence to org:Site is conceptual and supplies no superclass.
+   </dd>
+  </dl>
   <dl class="description">
    <dt>
     is equivalent to
@@ -36940,15 +36694,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This definition represents the provenance-based use of 'primary material' in European circular-economy discourse rather than every possible use of the term. Its relationship to virgin material requires later review through competency questions and provenance modelling. MatSus currently asserts no equivalence, disjointness or hierarchy between primary material and virgin material.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000163; SRC-003 European Environment Agency
+    The definition uses the provenance-based sense of primary material in European circular-economy discourse. MatSus asserts no equivalence, disjointness or hierarchy between primary and virgin material.
    </dd>
   </dl>
   <dl class="description">
@@ -36980,15 +36726,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This class applies the LOG raw-material-role pattern to primary material. It distinguishes provenance as primary material from production-input context as raw material. Its relationship to sector-specific uses of 'virgin raw material' may require later review.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MatSus derived modelling decision based on the primary material distinction
+    The LOG raw-material-role pattern distinguishes primary provenance from use or intended use as a production input. Sector-specific uses of 'virgin raw material' may impose different conditions.
    </dd>
   </dl>
   <dl class="description">
@@ -37516,6 +37254,14 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">A piece of DPP information describing a characteristic of a product.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    This information content entity describes a physical characteristic. The characteristic and its value are separate entities.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -37572,6 +37318,14 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">A piece of DPP information about a quality of a product.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    This class covers information about a quality. The described quality is a separate entity in the BFO quality branch.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -38475,15 +38229,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Post-gate accepted material anchor. A material can cease to bear a waste role while retaining its recovery provenance. Later: link the material to its recovery process/history. Do not add disjointness or a complement axiom.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: POST-MKB1-MAT-001 / MKB-000175 supporting anchor
+    Recovery provenance can persist after the material ceases to bear a waste role. Recovery and waste-role status need separate descriptions. No disjointness or complement axiom is asserted.
    </dd>
   </dl>
   <dl class="description">
@@ -38558,15 +38304,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This generic datum is not asserted to be an indicator result or DPPInformation. The existing battery-specific RecycledContentInformation class is unchanged; any future relationship between the classes requires separate approval.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-007 consolidated human-gate decision, 2026-10-09
+    This general datum is separate from the battery-specific RecycledContentInformation class. It has no asserted indicator-result or DPPInformation superclass.
    </dd>
   </dl>
   <dl class="description">
@@ -38589,7 +38327,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This is a calculated composition indicator, not an intrinsic quality. Detailed circularity and resource-flow semantics are deferred to CEON/BONSAI.
+    This is a calculated composition indicator rather than an intrinsic quality. Circularity and resource-flow assertions require a corresponding process or flow model.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -38601,9 +38339,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
    </dd>
    <dd>
     BatteryPass-ready Data Attribute Long List v1.3, attributes 48-54
-   </dd>
-   <dd>
-    MKB2 SRC-005/SRC-006 approved legacy indicator-result bridge, 2026-09-16
    </dd>
   </dl>
   <dl class="description">
@@ -38626,15 +38361,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Post-gate accepted. Recycled material and secondary material are not exclusive categories. Later: link to the recycling process/history. Do not assert disjointness from secondary material.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000175
+    Recycled and secondary material can overlap. No disjointness between them is asserted.
    </dd>
   </dl>
   <dl class="description">
@@ -38680,15 +38407,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    The exact directive-information subtype is intentionally not asserted in this increment.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
+    This information content entity specifies a reference flow. The ontology does not commit to a narrower directive-information subtype.
    </dd>
   </dl>
   <dl class="description">
@@ -38711,15 +38430,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 implementation. MKB-000181 and MKB-000182 are consolidated into this one generic process; at-home and on-the-go are source contexts, not subclasses. Later: model container or device, refilled material, location, agent, and context relations.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000181 and MKB-000182; SRC-002 Ellen MacArthur Foundation
+    The same process class covers at-home and on-the-go refilling. These are occurrence contexts and do not define distinct subclasses.
    </dd>
   </dl>
   <dl class="description">
@@ -38841,15 +38552,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 implementation. Refusal process represents the actual intentional refusal occurrence. It does not represent the strategy specification or objective specification that motivates, enables, or encourages that occurrence. Later: add agent, refused entity or service, and avoidance-objective relations.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000184; SRC-001 Circular Berlin
+    This class denotes the actual intentional refusal occurrence. A strategy or objective that motivates or prescribes refusal is a separate information entity.
    </dd>
   </dl>
   <dl class="description">
@@ -38875,15 +38578,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 addition derived from the MKB-000184 RefusalProcess review and the 2026-09-04 Batch 3 review. Relations to refusal processes, resource-input-reduction objectives, design specifications, affected product features, and realization remain deferred. Do not assert that every refusal process realizes a refusal strategy specification or add another logical relation between these classes in this batch.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 human-gate modelling refinement derived from MKB-000184 and the 2026-09-04 Batch 3 review
+    This plan specification prescribes a refusal strategy. A refusal occurrence need not realize such a strategy, and the ontology asserts no universal realization link.
    </dd>
   </dl>
   <dl class="description">
@@ -39048,14 +38743,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     Interpret consistently with MatSus remanufacturing process MATSUS_0000036. Do not assert equivalence with the distinct remanufacturing definition in Regulation (EU) 2024/1781. Typical bearers are used products and components.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MatSus MKB2 SRC-007/008 human-gate decisions, October 2026
-   </dd>
-  </dl>
   <dl>
    <dt>
     Example
@@ -39084,18 +38771,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Remanufacturing is distinct from refurbishment: this class requires reprocessing to meet the performance and quality requirements of an equivalent new product, whereas refurbishment restores performance or functionality within the originally intended use and performance range. Regulation (EU) 2024/1781 uses remanufacturing for actions that produce a new product and include at least one substantial change affecting safety, performance, purpose, or type; that regulatory meaning is not adopted as an equivalent definition here. No equivalence, subclass, or disjointness relation with refurbishment is asserted. The separate remanufacturability disposition candidate remains deferred.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000189; SRC-003 European Environment Agency
-   </dd>
-   <dd>
-    MKB2 SRC-007 consolidated human-gate decision, 2026-10-09
+    Remanufacturing requires reprocessing to meet the performance and quality requirements of an equivalent new product. Refurbishment restores performance or functionality within the originally intended use and performance range. Regulation (EU) 2024/1781 uses a different remanufacturing scope, requiring a new product and a substantial change affecting safety, performance, purpose or type. No equivalence, subclass or disjointness relationship with refurbishment is asserted.
    </dd>
   </dl>
   <dl class="description">
@@ -39147,6 +38823,14 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">A piece of DPP information about how to repair a product.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    This term denotes information about how to repair and belongs to the DPP information branch. Repair occurrences and repairability dispositions are separate entities. No narrower directive-information placement is asserted.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -39215,14 +38899,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     Typical bearers are objects and aggregates. Repair may require spare parts, tools and expertise. Repairability is distinct from assignment to a repair program and from a repairability assessment result.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MatSus MKB2 SRC-007/008 human-gate decisions, October 2026
-   </dd>
-  </dl>
   <dl>
    <dt>
     Example
@@ -39246,22 +38922,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">A planned process in which a product, component, or material is prepared or modified so that it can fulfil a purpose different from its preceding intended purpose.</span>
   </div>
-  <dl>
-   <dt>
-    editorial note
-   </dt>
-   <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 implementation. No maintained compatible repurposing-process class was verified in the reviewed sources. Later: represent prior purpose, new purpose, participants, inputs, and outputs.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000202; SRC-001 Circular Berlin
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -39326,18 +38986,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 implementation. This is a calculated result datum, not an intrinsic efficiency quality. Later: model numerator or output, resource input, method, boundary, unit, time interval, and calculation relations.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000205; SRC-001 Circular Berlin; UNEP domain meaning
-   </dd>
-   <dd>
-    MKB2 SRC-005/SRC-006 approved legacy indicator-result bridge, 2026-09-16
+    This is a calculated result datum. Interpretation depends on its numerator or output, resource input, method, boundary, unit and time interval.
    </dd>
   </dl>
   <dl class="description">
@@ -39366,15 +39015,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Post-gate accepted. Keep assessment distinct from the process and its objective specification. Later: model the evaluated process or system, baseline, comparison conditions and output datum.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000180-ASS
+    The assessment evaluates resource-input reduction and is distinct from both the performance of a reduction process and the specification of its objective. Comparison depends on the evaluated system or process, baseline and conditions.
    </dd>
   </dl>
   <dl class="description">
@@ -39397,15 +39038,15 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Example: reduce virgin aluminium input by 20% relative to the 2025 baseline. Later: relate the objective specification to the targeted process or system, baseline, reduction amount and unit. No separate resource-input reduction strategy specification is required.
+    A reduction strategy may prescribe actions to achieve it, without requiring a separate resource-input reduction strategy class.
    </dd>
   </dl>
-  <dl class="definedBy">
+  <dl>
    <dt>
-    Source
+    Example
    </dt>
    <dd>
-    MKB1 IR2 Class Review: MKB-000180-OBJ
+    <pre>An objective to reduce virgin aluminium input by 20% relative to the 2025 baseline.</pre>
    </dd>
   </dl>
   <dl class="description">
@@ -39428,15 +39069,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized MKB1 IR2 Batch 3 implementation. Keep this process distinct from resource-input reduction assessment MATSUS_0000005 and resource-input reduction objective specification MATSUS_0000006. Later: model the affected process or system, material input, stated baseline, comparison conditions, and comparable output or function.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000180; SRC-001 Circular Berlin
+    This is the process of reducing resource input, distinct from assessing a reduction or specifying a reduction objective. Interpret comparisons against the stated baseline, conditions and comparable output or function.
    </dd>
   </dl>
   <dl class="description">
@@ -39490,14 +39123,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
    </dt>
    <dd>
     Bearers may include objects, aggregates and portions of matter. Distinguish capability from actual reuse and designation for reuse. EU Waste Framework Directive reuse terminology is narrower, focusing on non-waste products or components reused for the same purpose.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MatSus MKB2 SRC-007/008 human-gate decisions, October 2026
    </dd>
   </dl>
   <dl>
@@ -39745,15 +39370,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Risk assessment is a process; risk estimate is information resulting from such an assessment.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    Risk assessment denotes the process. Its risk estimate is resulting information. This distinction matters for interpreting the conceptual SSbD correspondence, since its environmental risk assessment uses estimate-like wording.
    </dd>
   </dl>
   <dl class="description">
@@ -39776,15 +39393,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Qualitative estimates are allowed. A quantitative risk estimate may additionally be typed as assessment result datum or indicator result when warranted; no disjointness is asserted.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    A risk estimate may be qualitative. A quantitative estimate may also be typed as an assessment result datum or indicator result when warranted. No disjointness is asserted. SSbD risk assessments denote processes rather than these findings.
    </dd>
   </dl>
   <dl class="description">
@@ -39987,15 +39596,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This class is an umbrella: it does not assert regulatory compliance and does not require all three child kinds.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    This umbrella class neither entails regulatory compliance nor requires all three child kinds. The SSbD correspondence is conceptual and carries no inherited restrictions.
    </dd>
   </dl>
   <dl class="description">
@@ -40363,15 +39964,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Post-gate accepted as a positive material category rather than a complement of virgin material. Later: represent suitability or intended use only when a stable relation pattern is selected. Do not assert disjointness from recycled material.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000223
+    Secondary material is a positive recovery-derived category rather than the complement of virgin material. It may also be recycled material.
    </dd>
   </dl>
   <dl class="description">
@@ -40404,14 +39997,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
    </dt>
    <dd>
     European circular-economy terminology commonly uses 'secondary raw material' for recovery-derived material returned to production. This class applies the LOG raw-material-role pattern to the existing MatSus secondary material class. No equivalence with recovered material or recycled material is asserted.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000224; SRC-002 Ellen MacArthur Foundation
    </dd>
   </dl>
   <dl class="description">
@@ -41140,7 +40725,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This primitive specialization is not equivalent to PMDco dividing or separating. Its parent is PMD_0000614 because that class explicitly covers shear cutting, splitting, tearing, and breaking; no sorting, stream-separation, recycling-context, or product-shape restriction is asserted.
+    PMDco dividing includes mechanical shear cutting, splitting, tearing and breaking, so shredding specializes that process without being equivalent to dividing or separating. No sorting, stream-separation, recycling-context or product-shape restriction is asserted.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -41761,15 +41346,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This is a thin interoperability anchor. No method, criterion, child, or specialized-result axioms are added in this increment.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    This class provides a general social sustainability assessment anchor. Its SSbD correspondence is annotation-only, and no method, criterion, specialized result or child is specified.
    </dd>
   </dl>
   <dl class="description">
@@ -42082,15 +41659,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. This is an information content entity and is not a subclass of sorting process. Later: relate the method specification to the sorting process it prescribes. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000231; SRC-001 Circular Berlin; Master Analysis row 106
+    A sorting method specification is directive information describing how to sort. It is placed under plan specification rather than under the sorting process it can prescribe.
    </dd>
   </dl>
   <dl class="description">
@@ -42113,15 +41682,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. No acceptable maintained equivalent was found. Later: connect criteria or method specifications and sorted inputs and outputs. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000231; SRC-001 Circular Berlin; Master Analysis row 106
+    This process performs sorting. The criteria or method specification and the identities of the sorted inputs and outputs belong to the description of an occurrence and are not further constrained here.
    </dd>
   </dl>
   <dl class="description">
@@ -43324,9 +42885,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <h3>storage function<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/pmd/co/PMD_0040151</p>
   <div class="comment">
-   <span class="markdown">Namespace/version anomaly: this PMDco-namespace class is present in this combined ontology via LOGao, but is absent from the compared PMDco release used for validation (pmdco-full.ttl). It is retained for LOGao compatibility only, must not be treated as a stable PMDco backbone anchor, and should not be used to justify broader PMDco restructuring without manual review.</span>
-  </div>
-  <div class="comment">
    <span class="markdown">function of an material entity to store other material entities</span>
   </div>
   <dl>
@@ -43334,7 +42892,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    LOG compatibility exception
+    LOGao supplies this PMDco-namespace class for compatibility. It is absent from the pinned PMDco release and should not be used as an authoritative PMDco backbone class without checking the upstream release.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -43342,7 +42900,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     Source
    </dt>
    <dd>
-    Supplied via LOGao; absent from the PMDco release in use for comparison.
+    <a href="https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e">https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e</a>
    </dd>
   </dl>
   <dl class="description">
@@ -43781,15 +43339,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. Recurring-generation-pattern analysis is outside this definition. Later: consider recurring-source analysis as a sibling class. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000236; SRC-001 Circular Berlin; Master Analysis row 107
+    Recurring patterns of waste generation fall outside this definition.
    </dd>
   </dl>
   <dl class="description">
@@ -43897,6 +43447,14 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">A DPP that is about a chemical substance.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    MatSus uses a necessary IAO aboutness restriction to the PMDco-imported chemical substance anchor. Aboutness alone does not establish membership in this passport subtype.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -44219,9 +43777,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <h3>supply chain objective specification<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/pmd/co/PMD_0040129</p>
   <div class="comment">
-   <span class="markdown">Namespace/version anomaly: this PMDco-namespace class is present in this combined ontology via LOGao, but is absent from the compared PMDco release used for validation (pmdco-full.ttl). It is retained for LOGao compatibility only, must not be treated as a stable PMDco backbone anchor, and should not be used to justify broader PMDco restructuring without manual review.</span>
-  </div>
-  <div class="comment">
    <span class="markdown">objective specification that prescribes what the outcome of a supply chain process should be</span>
   </div>
   <dl>
@@ -44229,7 +43784,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    LOG compatibility exception
+    LOGao supplies this PMDco-namespace class for compatibility. It is absent from the pinned PMDco release and should not be used as an authoritative PMDco backbone class without checking the upstream release.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -44237,7 +43792,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     Source
    </dt>
    <dd>
-    Supplied via LOGao; absent from the PMDco release in use for comparison.
+    <a href="https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e">https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e</a>
    </dd>
   </dl>
   <dl class="description">
@@ -44551,15 +44106,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This class does not require all three dimensions, and its aspect branches are neither disjoint nor exhaustive.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    An assessment need not cover all three sustainability dimensions. The aspect branches are neither disjoint nor exhaustive, and the conceptual SSbD correspondence does not carry its dimension restrictions.
    </dd>
   </dl>
   <dl class="description">
@@ -44588,15 +44135,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Ordinary material-characterization assays are not subclasses merely because they measure functional properties. PMDco assays and their results may be subprocesses or evidence when a concrete assessment uses them.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    Functionality assessment here requires a sustainability or safe-and-sustainable-by-design decision context. Ordinary characterization assays can provide evidence or occur as subprocesses without automatically falling under this class.
    </dd>
   </dl>
   <dl class="description">
@@ -44714,14 +44253,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">A directive information entity that specifies which processes or activities are included in or excluded from the system evaluated by a life cycle assessment.</span>
   </div>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -44742,15 +44273,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This is a generic system-model class. A separate lifecycle system model is intentionally deferred.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
+    This information class models systems generically, including in lifecycle contexts. No separate lifecycle-system-model subclass is asserted.
    </dd>
   </dl>
   <dl class="description">
@@ -45449,15 +44972,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. This is intentionally a broad provisional subtype. Later: add fibre, composition, or product-type refinements only from concrete use cases. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000249; SRC-001 Circular Berlin; Master Analysis row 111
+    This waste subtype has broad scope and does not impose fibre, composition, or product-type criteria beyond its definition.
    </dd>
   </dl>
   <dl class="description">
@@ -47713,14 +47228,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     European regulatory and circular-economy terminology uses 'virgin material' in ways that may overlap with 'primary material', particularly when distinguishing material without recovered or recycled origin. MatSus currently asserts no equivalence, disjointness or hierarchy between virgin material and primary material. Sector-specific legal classifications may impose additional conditions.
    </dd>
   </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000261; SRC-002 Ellen MacArthur Foundation; SRC-003 European Environment Agency
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     has super-classes
@@ -48159,15 +47666,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. Analysis is an assay, not the information output itself. Later: add evaluant, method, and output-datum relations using a concrete example. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000236; SRC-001 Circular Berlin; Master Analysis row 107
+    Waste analysis is an assay. Its evaluand, method and information outputs are distinct from the analysis process.
    </dd>
   </dl>
   <dl class="description">
@@ -48199,18 +47698,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    The generic waste collection class remains outside the end of use management hierarchy because waste collection also applies to production, construction, process, and other waste streams that are not necessarily post-use.
-   </dd>
-   <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. This is a supporting process with no standalone MKB ID. Later: add waste participant, origin, destination, and responsible-agent relations. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: supporting waste process; human-gate Closure related-terms decision
+    Generic waste collection also covers production, construction, process and other waste streams that need not arise after a use phase. It therefore sits outside the end-of-use management process hierarchy. A particular collection can qualify as end-of-use management when it handles waste arising after a use phase.
    </dd>
   </dl>
   <dl class="description">
@@ -48233,15 +47721,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. MKB-000085 is retained as provenance. Do not create an undefined generic elimination process. Later: link to a scoped waste target and boundary. Pollution-elimination modelling is deferred until a suitable pollution target pattern is established. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000085; SRC-002 Ellen MacArthur Foundation; Master Analysis row 56
+    This class specifies an objective for waste elimination. It does not denote a generic elimination process or extend the target to pollution without a separate scope specification.
    </dd>
   </dl>
   <dl class="description">
@@ -48264,15 +47744,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. Waste generation is not assumed to be planned production or synthesis. Later: distinguish planned and unplanned generation through context unless required otherwise. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000263; SRC-003 European Environment Agency; Master Analysis row 115
+    Waste generation can occur in planned or unplanned contexts. A waste-material output is required, without the process necessarily being production or synthesis.
    </dd>
   </dl>
   <dl class="description">
@@ -48295,18 +47767,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Waste status is contextual and role-based, not an intrinsic material kind. ENVO_01000665 waste role is reused through PMDco v3.1.2. The has role restriction is necessary only; do not assert equivalence. Because ENVO_01000665 is disjoint with a role borne by a PMDco portion of matter, do not classify a waste-role bearer as PMD_0000001 portion of matter. Do not make recovered material a subclass of waste material. Later: select a temporal or contextual model for acquiring and losing the role.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: supporting waste anchor; human-gate Closure; PMDco issue #485
-   </dd>
-   <dd>
-    MatSus approved ENVO waste-role migration, 2026-10-22; PMDco v3.1.2
+    Waste status is contextual and role-based. The ENVO waste-role restriction imported through PMDco v3.1.2 is necessary only. ENVO_01000665 is disjoint with a role borne by a PMDco portion of matter, so do not classify the bearer as PMD_0000001. Recovery provenance alone does not establish that a material still bears a waste role. This class does not encode role acquisition or loss.
    </dd>
   </dl>
   <dl class="description">
@@ -48335,15 +47796,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. This is an information artifact, not a process. Later: connect it to the prescribed process. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000264; SRC-001 Circular Berlin; SRC-003 European Environment Agency; Master Analysis row 116
+    This information artifact prescribes a waste prevention measure. The process that carries it out is a separate entity.
    </dd>
   </dl>
   <dl class="description">
@@ -48366,15 +47819,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. Keep the performed process distinct from its measure specification. Later: relate the process to targeted streams and prevention outcomes. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000264; SRC-001 Circular Berlin; SRC-003 European Environment Agency; Master Analysis row 116
+    This denotes a performed prevention process, distinct from the measure specification that prescribes how prevention should be carried out.
    </dd>
   </dl>
   <dl class="description">
@@ -48412,15 +47857,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. This is a supporting process with no standalone MKB ID. Later: add waste input and separated-stream output restrictions after example testing. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: supporting waste process; human-gate Closure related-terms decision
+    This is a sorting process specialized to waste material. No additional waste-input or separated-stream output restriction is asserted.
    </dd>
   </dl>
   <dl class="description">
@@ -49464,15 +48901,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. Zero waste is normative information content, not a material or process. Later: represent scope, baseline, and tolerated residual waste if needed. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000266; SRC-001 Circular Berlin; Master Analysis row 117
+    Zero waste is the objective expressed by directive information. Any scope, baseline, or tolerated residual waste belongs to the stated objective or application profile.
    </dd>
   </dl>
   <dl class="description">
@@ -49495,15 +48924,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    Human-gate-authorized provisional MKB1 IR2 waste implementation. PMDco issue #485 is ISSUE_SUBMITTED. Keep the strategy distinct from its objective. Later: relate it to the objective and prescribed prevention, reuse, and recovery processes. Later PMDco acceptance triggers migration or reconciliation of mappings, parents, and restrictions, not deletion of the MatSus specialization.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB1 IR2 Class Review: MKB-000266; SRC-001 Circular Berlin; Master Analysis row 117
+    The strategy specifies a plan to pursue a zero-waste objective. The objective and the performed prevention, reuse or recovery processes are distinct entities.
    </dd>
   </dl>
   <dl class="description">
@@ -49791,6 +49212,14 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">Relates composition information to a material entity that is a constituent or component part of the described whole.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    The domain uses the unversioned DPPO CompositionInformation IRI defined in dpp-info.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -49828,6 +49257,14 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">Relates composition information to the material entity whose composition is described.</span>
   </div>
+  <dl>
+   <dt>
+    editorial note
+   </dt>
+   <dd>
+    The domain uses the unversioned DPPO CompositionInformation IRI defined in dpp-info.
+   </dd>
+  </dl>
   <dl class="definedBy">
    <dt>
     Source
@@ -50221,14 +49658,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
    </dt>
    <dd>
     This relation does not assert parthood, arithmetic summation, exhaustive coverage, or transitivity.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
    </dd>
   </dl>
   <div class="description">
@@ -50759,15 +50188,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    The evaluand may be a material, product, process, or represented lifecycle system. This relation does not make the evaluand a participant, input, material evaluant, or information-content subject. The relation is optional on assessment instances. No inverse is introduced in this increment.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    An evaluand may be a material, product, process, or represented lifecycle system. This optional relation does not imply participation, input, material-evaluant status, or information aboutness. Its SSbD correspondence is non-entailing and does not carry proper-overlap or PROV domain and range semantics. No inverse is asserted.
    </dd>
   </dl>
   <div class="description">
@@ -51418,15 +50839,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This relation expresses methodological governance, not aboutness, parthood, or a value-specification link. No inverse is introduced because no approved competency question requires one.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-005/SRC-006 final human decision, 2026-09-16
+    This links an indicator result to the metric specification governing it. It expresses methodological governance rather than aboutness, parthood or a link to the value specification carrying the result. SSbD and CLEO do not supply a property with this scope. No inverse is asserted.
    </dd>
   </dl>
   <div class="description">
@@ -53728,15 +53141,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     editorial note
    </dt>
    <dd>
-    This relation does not imply authorization, formal selection, uniqueness, or execution of the recommended process. It is not functional and no inverse is introduced in this increment.
-   </dd>
-  </dl>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 end-of-use architecture final human decision, 2026-09-20
+    A recommendation identifies a suitable end-of-use management process without authorizing, formally selecting, or executing it. Multiple pathways may be recommended. No functionality or inverse-property axiom is asserted.
    </dd>
   </dl>
   <div class="description">
@@ -54055,15 +53460,12 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
  <div class="entity" id="https://w3id.org/pmd/co/PMD_0040122">
   <h3>role specified by<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/pmd/co/PMD_0040122</p>
-  <div class="comment">
-   <span class="markdown">Namespace/version anomaly: this PMDco-namespace object property is supplied through LOGao but is absent from the compared PMDco release used for validation. It is retained for LOGao compatibility only and must not be treated as a stable PMDco backbone property without manual review.</span>
-  </div>
   <dl>
    <dt>
     editorial note
    </dt>
    <dd>
-    LOG compatibility exception
+    LOGao supplies this PMDco-namespace object property for compatibility. It is absent from the pinned PMDco release and should not be used as an authoritative PMDco backbone property without checking the upstream release.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -54071,7 +53473,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     Source
    </dt>
    <dd>
-    Supplied via LOGao; absent from the PMDco release in use for comparison.
+    <a href="https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e">https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e</a>
    </dd>
   </dl>
   <div class="description">
@@ -54153,15 +53555,12 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
  <div class="entity" id="https://w3id.org/pmd/co/PMD_0040121">
   <h3>specifies role<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/pmd/co/PMD_0040121</p>
-  <div class="comment">
-   <span class="markdown">Namespace/version anomaly: this PMDco-namespace object property is supplied through LOGao but is absent from the compared PMDco release used for validation. It is retained for LOGao compatibility only and must not be treated as a stable PMDco backbone property without manual review.</span>
-  </div>
   <dl>
    <dt>
     editorial note
    </dt>
    <dd>
-    LOG compatibility exception
+    LOGao supplies this PMDco-namespace object property for compatibility. It is absent from the pinned PMDco release and should not be used as an authoritative PMDco backbone property without checking the upstream release.
    </dd>
   </dl>
   <dl class="definedBy">
@@ -54169,7 +53568,7 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
     Source
    </dt>
    <dd>
-    Supplied via LOGao; absent from the PMDco release in use for comparison.
+    <a href="https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e">https://github.com/materialdigital/logistics-application-ontology/commit/0c89424ffc17096599d5bfdcfba783686494d49e</a>
    </dd>
   </dl>
   <div class="description">
@@ -55539,14 +54938,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">An impact category concerning potential effects associated with changes in the climate system.</span>
   </div>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     belongs to
@@ -55557,9 +54948,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
    <dt>
     has facts
    </dt>
-   <dd>
-    <a href="http://purl.org/dc/terms/source" target="_blank" title="http://purl.org/dc/terms/source">source</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"MKB2 SRC-006 LCA architecture final human decision, 2026-09-18"</span>
-   </dd>
    <dd>
     <a href="http://www.w3.org/2004/02/skos/core#definition" target="_blank" title="http://www.w3.org/2004/02/skos/core#definition">definition</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"An impact category concerning potential effects associated with changes in the climate system."@en</span>
    </dd>
@@ -55929,14 +55317,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
   <div class="comment">
    <span class="markdown">A metric specification for global warming potential evaluated over a 100-year time horizon.</span>
   </div>
-  <dl class="definedBy">
-   <dt>
-    Source
-   </dt>
-   <dd>
-    MKB2 SRC-006 LCA architecture final human decision, 2026-09-18
-   </dd>
-  </dl>
   <dl class="description">
    <dt>
     belongs to
@@ -55949,9 +55329,6 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
    </dt>
    <dd>
     <a href="#http://purl.obolibrary.org/obo/IAO_0000136" title="http://purl.obolibrary.org/obo/IAO_0000136">is about</a> <sup class="type-op" title="object property">op</sup> <a href="#MATSUS_0000078" title="https://w3id.org/pmd/matsus/MATSUS_0000078">climate change</a> <sup class="type-ni" title="named individual">ni</sup>
-   </dd>
-   <dd>
-    <a href="http://purl.org/dc/terms/source" target="_blank" title="http://purl.org/dc/terms/source">source</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"MKB2 SRC-006 LCA architecture final human decision, 2026-09-18"</span>
    </dd>
    <dd>
     <a href="http://www.w3.org/2004/02/skos/core#definition" target="_blank" title="http://www.w3.org/2004/02/skos/core#definition">definition</a> <sup class="type-ap" title="annotation property">ap</sup> <span class="literal">"A metric specification for global warming potential evaluated over a 100-year time horizon."@en</span>
@@ -56454,24 +55831,24 @@ The phase boundary between Fe3C and Fe of a pearlite lamellae.</pre>
 </div><div xmlns:widoco="https://w3id.org/widoco/vocab#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="swrlrules">
  <h3 id="swrlrules" class="list">SWRL rules</h3>
  <ul class="hlist">
-  <li><a href="#d4e61510">Rule #1</a></li>
-  <li><a href="#d4e61583">Rule #2</a></li>
-  <li><a href="#d4e61656">Rule #3</a></li>
-  <li><a href="#d4e61729">Rule #4</a></li>
+  <li><a href="#d4e59129">Rule #1</a></li>
+  <li><a href="#d4e59202">Rule #2</a></li>
+  <li><a href="#d4e59275">Rule #3</a></li>
+  <li><a href="#d4e59348">Rule #4</a></li>
  </ul>
- <div class="entity" id="d4e61510">
+ <div class="entity" id="d4e59129">
   <h3>Rule #1<span class="backlink">back to <a href="#toc">ToC</a> or <a href="#swrlrules">SWRL ToC</a> </span></h3>
   <p><a href="#http://purl.obolibrary.org/obo/BFO_0000016" title="http://purl.obolibrary.org/obo/BFO_0000016">disposition</a> <sup class="type-c" title="class">c</sup>(?d) , <a href="#http://purl.obolibrary.org/obo/RO_0000053" title="http://purl.obolibrary.org/obo/RO_0000053">has characteristic</a> <sup class="type-op" title="object property">op</sup>(?e,?d) -&gt; <a href="#http://purl.obolibrary.org/obo/RO_0000091" title="http://purl.obolibrary.org/obo/RO_0000091">has disposition</a> <sup class="type-op" title="object property">op</sup>(?e,?d)</p>
  </div>
- <div class="entity" id="d4e61583">
+ <div class="entity" id="d4e59202">
   <h3>Rule #2<span class="backlink">back to <a href="#toc">ToC</a> or <a href="#swrlrules">SWRL ToC</a> </span></h3>
   <p><a href="#http://purl.obolibrary.org/obo/BFO_0000019" title="http://purl.obolibrary.org/obo/BFO_0000019">quality</a> <sup class="type-c" title="class">c</sup>(?d) , <a href="#http://purl.obolibrary.org/obo/RO_0000053" title="http://purl.obolibrary.org/obo/RO_0000053">has characteristic</a> <sup class="type-op" title="object property">op</sup>(?e,?d) -&gt; <a href="#http://purl.obolibrary.org/obo/RO_0000086" title="http://purl.obolibrary.org/obo/RO_0000086">has quality</a> <sup class="type-op" title="object property">op</sup>(?e,?d)</p>
  </div>
- <div class="entity" id="d4e61656">
+ <div class="entity" id="d4e59275">
   <h3>Rule #3<span class="backlink">back to <a href="#toc">ToC</a> or <a href="#swrlrules">SWRL ToC</a> </span></h3>
   <p><a href="#http://purl.obolibrary.org/obo/BFO_0000023" title="http://purl.obolibrary.org/obo/BFO_0000023">role</a> <sup class="type-c" title="class">c</sup>(?d) , <a href="#http://purl.obolibrary.org/obo/RO_0000053" title="http://purl.obolibrary.org/obo/RO_0000053">has characteristic</a> <sup class="type-op" title="object property">op</sup>(?e,?d) -&gt; <a href="#http://purl.obolibrary.org/obo/RO_0000087" title="http://purl.obolibrary.org/obo/RO_0000087">has role</a> <sup class="type-op" title="object property">op</sup>(?e,?d)</p>
  </div>
- <div class="entity" id="d4e61729">
+ <div class="entity" id="d4e59348">
   <h3>Rule #4<span class="backlink">back to <a href="#toc">ToC</a> or <a href="#swrlrules">SWRL ToC</a> </span></h3>
   <p><a href="#http://purl.obolibrary.org/obo/BFO_0000034" title="http://purl.obolibrary.org/obo/BFO_0000034">function</a> <sup class="type-c" title="class">c</sup>(?d) , <a href="#http://purl.obolibrary.org/obo/RO_0000053" title="http://purl.obolibrary.org/obo/RO_0000053">has characteristic</a> <sup class="type-op" title="object property">op</sup>(?e,?d) -&gt; <a href="#http://purl.obolibrary.org/obo/RO_0000085" title="http://purl.obolibrary.org/obo/RO_0000085">has function</a> <sup class="type-op" title="object property">op</sup>(?e,?d)</p>
  </div>
