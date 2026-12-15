@@ -1,9 +1,123 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mat.Sus documentation - latest</title>
-<style>body{font-family:sans-serif;max-width:760px;margin:3rem auto;padding:0 1rem}
-li{margin:.75rem 0}a{color:#0657a3}</style></head>
-<body><h1>Mat.Sus documentation</h1><p>Documentation build: <strong>latest</strong></p>
-<ul><li><a href="doc/">Ontology reference (WIDOCO)</a></li>
-<li><a href="patterns/">Interactive modelling patterns</a></li></ul></body></html>
+<title>MatSus documentation - latest</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 880px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+  color: #24292f;
+  background: white;
+  line-height: 1.65;
+}
+h1 { font-size: 2rem; margin-bottom: 0; }
+h2 { font-size: 1.35rem; margin-top: 2rem; }
+a { color: #0657a3; }
+header, section {
+  border-bottom: 1px solid #d0d7de;
+  padding-bottom: 1rem;
+}
+.subtitle, figcaption, .version { color: #57606a; }
+.scope {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 1.5rem;
+}
+figure { margin: 0; }
+figure img { width: 100%; height: auto; }
+figcaption { font-size: .85rem; text-align: center; }
+dt { font-weight: 600; }
+dd { margin: 0 0 .65rem; }
+li { margin: .4rem 0; }
+footer { margin-top: 1.5rem; font-size: .9rem; }
+@media(max-width: 640px) {
+  .scope { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>MatSus</h1>
+<p class="subtitle">Material Sustainability Application Ontology</p>
+<p class="version">Documentation build: <strong>latest</strong></p>
+</header>
+<main>
+
+<section>
+<h2>About MatSus</h2>
+<p>MatSus is a material-centred application ontology based on the
+<a href="https://github.com/materialdigital/core-ontology">Platform MaterialDigital Core Ontology (PMDco)</a>.
+It aims to connect materials science and engineering with
+sustainability-related properties, processes, assessments and information
+across material life cycles.</p>
+<p>MatSus is under active development.</p>
+</section>
+
+<section>
+<h2>Scope</h2>
+<p>MatSus approaches material sustainability through six conceptual dimensions.</p>
+<div class="scope">
+<figure>
+<img src="assets/material-sustainability-scope.svg"
+alt="Six conceptual dimensions of material sustainability">
+<figcaption>Conceptual scope of MatSus</figcaption>
+</figure>
+<dl>
+<dt>Circularity</dt><dd>Recyclability and secondary resources</dd>
+<dt>Footprint</dt><dd>Resource intensity and emission metrics</dd>
+<dt>Parsimony</dt><dd>Material reduction and lean engineering</dd>
+<dt>Longevity</dt><dd>Durability and service life</dd>
+<dt>Resource Security</dt><dd>Sourcing provenance and supply criticality</dd>
+<dt>Material Stewardship</dt><dd>Toxicity and environmental safety</dd>
+</dl>
+</div>
+<p>These dimensions guide ontology development.
+Implementation coverage currently varies across them.</p>
+</section>
+
+<section>
+<h2>How to use and explore</h2>
+<ul>
+<li><a href="doc/">Ontology reference (WIDOCO)</a></li>
+<li><a href="https://github.com/materialdigital/material-sustainability-application-ontology/releases">Versions and releases</a></li>
+<li><a href="https://github.com/materialdigital/material-sustainability-application-ontology">Ontology files and source repository</a></li>
+</ul>
+</section>
+
+<section>
+<h2>Modelling patterns and examples</h2>
+<p>Explore modelling patterns, example data and semantic graph visualizations.</p>
+<ul>
+<li><a href="patterns/">Interactive modelling patterns</a></li>
+</ul>
+</section>
+
+<section>
+<h2>Repository and technical resources</h2>
+<ul>
+<li><a href="https://github.com/materialdigital/material-sustainability-application-ontology">GitHub repository</a></li>
+<li><a href="https://github.com/materialdigital/material-sustainability-application-ontology/tree/main/src/ontology">Ontology development sources (main)</a></li>
+<li><a href="https://github.com/INCATools/ontology-development-kit">Ontology Development Kit (ODK)</a></li>
+</ul>
+</section>
+
+<section>
+<h2>Contribute and collaborate</h2>
+<ul>
+<li><a href="https://github.com/materialdigital/material-sustainability-application-ontology/issues">Report issues or request terms</a></li>
+<li><a href="https://github.com/materialdigital/material-sustainability-application-ontology/blob/main/CONTRIBUTING.md">Contribution guidelines</a></li>
+<li><a href="https://www.lists.kit.edu/sympa/subscribe/ontology-playground?previous_action=info">PMD Ontology Playground</a></li>
+<li><a href="mailto:info@material-digital.de">Contact Platform MaterialDigital</a></li>
+</ul>
+</section>
+
+</main>
+<footer>MatSus &middot; Platform MaterialDigital</footer>
+</body>
+</html>
