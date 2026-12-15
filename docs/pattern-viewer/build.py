@@ -191,29 +191,45 @@ Hierarchy views add asserted ontology axioms for the whole pattern.</p>
 <div class="triples"></div></details></section>'''
 
 
-def page(title, content, prefix, graph=False):
+def page(title, content, prefix, graph=False, documentation_url=None):
     scripts = ''
     if graph:
         scripts = ''.join(f'<script defer src="{prefix}vendor/{name}"></script>'
                           for name in LIBRARIES if name.endswith('.js'))
         scripts += f'<script defer src="{prefix}viewer.js"></script>'
+    documentation = ''
+    if documentation_url:
+        href = html.escape(prefix + documentation_url, quote=True)
+        documentation = f' &middot; <a href="{href}">Ontology documentation</a>'
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} | Mat.Sus</title>
 <link rel="stylesheet" href="{prefix}viewer.css">{scripts}</head>
-<body><header class="site"><a href="{prefix}index.html">Mat.Sus patterns</a></header>
+<body><header class="site"><a href="{prefix}index.html">Mat.Sus patterns</a>{documentation}</header>
 <main><h1>{html.escape(title)}</h1>{content}</main></body></html>'''
 
 
-def build_pattern(key, config, ontology, output):
+def build_pattern(key, config, ontology, output, documentation_url=None):
     source = ROOT / 'patterns' / key
-    dest = output / 'patterns' / key
+    dest = output / key
     dest.mkdir(parents=True, exist_ok=True)
     for name in ('diagrams', 'validation'):
         if (source / name).is_dir():
             shutil.copytree(source / name, dest / name, dirs_exist_ok=True,
                             ignore=shutil.ignore_patterns('__pycache__'))
+    queries = dest / 'validation' / 'queries'
+    if queries.is_dir():
+        items = ''.join(
+            f'<li><a href="{html.escape(path.name, quote=True)}">{html.escape(path.name)}</a></li>'
+            for path in sorted(queries.glob('*.sparql'))
+        )
+        query_index = f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(config['title'])} validation queries | Mat.Sus</title></head>
+<body><main><h1>{html.escape(config['title'])} validation queries</h1>
+<p><a href="../../index.html">Back to the pattern</a></p><ul>{items}</ul></main></body></html>'''
+        (queries / 'index.html').write_text(query_index, encoding='utf-8')
     for name in ('shape.ttl', 'shape-data.ttl', 'pattern.md'):
         shutil.copyfile(source / name, dest / name)
     asserted = to_canonical_graph(parse(source / 'shape-data.ttl'))
@@ -262,7 +278,8 @@ def build_pattern(key, config, ontology, output):
         body = (f'<nav class="sources" aria-label="Pattern sources">{links}</nav>'
                 f'<div class="paired"><div class="figures">{only_figures}</div>'
                 f'{semantic(config.get("topics", {}))}</div><article id="guidance">{guidance}</article>')
-    (dest / 'index.html').write_text(page(config['title'], body, '../../', True), encoding='utf-8')
+    (dest / 'index.html').write_text(
+        page(config['title'], body, '../', True, documentation_url), encoding='utf-8')
     print(f'{key}: {data["assertedCount"]} asserted triples, {len(data["edges"])} graph records')
 
 
@@ -270,6 +287,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--closure', type=Path, required=True, help='Catalog-resolved ROBOT merge in Turtle')
     parser.add_argument('--output', type=Path, required=True)
+    parser.add_argument('--documentation-url',
+                        help='Optional documentation URL relative to the viewer root, e.g. ../doc/')
     parser.add_argument('--pilot', action='store_true', help='Build disposition assessment and P1 first')
     args = parser.parse_args()
     closure = parse(args.closure.resolve())
@@ -292,13 +311,14 @@ def main():
     if args.pilot:
         patterns = {k: patterns[k] for k in ('bb-end-of-use-assessment', 'component-end-of-use-provenance')}
     for key, config in patterns.items():
-        build_pattern(key, config, closure, output)
+        build_pattern(key, config, closure, output, args.documentation_url)
     links = ''.join(
-        f'<li><a href="patterns/{key}/index.html">{html.escape(config["title"])}</a></li>'
+        f'<li><a href="{key}/index.html">{html.escape(config["title"])}</a></li>'
         for key, config in patterns.items()
     )
     (output / 'index.html').write_text(page('Modelling patterns',
-        f'<p>Explore conceptual schematics and their source RDF.</p><ul>{links}</ul>', ''), encoding='utf-8')
+        f'<p>Explore conceptual schematics and their source RDF.</p><ul>{links}</ul>',
+        '', documentation_url=args.documentation_url), encoding='utf-8')
 
 
 if __name__ == '__main__':

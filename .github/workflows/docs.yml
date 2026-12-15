@@ -36,6 +36,7 @@
 # │  /                         root index — lists all versions           │
 # │  /dev/                     always the latest build from main (push) │
 # │  /dev/doc/                 Widoco HTML — development version         │
+# │  /dev/patterns/            interactive modelling-pattern viewer      │
 # │  /dev/doc/ontology.ttl     TTL (served by Widoco)                   │
 # │  /dev/doc/ontology.jsonld  JSON-LD (served by Widoco)               │
 # │  /dev/doc/ontology.rdf     RDF/XML (served by Widoco)               │
@@ -64,6 +65,15 @@ on:
   # qc.yml passes no version → docs are published under /latest/.
   repository_dispatch:
     types: [trigger-docs]
+
+  # Documentation-only changes publish directly, without rebuilding ontology
+  # distributions in qc.yml.
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/docs.yml
+      - docs/pattern-viewer/**
+      - patterns/**
 
   # ── Manual trigger ────────────────────────────────────────────────────────
   workflow_dispatch:
@@ -160,6 +170,24 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install pattern documentation dependencies
+        run: |
+          python -m pip install --disable-pip-version-check \
+            -r docs/pattern-viewer/requirements.txt \
+            "playwright==1.55.0" "pyshacl>=0.30,<1"
+          python -m playwright install --with-deps chromium
+
       # ── Fetch existing gh-pages content ───────────────────────────────────
       # We need the list of already-published versions so we can regenerate
       # the root index.html with all versions (old + new).
@@ -181,6 +209,11 @@ jobs:
         run: |
           wget -q -O widoco.jar \
             https://github.com/dgarijo/Widoco/releases/download/v1.4.25/widoco-1.4.25-jar-with-dependencies_JDK-11.jar
+
+      - name: Download ROBOT
+        run: |
+          wget -q -O robot.jar \
+            https://github.com/ontodev/robot/releases/download/v1.9.10/robot.jar
 
       # ── Build Widoco docs ─────────────────────────────────────────────────
       # Output goes to ./_site/<version>/doc/
@@ -215,6 +248,37 @@ jobs:
 
           cp "./_site/${VERSION}/doc/index-en.html" "./_site/${VERSION}/doc/index.html" || true
 
+      # Pattern profiles are asserted-data application checks. They use no
+      # SHACL inference and are distinct from the OWL reasoning in qc.yml.
+      - name: Validate Pattern 1 and Pattern 2 application profiles
+        run: |
+          python patterns/component-end-of-use-provenance/validation/run_queries.py
+          python -m pyshacl \
+            -s patterns/component-end-of-use-provenance/shape.ttl \
+            -i none -f human \
+            patterns/component-end-of-use-provenance/shape-data.ttl
+          python patterns/recycled-polymer-carbon-footprint-provenance/validation/run_queries.py
+          python -m pyshacl \
+            -s patterns/recycled-polymer-carbon-footprint-provenance/shape.ttl \
+            -i none -f human \
+            patterns/recycled-polymer-carbon-footprint-provenance/shape-data.ttl
+
+      - name: Build and verify interactive pattern documentation
+        run: |
+          VERSION="${{ needs.check.outputs.version }}"
+          java -jar robot.jar merge \
+            --input src/ontology/matsus-edit.owl \
+            --catalog src/ontology/catalog-v001.xml \
+            --output pattern-viewer-closure.ttl
+          python docs/pattern-viewer/build.py \
+            --closure pattern-viewer-closure.ttl \
+            --output "./_site/${VERSION}/patterns" \
+            --documentation-url ../doc/
+          python docs/pattern-viewer/integrate.py \
+            "./_site/${VERSION}" --version "${VERSION}"
+          python docs/pattern-viewer/check_site.py "./_site/${VERSION}"
+          python docs/pattern-viewer/check_browser.py "./_site/${VERSION}"
+
       # ── Update /dev/ ──────────────────────────────────────────────────────
       # Always mirrors the latest build. On a qc build (no version payload)
       # this is the only thing published — no versioned directory, no index
@@ -227,11 +291,10 @@ jobs:
           cp -r "./_site/${VERSION}" ./_site/dev
 
       # ── Build root index.html (release only) ─────────────────────────────
-      # Only regenerated when a real version is provided (release trigger).
-      # qc builds only update /dev/ and skip this step.
+      # Regenerated on every deployment so the development links are always
+      # present; release directories remain preserved by keep_files below.
       # ──────────────────────────────────────────────────────────────────────
       - name: Build root index.html
-        if: needs.check.outputs.version != 'latest'
         run: |
           VERSION="${{ needs.check.outputs.version }}"
 
@@ -243,7 +306,7 @@ jobs:
           # Collect versions from existing gh-pages + the one just built
           existing = set()
           for d in os.listdir("./gh-pages-existing"):
-              if os.path.isdir(f"./gh-pages-existing/{d}") and d not in ("latest", ".git"):
+              if os.path.isdir(f"./gh-pages-existing/{d}") and d not in ("latest", "dev", ".git"):
                   existing.add(d)
           existing.add(current)
           existing.discard("latest")
@@ -261,7 +324,9 @@ jobs:
               rows += f"""
                 <tr>
                   <td><strong>{v}</strong>{tag}</td>
-                  <td><a href="{v}/doc/">HTML Documentation</a></td>
+                  <td><a href="{v}/">Overview</a></td>
+                  <td><a href="{v}/doc/">Ontology reference</a></td>
+                  <td><a href="{v}/patterns/">Modelling patterns</a></td>
                 </tr>"""
 
           html = f"""<!DOCTYPE html>
@@ -283,13 +348,15 @@ jobs:
           <body>
             <h1>Ontology Documentation</h1>
             <p>
-              Development build: <a href="dev/doc/">dev/doc/</a>
-              &nbsp;&mdash;&nbsp; updated on every push to main
+              Development build: <a href="dev/">overview</a>
+              &nbsp;&middot;&nbsp; <a href="dev/doc/">ontology reference</a>
+              &nbsp;&middot;&nbsp; <a href="dev/patterns/">modelling patterns</a>
+              &nbsp;&mdash;&nbsp; updated on documentation and ontology publication events
             </p>
             <h2>Releases</h2>
             <table>
               <thead>
-                <tr><th>Version</th><th>Documentation</th></tr>
+                <tr><th>Version</th><th>Overview</th><th>Ontology</th><th>Patterns</th></tr>
               </thead>
               <tbody>{rows}
               </tbody>
