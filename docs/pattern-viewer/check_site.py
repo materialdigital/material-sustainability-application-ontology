@@ -31,11 +31,22 @@ def parse(path):
     return document
 
 
-def resolve_reference(page, reference, root):
+def split_reference(reference):
+    """Parse an HTML reference and return its normalized relative path."""
     parsed = urlsplit(reference)
-    if parsed.scheme or parsed.netloc or reference.startswith(('/', '//')):
+    # WIDOCO emits Windows-style relative hrefs even when it runs on Linux.
+    # Normalize only the path component so queries and fragments retain their
+    # URL semantics. Decode first so encoded backslashes cannot bypass the
+    # documentation-root traversal guard below.
+    path = unquote(parsed.path).replace('\\', '/')
+    return parsed, path
+
+
+def resolve_reference(page, reference, root):
+    parsed, path = split_reference(reference)
+    if parsed.scheme or parsed.netloc or path.startswith('/'):
         return None
-    target = (page.parent / unquote(parsed.path)).resolve() if parsed.path else page
+    target = (page.parent / path).resolve() if path else page
     try:
         target.relative_to(root)
     except ValueError as error:
