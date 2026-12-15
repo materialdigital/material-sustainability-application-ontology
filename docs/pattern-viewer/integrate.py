@@ -29,17 +29,17 @@ def add_pattern_navigation(path):
 
 
 def write_landing(root, version):
-    label = html.escape(version)
-    page = f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mat.Sus documentation - {label}</title>
-<style>body{{font-family:sans-serif;max-width:760px;margin:3rem auto;padding:0 1rem}}
-li{{margin:.75rem 0}}a{{color:#0657a3}}</style></head>
-<body><h1>Mat.Sus documentation</h1><p>Documentation build: <strong>{label}</strong></p>
-<ul><li><a href="doc/">Ontology reference (WIDOCO)</a></li>
-<li><a href="patterns/">Interactive modelling patterns</a></li></ul></body></html>
-'''
+    source_dir = Path(__file__).resolve().parent
+    assets = root / 'assets'
+    assets.mkdir(exist_ok=True)
+
+    name = 'material-sustainability-scope.svg'
+    (assets / name).write_bytes(
+        (source_dir / 'assets' / name).read_bytes()
+    )
+
+    page = (source_dir / 'landing.html').read_text(encoding='utf-8')
+    page = page.replace('{{VERSION}}', html.escape(version))
     (root / 'index.html').write_text(page, encoding='utf-8')
 
 
