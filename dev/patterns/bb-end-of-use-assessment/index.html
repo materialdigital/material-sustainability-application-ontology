@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>End-of-use disposition assessment and recommendation | Mat.Sus</title>
+<link rel="stylesheet" href="../viewer.css"><script defer src="../vendor/cytoscape.js"></script><script defer src="../vendor/elk.js"></script><script defer src="../viewer.js"></script></head>
+<body><header class="site"><a href="../index.html">Mat.Sus patterns</a> &middot; <a href="../../doc/">Ontology documentation</a></header>
+<main><h1>End-of-use disposition assessment and recommendation</h1><nav class="sources" aria-label="Pattern sources"><a href="shape-data.ttl">Source Turtle</a> · <a href="shape.ttl">SHACL profile</a></nav><div class="paired"><div class="figures"><section class="card schematic">
+<h3>End-of-use disposition assessment and recommendation</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button></div>
+<div class="image-viewport" style="--aspect: 2.7027027027027026" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/bb-matsus-end-of-use-assessment.svg" alt="End-of-use disposition assessment and recommendation"></div>
+</section></div><section class="card semantic" data-initial-topic="">
+<h3>Corresponding source-RDF graph</h3>
+<div class="controls" role="group" aria-label="Semantic graph controls">
+<label>View <select class="hierarchy"><option value="pattern">Pattern Only</option>
+<option value="direct">Direct Parents</option><option value="full">Full Hierarchy</option></select></label>
+<label>Topic <select class="topic"><option value="">All assertions</option></select></label>
+<button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-action="svg">Export SVG</button><button type="button" data-action="png">Export PNG</button></div>
+<p class="graph-status" role="status">Loading graph…</p>
+<p class="legend">Solid arrows show asserted properties. Dashed arrows show types.
+Blue arrows show ontology axioms. Dotted blue arrows show anonymous class expressions.
+Hierarchy views add asserted ontology axioms for the whole pattern.</p>
+<div class="graph-host" tabindex="0" aria-label="Semantic graph. Use arrow keys to pan and plus or minus to zoom."></div>
+<div class="inspection" role="status">Select a node or relationship to inspect it.</div>
+<details class="triple-details"><summary>Browse visible triples as text</summary>
+<label>Filter triples <input type="search" class="triple-search"></label>
+<div class="triples"></div></details></section></div><article id="guidance"><p>This building block describes a used component evaluated by an <strong>end of use disposition assessment</strong> (<code>MATSUS_0000062</code>). Its two outputs are a finding typed as <strong>assessment result information</strong> (<code>MATSUS_0000055</code>) and an <strong>end of use disposition recommendation</strong> (<code>MATSUS_0000063</code>). “Condition finding” describes the content of this example. The asserted finding uses the generic result class.</p>
+<table>
+<thead>
+<tr>
+<th>Relation</th>
+<th>Use in the example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://w3id.org/pmd/matsus/MATSUS_0000060">evaluates (MATSUS_0000060)</a></td>
+<td>The assessment evaluates the used component.</td>
+</tr>
+<tr>
+<td><a href="http://purl.obolibrary.org/obo/OBI_0000299">has specified output (OBI_0000299)</a></td>
+<td>The assessment produces the finding and recommendation information.</td>
+</tr>
+<tr>
+<td><a href="http://purl.obolibrary.org/obo/IAO_0000136">is about (IAO_0000136)</a></td>
+<td>Both information entities are about the same component.</td>
+</tr>
+<tr>
+<td><a href="https://w3id.org/pmd/matsus/MATSUS_0000064">recommends (MATSUS_0000064)</a></td>
+<td>An optional relationship to a represented end-of-use management process. The minimal example omits the relationship.</td>
+</tr>
+</tbody>
+</table>
+<p>The recommendation identifies a suitable course of action. Evidence of execution must come from a separately modelled process occurrence, as illustrated for the housing in the <a href="../component-end-of-use-provenance/index.html">gearbox pattern</a>.</p>
+<p><a href="shape-data.ttl">Example Turtle</a> · <a href="shape.ttl">SHACL profile</a></p></article></main></body></html>

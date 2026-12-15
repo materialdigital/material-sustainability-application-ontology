@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="485" viewBox="0 0 1200 485" role="img" aria-labelledby="title desc">
+<title id="title">Occurrent parts of integrated extrusion and melt filtration</title>
+<desc id="desc">These three asserted part relations show process decomposition. Their vertical placement indicates containment only.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17223a;text-anchor:middle}
+.title{font-size:28px;font-weight:700;text-anchor:start}.name{font-size:19px;font-weight:700}.detail{font-size:16px}.relation{font-size:15px;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round}
+.material{fill:#dff2ff;stroke:#0284c7}.aux{fill:#eef8ff;stroke:#70beec}.process{fill:#ffeac9;stroke:#e77c00}.info{fill:#f3e6fc;stroke:#870CFB}
+.edge{stroke:#354A60;stroke-width:2;fill:none;marker-end:url(#arrow)}.optional{stroke-dasharray:6 5}
+</style>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#354A60"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text class="title" x="30" y="49">Occurrent parts of integrated extrusion and melt filtration</text>
+<rect x="431" y="76" width="338" height="66" rx="12" class="process" stroke-width="2"/>
+<text x="600" y="104" class="name">Mechanical recycling</text>
+<text x="600" y="126" class="detail">recycling occurrence</text>
+<rect x="411" y="226" width="378" height="74" rx="12" class="process" stroke-width="2"/>
+<text x="600" y="258" class="name">Integrated extrusion and melt filtration</text>
+<text x="600" y="280" class="detail">manufacturing process (PMD_0000833)</text>
+<rect x="190" y="385" width="315" height="74" rx="12" class="process" stroke-width="2"/>
+<text x="347.5" y="417" class="name">Extrusion constituent</text>
+<text x="347.5" y="439" class="detail">extrusion (PMD_0200004)</text>
+<rect x="695" y="385" width="315" height="74" rx="12" class="process" stroke-width="2"/>
+<text x="852.5" y="417" class="name">Melt filtration constituent</text>
+<text x="852.5" y="439" class="detail">melt filtration process (MATSUS_0000094)</text>
+<path class="edge" d="M600 142V226"/>
+<text x="600" y="180" class="relation">has occurrent part<tspan x="600" dy="18">(BFO_0000117)</tspan></text>
+<path class="edge" d="M485 300L347 385"/>
+<text x="407" y="328" class="relation">has occurrent part<tspan x="407" dy="18">(BFO_0000117)</tspan></text>
+<path class="edge" d="M715 300L852 385"/>
+<text x="794" y="328" class="relation">has occurrent part<tspan x="794" dy="18">(BFO_0000117)</tspan></text>
+</svg>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carbon-footprint result and value representation | Mat.Sus</title>
+<link rel="stylesheet" href="../viewer.css"><script defer src="../vendor/cytoscape.js"></script><script defer src="../vendor/elk.js"></script><script defer src="../viewer.js"></script></head>
+<body><header class="site"><a href="../index.html">Mat.Sus patterns</a> &middot; <a href="../../doc/">Ontology documentation</a></header>
+<main><h1>Carbon-footprint result and value representation</h1><nav class="sources" aria-label="Pattern sources"><a href="shape-data.ttl">Source Turtle</a> · <a href="shape.ttl">SHACL profile</a></nav><div class="paired"><div class="figures"><section class="card schematic">
+<h3>Carbon-footprint result and value representation</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button></div>
+<div class="image-viewport" style="--aspect: 2.926829268292683" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/bb-matsus-cf-result-provenance.svg" alt="Carbon-footprint result and value representation"></div>
+</section></div><section class="card semantic" data-initial-topic="">
+<h3>Corresponding source-RDF graph</h3>
+<div class="controls" role="group" aria-label="Semantic graph controls">
+<label>View <select class="hierarchy"><option value="pattern">Pattern Only</option>
+<option value="direct">Direct Parents</option><option value="full">Full Hierarchy</option></select></label>
+<label>Topic <select class="topic"><option value="">All assertions</option></select></label>
+<button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-action="svg">Export SVG</button><button type="button" data-action="png">Export PNG</button></div>
+<p class="graph-status" role="status">Loading graph…</p>
+<p class="legend">Solid arrows show asserted properties. Dashed arrows show types.
+Blue arrows show ontology axioms. Dotted blue arrows show anonymous class expressions.
+Hierarchy views add asserted ontology axioms for the whole pattern.</p>
+<div class="graph-host" tabindex="0" aria-label="Semantic graph. Use arrow keys to pan and plus or minus to zoom."></div>
+<div class="inspection" role="status">Select a node or relationship to inspect it.</div>
+<details class="triple-details"><summary>Browse visible triples as text</summary>
+<label>Filter triples <input type="search" class="triple-search"></label>
+<div class="triples"></div></details></section></div><article id="guidance"><p>This building block records what a <strong>carbon footprint result</strong> (<code>MATSUS_0000076</code>) concerns and how its numerical value is represented. In the synthetic example the subject is an individual of <strong>high-density polyethylene</strong> (<code>PMD_0050007</code>) and the quantity is <strong>2.5 kilograms</strong>.</p>
+<p>The result <a href="http://purl.obolibrary.org/obo/IAO_0000136">is about (IAO_0000136)</a> the material and <a href="http://purl.obolibrary.org/obo/OBI_0001938">has value specification (OBI_0001938)</a> a <strong>QUDT scalar quantity value</strong> (<code>PMD_0080205</code>). The value has <a href="http://qudt.org/schema/qudt/numericValue">qudt:numericValue</a> <code>"2.5"^^xsd:decimal</code> and <a href="http://qudt.org/schema/qudt/hasUnit">qudt:hasUnit</a> <code>unit:KiloGM</code>. Kilogram describes the mass unit. A usable carbon-dioxide-equivalent interpretation requires assessment context.</p>
+<p>The minimal example covers the subject and number–unit structure. The SHACL profile checks that structure. Calculation provenance, method, system boundary and dimensional validation require additional information and constraints. <code>MATSUS_0000068</code> denotes a life cycle assessment specification. Its suitability for scoped carbon-footprint computations remains a modelling decision.</p>
+<p><a href="shape-data.ttl">Example Turtle</a> · <a href="shape.ttl">SHACL profile</a> · <a href="../bb-cf-contribution/index.html">Contribution extension</a></p></article></main></body></html>

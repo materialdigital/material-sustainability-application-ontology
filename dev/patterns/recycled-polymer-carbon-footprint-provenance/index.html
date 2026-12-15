@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recycled polymer processing and carbon-footprint provenance | Mat.Sus</title>
+<link rel="stylesheet" href="../viewer.css"><script defer src="../vendor/cytoscape.js"></script><script defer src="../vendor/elk.js"></script><script defer src="../viewer.js"></script></head>
+<body><header class="site"><a href="../index.html">Mat.Sus patterns</a> &middot; <a href="../../doc/">Ontology documentation</a></header>
+<main><h1>Recycled polymer processing and carbon-footprint provenance</h1><nav class="sources" aria-label="Pattern sources"><a href="shape-data.ttl">Source Turtle</a> · <a href="shape.ttl">SHACL profile</a> · <a href="#reproducible-validation">Validation instructions</a></nav><article class="integrated-guidance" id="guidance"><h2 id="purpose-and-scope">Purpose and scope</h2>
+<p>This integrated example connects physical batch genealogy, inventory evidence and carbon-footprint results for synthetic high-density polyethylene bottle production. It demonstrates how Mat.Sus, PMDco and OBI terms support traceability. The values exercise the graph and validation queries.</p>
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>Recycled high-density polyethylene: material genealogy and carbon-footprint provenance</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Material genealogy and process chain">View Material genealogy and process chain assertions</button><button type="button" data-topic="Inventory and measurements">View Inventory and measurements assertions</button><button type="button" data-topic="Carbon-footprint calculation and contribution">View Carbon-footprint calculation and contribution assertions</button></div>
+<div class="image-viewport" style="--aspect: 1.415929203539823" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/03-recycling-and-cf-provenance.svg" alt="Recycled high-density polyethylene: material genealogy and carbon-footprint provenance"></div>
+</section></div>
+
+<p>The overview shows material flow, a sorting inventory-to-result excerpt and final-bottle contribution links. Equipment labels provide illustrative context. The Turtle retains each intermediate batch and the individual information records.</p>
+<h2 id="physical-material-and-process-model">Physical material and process model</h2>
+<p>Mechanical recycling <code>has occurrent part (BFO_0000117)</code> six top-level occurrences. The integrated operation has two nested constituents. Specified inputs and outputs (<code>OBI_0000293</code> and <code>OBI_0000299</code>) establish material genealogy. Explicit temporal order requires separate evidence.</p>
+<table>
+<thead>
+<tr>
+<th>Executed occurrence</th>
+<th>Asserted class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sorting</td>
+<td>sorting process (<code>MATSUS_0000016</code>)</td>
+</tr>
+<tr>
+<td>Shredding</td>
+<td>shredding process (<code>MATSUS_0000093</code>), under PMDco dividing</td>
+</tr>
+<tr>
+<td>Washing</td>
+<td>washing (<code>OBI_0302888</code>)</td>
+</tr>
+<tr>
+<td>Drying</td>
+<td>drying process (<code>MATSUS_0000095</code>), under OBI material component separation</td>
+</tr>
+<tr>
+<td>Integrated extrusion and melt filtration</td>
+<td>manufacturing process (<code>PMD_0000833</code>)</td>
+</tr>
+<tr>
+<td>Extrusion constituent</td>
+<td>extrusion (<code>PMD_0200004</code>)</td>
+</tr>
+<tr>
+<td>Melt filtration constituent</td>
+<td>melt filtration process (<code>MATSUS_0000094</code>), under OBI filtration</td>
+</tr>
+<tr>
+<td>Pelletizing</td>
+<td>pelletizing process (<code>MATSUS_0000096</code>)</td>
+</tr>
+<tr>
+<td>Downstream mixing and extrusion blow molding</td>
+<td>mixing (<code>PMD_0000778</code>) and blow molding (<code>PMD_0200007</code>)</td>
+</tr>
+</tbody>
+</table>
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>Specified inputs and outputs of polymer drying</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Material genealogy and process chain">View Material genealogy and process chain assertions</button></div>
+<div class="image-viewport" style="--aspect: 4.8979591836734695" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/bb-pmdco-process-input-output.svg" alt="Specified inputs and outputs of polymer drying"></div>
+</section></div>
+
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>Occurrent parts of integrated extrusion and melt filtration</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Material genealogy and process chain">View Material genealogy and process chain assertions</button></div>
+<div class="image-viewport" style="--aspect: 2.4742268041237114" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/bb-pmdco-process-chain.svg" alt="Occurrent parts of integrated extrusion and melt filtration"></div>
+</section></div>
+
+<p>The example keeps the 350 kg feed, 340 kg sorted stream, 335 kg shredded flakes, 320 kg washed flakes, 315 kg dried flakes, 310 kg extrudate and 300 kg recovered pellets as distinct individuals. The principal batch types are high-density polyethylene (<code>PMD_0050007</code>) and disconnected material entity aggregate (<code>PMD_0000891</code>). The recovered pellets also have recycled and secondary material types (<code>MATSUS_0000002</code>, <code>MATSUS_0000003</code>). Regranulation and the post-consumer input’s waste-role interval remain outside the example.</p>
+<p>The integrated operation carries the asserted input/output and inventory boundary. Constituent flow evidence is absent. Under the pinned type closure, the extrusion constituent therefore fails PMDco’s manufacturing-process input/output SHACL requirements.</p>
+<h2 id="inventory-and-characterization-evidence">Inventory and characterization evidence</h2>
+<p>Each of the <strong>six top-level recycling subprocesses</strong> has an inventory document and a sourced electricity datum. The extrusion and melt-filtration inventory describes the integrated operation as a whole. Constituent-level inventory is unspecified. Washing illustrates additional quantities of 450 L water, 1.5 kg detergent and 430 L wastewater alongside 18 kWh electricity. The life cycle inventory analysis (<code>MATSUS_0000066</code>) compiles six inventory records and the batch weighing record into an inventory document.</p>
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>Sourced measurement datum for washing electricity</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Inventory and measurements">View Inventory and measurements assertions</button></div>
+<div class="image-viewport" style="--aspect: 2.7586206896551726" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/p2-sourced-measurement-datum.svg" alt="Sourced measurement datum for washing electricity"></div>
+</section></div>
+
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>Scalar quantity value for washing electricity</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Inventory and measurements">View Inventory and measurements assertions</button></div>
+<div class="image-viewport" style="--aspect: 3.7974683544303796" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/bb-pmdco-value-specification.svg" alt="Scalar quantity value for washing electricity"></div>
+</section></div>
+
+<p>P2’s sourced measurement data (<code>IAO_0000109</code>) use <code>dcterms:source</code> and <code>has value specification (OBI_0001938)</code>. The upstream PMDco closed measurement-datum shape requires <code>is specified output of (OBI_0000312)</code> to a generating assay or computation. It checks quality/value alignment when the relevant links are present, and it rejects P2’s source and label properties. The local application profile checks the sourced representation.</p>
+<p>The illustrative polymer characterization uses a chemical composition analyzing process (<code>PMD_0000552</code>) and records <strong>0.8% polypropylene by dry mass</strong>. The datum refers to a local polypropylene material individual (<code>PMD_0050009</code>), a mass-fraction quality (<code>PMD_0020102</code>), the pellet batch and the dry-mass basis. The analysis and its method are synthetic.</p>
+<h2 id="carbon-footprint-provenance">Carbon-footprint provenance</h2>
+<p>A computing process (<code>PMD_0000583</code>) takes the applicable system model (<code>MATSUS_0000072</code>), specification and evidence. The carbon footprint result (<code>MATSUS_0000076</code>) is a specified output and is about the assessed subject, climate change (<code>MATSUS_0000078</code>) and GWP100 (<code>MATSUS_0000079</code>). Its scalar value uses <code>PMD_0080205</code>, <code>qudt:numericValue</code> and <code>qudt:hasUnit</code>. The kilogram unit and assessment context together support the reported carbon-dioxide-equivalent meaning.</p>
+<p>The computation is black-box. A separate inventory compilation supplies data. The case-specific specifications are currently typed as life cycle assessment specifications (<code>MATSUS_0000068</code>) and contain functional-unit, reference-flow and system-boundary specifications (<code>MATSUS_0000069</code>, <code>MATSUS_0000070</code>, <code>MATSUS_0000071</code>). Reuse of <code>MATSUS_0000068</code> for scoped computations needs review. The example does not claim a full life cycle assessment (<code>MATSUS_0000065</code>).</p>
+<p>A 49.0 kg carbon dioxide equivalent result describes the 300 kg recycled pellets. A separate supplier computation produces the 1260.0 kg result for 700 kg of virgin resin. The bottle computation uses the supplier declaration as evidence. Mixing produces a 1000 kg blend with an illustrative 30% recycled content by mass (<code>MATSUS_0000081</code>). Pellet supply, virgin supply, mixing and blow molding results have qualitative contribution links to the 1400.0 kg final bottle result.</p>
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>Carbon-footprint contribution relationships</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Carbon-footprint calculation and contribution">View Carbon-footprint calculation and contribution assertions</button></div>
+<div class="image-viewport" style="--aspect: 3.75" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/bb-matsus-upstream-cf-contribution.svg" alt="Carbon-footprint contribution relationships"></div>
+</section></div>
+
+<p><a href="../bb-cf-result-provenance/index.html">Carbon-footprint result and value representation</a> explains the reusable result structure. Its <a href="../bb-cf-contribution/index.html">contribution extension</a> describes <code>contributes to (MATSUS_0000077)</code>.</p>
+<h2 id="ontology-sources-and-evidence-boundary">Ontology sources and evidence boundary</h2>
+<p>The example uses the Mat.Sus development source, pinned PMDco 3.1.2, the selected module from OBI v2026-07-27, the CEON v1.0.0 process integration and Mat.Sus LOG Stage A. FoodOn drying informed the local definition. The graph has no FoodOn import or mapping. The <a href="http://data.europa.eu/eli/reco/2021/2279/oj">EU Product Environmental Footprint Circular Footprint Formula</a> appears as a candidate method. Its parameters and calculations are outside scope.</p>
+<h2 id="known-limitations">Known limitations</h2>
+<ul>
+<li>Inventory, factor and supplier data are synthetic. The example exercises traceability without certifying mass balance, polypropylene content or supplier comparability.</li>
+<li>Contribution links establish neither addition, allocation, transitivity, method comparability nor completeness. The computation records leave equations, uncertainty and allocation unspecified.</li>
+<li>The local SHACL profile checks scalar structure and unit IRIs. Upstream unit typing requires QUDT unit vocabulary.</li>
+</ul>
+<h2 id="reproducible-validation">Reproducible validation</h2>
+<p>From this pattern directory:</p>
+<pre><code class="language-powershell">python -m pip install &quot;rdflib==7.5.0&quot; &quot;pyshacl&gt;=0.30,&lt;1&quot;
+python validation/run_queries.py
+python -m pyshacl -s shape.ttl -i none -f human shape-data.ttl
+</code></pre>
+<p>The <a href="validation/run_queries.py">runner</a> checks seven competency questions and five structural queries against exact expected rows. It audits 33 terms and exercises seven deterministic mutations including loss of the shredding type and nested melt-filtration parthood. The <a href="shape.ttl">SHACL profile</a> checks selected record requirements for this scenario. For ontology consistency, merge the <a href="shape-data.ttl">source Turtle</a> with catalog-resolved Mat.Sus and run ROBOT HermiT.</p></article><section class="card semantic" data-initial-topic="">
+<h3>Corresponding source-RDF graph</h3>
+<div class="controls" role="group" aria-label="Semantic graph controls">
+<label>View <select class="hierarchy"><option value="pattern">Pattern Only</option>
+<option value="direct">Direct Parents</option><option value="full">Full Hierarchy</option></select></label>
+<label>Topic <select class="topic"><option value="">All assertions</option><option value="Material genealogy and process chain">Material genealogy and process chain</option><option value="Inventory and measurements">Inventory and measurements</option><option value="Carbon-footprint calculation and contribution">Carbon-footprint calculation and contribution</option><option value="Composition">Composition</option></select></label>
+<button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-action="svg">Export SVG</button><button type="button" data-action="png">Export PNG</button></div>
+<p class="graph-status" role="status">Loading graph…</p>
+<p class="legend">Solid arrows show asserted properties. Dashed arrows show types.
+Blue arrows show ontology axioms. Dotted blue arrows show anonymous class expressions.
+Hierarchy views add asserted ontology axioms for the whole pattern.</p>
+<div class="graph-host" tabindex="0" aria-label="Semantic graph. Use arrow keys to pan and plus or minus to zoom."></div>
+<div class="inspection" role="status">Select a node or relationship to inspect it.</div>
+<details class="triple-details"><summary>Browse visible triples as text</summary>
+<label>Filter triples <input type="search" class="triple-search"></label>
+<div class="triples"></div></details></section></main></body></html>

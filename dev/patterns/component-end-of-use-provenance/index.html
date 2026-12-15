@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Component end-of-use provenance | Mat.Sus</title>
+<link rel="stylesheet" href="../viewer.css"><script defer src="../vendor/cytoscape.js"></script><script defer src="../vendor/elk.js"></script><script defer src="../viewer.js"></script></head>
+<body><header class="site"><a href="../index.html">Mat.Sus patterns</a> &middot; <a href="../../doc/">Ontology documentation</a></header>
+<main><h1>Component end-of-use provenance</h1><nav class="sources" aria-label="Pattern sources"><a href="shape-data.ttl">Source Turtle</a> · <a href="shape.ttl">SHACL profile</a> · <a href="#reproducible-validation">Validation instructions</a></nav><article class="integrated-guidance" id="guidance"><h2 id="purpose">Purpose</h2>
+<p>This pattern uses a synthetic gearbox example to connect <strong>end-of-use assessment</strong>, <strong>component recycling</strong>, and <strong>qualitative material provenance</strong>. It also illustrates how a component can be modelled as both an object and a material without introducing separate physical individuals.</p>
+<h2 id="1-overall-scenario">1. Overall scenario</h2>
+<p>A used gearbox is disassembled. The example models the separated housing and steel gear as members of one <strong>disassembled-component aggregate</strong> (<code>object aggregate</code>, <code>BFO_0000027</code>). The disassembly process has the aggregate <strong>and both components</strong> as specified outputs. The aggregate <code>has part (BFO_0000051)</code> the original housing and gear individuals; it is not a second gearbox or a replacement for either component.</p>
+<p>The asserted <strong>component sorting process</strong> takes this aggregate as a specified input and has the <strong>same housing and gear individuals</strong> as specified outputs, representing their organization into separate streams without creating duplicate physical objects. Sorting is included as an executed process in this example, but it is <strong>optional when adapting the pattern</strong>. The housing and gear are evaluated by separate end-of-use disposition assessments, which recommend recycling and potential reuse, respectively. Only housing recycling is represented as executed.</p>
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>Gearbox disassembly, sorting and end-of-use pathways</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Disassembly and sorting">View Disassembly and sorting assertions</button><button type="button" data-topic="Assessment and recommendation">View Assessment and recommendation assertions</button></div>
+<div class="image-viewport" style="--aspect: 1.8076923076923077" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/01-overview.svg" alt="Gearbox disassembly, sorting and end-of-use pathways"></div>
+</section></div>
+
+<p><em>Reading the figure: coloured boxes represent individuals (smaller text gives their asserted types). Solid arrowheads always follow RDF </em><em>subject → object</em><em>, not necessarily physical material flow. Dashed annotations are explanatory, not asserted RDF relationships. The disassembly–sorting–assessment sequence is illustrative; the example does not assert an explicit temporal ordering relation. The gearbox <code>has part</code> statements describe the initial assembly; the aggregate's membership describes the separated components. Neither relation is time-qualified in the ABox.</em></p>
+<h2 id="2-objectmaterial-duality-and-damage">2. Object–material duality and damage</h2>
+<p>The <strong>same housing individual</strong> is typed as both <code>object (BFO_0000030)</code> and <code>aluminium alloy (PMD_0020186)</code>; the gear likewise has object and steel types. This follows the <a href="https://github.com/materialdigital/core-ontology/tree/main/patterns/duality%20object%20material">PMDco object–material duality pattern</a>. The housing also has a chemical-composition quality and is the location of a crack site bearing a defect role.</p>
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>Object–material duality and housing damage in MatSus Pattern 1</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Object and material">View Object and material assertions</button></div>
+<div class="image-viewport" style="--aspect: 1.6904761904761905" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/02-object-material-duality.svg" alt="Object–material duality and housing damage in MatSus Pattern 1"></div>
+</section></div>
+
+<h2 id="3-end-of-use-assessments-and-recommendations">3. End-of-use assessments and recommendations</h2>
+<p>Each component is evaluated in a separate <strong>end-of-use disposition assessment</strong>, which outputs a finding classified as assessment result information and an end-of-use disposition recommendation. The housing recommendation identifies a recycling process that is also independently modelled as executed. The gear's potential-reuse recommendation does <strong>not</strong> identify an executed reuse process.</p>
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>End-of-use assessments and recommendations in MatSus Pattern 1</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Assessment and recommendation">View Assessment and recommendation assertions</button></div>
+<div class="image-viewport" style="--aspect: 1.096774193548387" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/03-assessment-pathways.svg" alt="End-of-use assessments and recommendations in MatSus Pattern 1"></div>
+</section></div>
+
+<h2 id="4-recycling-provenance">4. Recycling provenance</h2>
+<p>The housing and additional <strong>primary aluminium raw material</strong> are inputs to recycling. The model records remelting, an intermediate melt, casting/solidification and a recovered aluminium-alloy ingot. The document-provenance panel shows the four asserted <code>is about (IAO_0000136)</code> relationships from the recycling record to the housing, recycling process, recovered ingot and operator.</p>
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>P1 recycling provenance: one housing-recycling process and its RDF relationships</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Recycling and document provenance">View Recycling and document provenance assertions</button></div>
+<div class="image-viewport" style="--aspect: 1.2727272727272727" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/04-recycling-provenance.svg" alt="P1 recycling provenance: one housing-recycling process and its RDF relationships"></div>
+</section></div>
+
+<p>The input–output links establish <strong>qualitative provenance</strong>, not a mass balance, recycled-content percentage, verified alloy grade or certified chain of custody. The additional charge is typed as <strong>primary raw material</strong>; a <strong>virgin material</strong> classification is not asserted.</p>
+<h2 id="reusable-building-block-and-shacl-profile">Reusable building block and SHACL profile</h2>
+<p>This gearbox story is an integrated application demonstration, <strong>not</strong> a generic atomic PMDco pattern. A smaller Mat.Sus <a href="../bb-end-of-use-assessment/index.html">end-of-use assessment and recommendation building block</a> extracts the distinction between evaluated material, condition finding, recommendation, and proposed (not necessarily executed) management process.</p>
+<div class="pattern-pair">
+<section class="card schematic">
+<h3>End-of-use disposition assessment and recommendation</h3>
+<div class="controls" role="group" aria-label="Schematic controls"><button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-topic="Assessment and recommendation">View Assessment and recommendation assertions</button></div>
+<div class="image-viewport" style="--aspect: 2.7027027027027026" tabindex="0" aria-label="Schematic. Use arrow keys to pan and plus or minus to zoom.">
+<img draggable="false" src="diagrams/bb-matsus-end-of-use-assessment.svg" alt="End-of-use disposition assessment and recommendation"></div>
+</section></div>
+
+<p>The <a href="shape.ttl">P1 SHACL profile</a> illustrates carefully scoped data requirements for complete disposition assessments, recommendations and executed recycling provenance. Its conditions are <strong>application-profile rules</strong>, not additional universal OWL restrictions. In particular, P1's gear-reuse recommendation must remain distinct from an executed reuse process. SHACL is not evidence of scientific validity or execution.</p>
+<h2 id="reproducible-validation">Reproducible validation</h2>
+<ul>
+<li><strong>Example ABox:</strong> <a href="shape-data.ttl"><code>shape-data.ttl</code></a> — 98 asserted triples in a synthetic scenario; component identity is preserved across disassembly, sorting and assessment.</li>
+<li><strong>Executable checks:</strong> <a href="validation/queries/">eight competency questions and two structural checks</a>; <a href="validation/run_queries.py">runner</a> and <a href="validation/expected_rows.json">expected answers</a>. From this directory run <code>python validation/run_queries.py</code>.</li>
+<li><strong>SHACL:</strong> Install <code>pyshacl&gt;=0.30,&lt;1</code> and run <code>python -m pyshacl -s shape.ttl -i none -f human shape-data.ttl</code> from this directory.</li>
+<li><strong>Evidence:</strong> The original 94-triple example was accepted in evaluation rounds R1–R3. <strong>For this 98-triple revision, all ten asserted-RDF checks, asserted-data SHACL, pinned-closure SHACL, adversarial mutation checks, and ROBOT ELK/HermiT consistency and coherence checks passed locally against pinned PMDco v3.1.2.</strong> The competency queries and SHACL profiles are not part of standard repository CI.</li>
+<li><strong>Semantic boundary:</strong> PMDco's crack-site/defect-role parthood interpretation remains unresolved. No crack–housing parthood edge is asserted. Recommendations do not themselves imply execution. No explicit temporal interval or sequence assertion is included.</li>
+</ul>
+<h3 id="key-predicates-for-adaptation">Key predicates for adaptation</h3>
+<table>
+<thead>
+<tr>
+<th>Predicate</th>
+<th>Use in this pattern</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>evaluates (MATSUS_0000060)</code></td>
+<td>Link an end-of-use assessment to the component being evaluated.</td>
+</tr>
+<tr>
+<td><code>has specified input / output (OBI_0000293 / OBI_0000299)</code></td>
+<td>Identify process inputs and outputs.</td>
+</tr>
+<tr>
+<td><code>has part (BFO_0000051)</code></td>
+<td>Link the disassembled-component object aggregate to the original component objects.</td>
+</tr>
+<tr>
+<td><code>recommends (MATSUS_0000064)</code></td>
+<td>Link a recommendation to a proposed management process, without asserting execution.</td>
+</tr>
+<tr>
+<td><code>has occurrent part (BFO_0000117)</code></td>
+<td>Identify the recycling subprocesses.</td>
+</tr>
+<tr>
+<td><code>is about (IAO_0000136)</code></td>
+<td>Connect result or record information to its subject matter.</td>
+</tr>
+</tbody>
+</table></article><section class="card semantic" data-initial-topic="">
+<h3>Corresponding source-RDF graph</h3>
+<div class="controls" role="group" aria-label="Semantic graph controls">
+<label>View <select class="hierarchy"><option value="pattern">Pattern Only</option>
+<option value="direct">Direct Parents</option><option value="full">Full Hierarchy</option></select></label>
+<label>Topic <select class="topic"><option value="">All assertions</option><option value="Object and material">Object and material</option><option value="Assessment and recommendation">Assessment and recommendation</option><option value="Disassembly and sorting">Disassembly and sorting</option><option value="Recycling and document provenance">Recycling and document provenance</option></select></label>
+<button type="button" data-action="in">Zoom in</button><button type="button" data-action="out">Zoom out</button><button type="button" data-action="fit">Fit</button><button type="button" data-action="fullscreen">Fullscreen</button><button type="button" data-action="svg">Export SVG</button><button type="button" data-action="png">Export PNG</button></div>
+<p class="graph-status" role="status">Loading graph…</p>
+<p class="legend">Solid arrows show asserted properties. Dashed arrows show types.
+Blue arrows show ontology axioms. Dotted blue arrows show anonymous class expressions.
+Hierarchy views add asserted ontology axioms for the whole pattern.</p>
+<div class="graph-host" tabindex="0" aria-label="Semantic graph. Use arrow keys to pan and plus or minus to zoom."></div>
+<div class="inspection" role="status">Select a node or relationship to inspect it.</div>
+<details class="triple-details"><summary>Browse visible triples as text</summary>
+<label>Filter triples <input type="search" class="triple-search"></label>
+<div class="triples"></div></details></section></main></body></html>

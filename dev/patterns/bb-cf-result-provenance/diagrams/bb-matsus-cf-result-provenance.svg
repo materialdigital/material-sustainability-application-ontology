@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
+<title id="title">Carbon-footprint result and value representation</title>
+<desc id="desc">The synthetic result is about a high-density polyethylene individual and links to a decimal number and kilogram unit through a scalar quantity value.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17223a;text-anchor:middle}
+.title{font-size:28px;font-weight:700;text-anchor:start}.name{font-size:19px;font-weight:700}.detail{font-size:16px}.relation{font-size:15px;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round}
+.material{fill:#dff2ff;stroke:#0284c7}.aux{fill:#eef8ff;stroke:#70beec}.process{fill:#ffeac9;stroke:#e77c00}.info{fill:#f3e6fc;stroke:#870CFB}
+.edge{stroke:#354A60;stroke-width:2;fill:none;marker-end:url(#arrow)}.optional{stroke-dasharray:6 5}
+</style>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#354A60"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text class="title" x="30" y="49">Carbon-footprint result and value representation</text>
+<rect x="33" y="134" width="275" height="102" rx="12" class="material" stroke-width="2"/>
+<text x="170.5" y="169" class="name">Assessed material</text>
+<text x="170.5" y="191" class="detail">high-density polyethylene</text>
+<text x="170.5" y="213" class="detail">PMD_0050007</text>
+<rect x="442" y="134" width="279" height="102" rx="12" class="info" stroke-width="2"/>
+<text x="581.5" y="180" class="name">Carbon footprint result</text>
+<text x="581.5" y="202" class="detail">MATSUS_0000076</text>
+<rect x="887" y="134" width="280" height="102" rx="12" class="info" stroke-width="2"/>
+<text x="1027" y="180" class="name">Scalar quantity value</text>
+<text x="1027" y="202" class="detail">PMD_0080205</text>
+<rect x="740" y="318" width="202" height="64" rx="12" class="info" stroke-width="2"/>
+<text x="841" y="345" class="name">2.5</text>
+<text x="841" y="367" class="detail">xsd:decimal</text>
+<rect x="990" y="318" width="177" height="64" rx="12" class="info" stroke-width="2"/>
+<text x="1078.5" y="345" class="name">Kilogram</text>
+<text x="1078.5" y="367" class="detail">unit:KiloGM</text>
+<path class="edge" d="M442 185H308"/>
+<text x="375" y="166" class="relation">is about<tspan x="375" dy="18">(IAO_0000136)</tspan></text>
+<path class="edge" d="M721 185H887"/>
+<text x="804" y="166" class="relation">has value specification<tspan x="804" dy="18">(OBI_0001938)</tspan></text>
+<path class="edge" d="M947 236L841 318"/>
+<text x="852" y="267" class="relation">qudt:numericValue</text>
+<path class="edge" d="M1080 236V318"/>
+<text x="1094" y="267" class="relation">qudt:hasUnit</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="245" viewBox="0 0 1200 245" role="img" aria-labelledby="title desc">
+<title id="title">Specified inputs and outputs of polymer drying</title>
+<desc id="desc">Distinct flake batches are related to the drying occurrence through the two specified process relations. Both arrows originate at the process.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17223a;text-anchor:middle}
+.title{font-size:28px;font-weight:700;text-anchor:start}.name{font-size:19px;font-weight:700}.detail{font-size:16px}.relation{font-size:15px;paint-order:stroke;stroke:#fff;stroke-width:5;stroke-linejoin:round}
+.material{fill:#dff2ff;stroke:#0284c7}.aux{fill:#eef8ff;stroke:#70beec}.process{fill:#ffeac9;stroke:#e77c00}.info{fill:#f3e6fc;stroke:#870CFB}
+.edge{stroke:#354A60;stroke-width:2;fill:none;marker-end:url(#arrow)}.optional{stroke-dasharray:6 5}
+</style>
+<defs><marker id="arrow" markerWidth="9" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#354A60"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text class="title" x="30" y="49">Specified inputs and outputs of polymer drying</text>
+<rect x="45" y="123" width="255" height="84" rx="12" class="material" stroke-width="2"/>
+<text x="172.5" y="160" class="name">Washed polymer flake</text>
+<text x="172.5" y="182" class="detail">320 kg batch</text>
+<rect x="480" y="123" width="240" height="84" rx="12" class="process" stroke-width="2"/>
+<text x="600" y="160" class="name">Drying occurrence</text>
+<text x="600" y="182" class="detail">MATSUS_0000095</text>
+<rect x="900" y="123" width="255" height="84" rx="12" class="material" stroke-width="2"/>
+<text x="1027.5" y="160" class="name">Dried polymer flake</text>
+<text x="1027.5" y="182" class="detail">315 kg batch</text>
+<path class="edge" d="M480 165H300"/>
+<text x="390" y="151" class="relation">has specified input<tspan x="390" dy="18">(OBI_0000293)</tspan></text>
+<path class="edge" d="M720 165H900"/>
+<text x="810" y="151" class="relation">has specified output<tspan x="810" dy="18">(OBI_0000299)</tspan></text>
+</svg>
