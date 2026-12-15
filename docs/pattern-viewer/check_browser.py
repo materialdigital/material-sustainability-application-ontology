@@ -21,16 +21,11 @@ class QuietHandler(SimpleHTTPRequestHandler):
         pass
 
 
-def check_page(browser, url, folder, shots=None):
-    page = browser.new_page(viewport={'width': 1440, 'height': 1000}, accept_downloads=True)
-    errors = []
-    page.on('pageerror', lambda error: errors.append(str(error)))
-    page.goto(url + '/patterns/' + folder.name + '/index.html')
-
-    # Restore local file links and same-page fragment integrity checks.
-    links = set(page.locator('a[href]').evaluate_all('(links) => links.map(a => a.href)'))
-    for href in links:
-        if not href.startswith(url + '/'):
+def check_internal_resources(page, site_url):
+    resources = set(page.locator('[href], [src]').evaluate_all('''elements => elements.flatMap(el =>
+        ['href', 'src'].map(name => el[name]).filter(Boolean))'''))
+    for href in resources:
+        if not href.startswith(site_url + '/'):
             continue
         parsed = urlsplit(href)
         if parsed.path == urlsplit(page.url).path and parsed.fragment:
@@ -38,6 +33,16 @@ def check_page(browser, url, folder, shots=None):
                                  unquote(parsed.fragment)), href
         else:
             assert page.request.get(href).ok, href
+
+
+def check_page(browser, url, folder, shots=None):
+    page = browser.new_page(viewport={'width': 1440, 'height': 1000}, accept_downloads=True)
+    errors = []
+    page.on('pageerror', lambda error: errors.append(str(error)))
+    page.goto(url + '/patterns/' + folder.name + '/index.html')
+
+    # Check links, stylesheets, scripts, images and same-page fragments.
+    check_internal_resources(page, url)
 
     data = json.loads((folder / 'graph.json').read_text(encoding='utf-8'))
     edges, total = data['edges'], data['assertedCount']
@@ -218,6 +223,12 @@ def main():
     parser.add_argument('--chromium', type=Path)
     parser.add_argument('--screenshots', type=Path)
     args = parser.parse_args()
+    manifest = json.loads((Path(__file__).parent / 'patterns.json').read_text(encoding='utf-8'))
+    patterns = args.site / 'patterns'
+    expected = set(manifest)
+    actual = {path.name for path in patterns.iterdir()
+              if path.is_dir() and (path / 'index.html').is_file()}
+    assert actual == expected, f'Pattern page mismatch: expected {sorted(expected)}, found {sorted(actual)}'
     if args.screenshots:
         args.screenshots.mkdir(parents=True, exist_ok=True)
     with ThreadingHTTPServer(('127.0.0.1', 0),
@@ -227,8 +238,15 @@ def main():
         try:
             with sync_playwright() as p:
                 browser = p.chromium.launch(executable_path=args.chromium)
-                for folder in sorted((args.site / 'patterns').iterdir()):
-                    check_page(browser, url, folder, args.screenshots)
+                landing = browser.new_page()
+                landing.goto(url + '/patterns/index.html')
+                check_internal_resources(landing, url)
+                hrefs = set(landing.locator('a[href]').evaluate_all('(links) => links.map(a => a.href)'))
+                expected_hrefs = {f'{url}/patterns/{name}/index.html' for name in expected}
+                assert expected_hrefs <= hrefs, sorted(expected_hrefs - hrefs)
+                landing.close()
+                for name in sorted(expected):
+                    check_page(browser, url, patterns / name, args.screenshots)
                 browser.close()
         finally:
             server.shutdown()

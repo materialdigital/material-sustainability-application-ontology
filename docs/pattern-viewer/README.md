@@ -11,11 +11,11 @@ Use Python 3 and ROBOT 1.9.10. From the repository root, run:
 ```shell
 python -m pip install -r docs/pattern-viewer/requirements.txt
 robot merge --input src/ontology/matsus-edit.owl --catalog src/ontology/catalog-v001.xml --output matsus-preview-closure.ttl
-python docs/pattern-viewer/build.py --closure matsus-preview-closure.ttl --output pattern-preview
+python docs/pattern-viewer/build.py --closure matsus-preview-closure.ttl --output pattern-preview/patterns
 python -m http.server 8765 --bind 127.0.0.1 --directory pattern-preview
 ```
 
-Open [the preview](http://127.0.0.1:8765/). Use a temporary directory for both
+Open [the preview](http://127.0.0.1:8765/patterns/). Use a temporary directory for both
 generated paths if working in a clean checkout. Add `--pilot` and use a separate
 output directory to build just the assessment and gearbox pages. The build
 downloads the two version-pinned browser libraries and their license notices
@@ -72,11 +72,11 @@ The browser dependencies match the inspected PMDco source:
 The upstream SVG plug-in ships [GPL-3.0 license terms](https://cdn.jsdelivr.net/npm/cytoscape-svg@0.4.0/LICENSE).
 This preview exports SVG from Cytoscape's rendered geometry with a local exporter.
 
-## Proposed GitHub Pages integration
+## GitHub Pages integration
 
-The existing `.github/workflows/docs.yml` builds versioned WIDOCO
-documentation and deploys `_site` to `gh-pages`. After review, add the
-catalog merge and static generator to that workflow, placing its output under
-`_site/${VERSION}/patterns/` next to `doc/` and linking to it from the version
-landing page. Run the browser check on the generated artifact before the publish
-job. The preview itself runs from a local HTTP server.
+The `.github/workflows/docs.yml` workflow builds versioned WIDOCO documentation,
+generates the catalog-resolved pattern viewer under `_site/${VERSION}/patterns/`,
+and deploys `_site` to `gh-pages`. Version landing pages and both documentation
+interfaces link to each other. Static-link and browser checks run against the
+assembled version before publication. The preview itself runs from a local HTTP
+server.

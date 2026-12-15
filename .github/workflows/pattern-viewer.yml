@@ -1,0 +1,83 @@
+name: Validate Pattern Documentation
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - .github/workflows/docs.yml
+      - .github/workflows/pattern-viewer.yml
+      - docs/pattern-viewer/**
+      - patterns/**
+      - project-odk.yaml
+      - src/ontology/*-edit.owl
+      - src/ontology/catalog-v001.xml
+      - src/ontology/components/**
+      - src/ontology/imports/**
+
+permissions:
+  contents: read
+
+jobs:
+  pattern-documentation:
+    name: Pattern profiles and browser viewer
+    # Playwright 1.55.0 supports Ubuntu 24.04; ubuntu-latest is now 26.04.
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Install validation and browser dependencies
+        run: |
+          python -m pip install --disable-pip-version-check \
+            -r docs/pattern-viewer/requirements.txt \
+            "playwright==1.55.0" "pyshacl>=0.30,<1"
+          python -m playwright install --with-deps chromium
+
+      - name: Validate asserted Pattern 1 and Pattern 2 application profiles
+        run: |
+          python patterns/component-end-of-use-provenance/validation/run_queries.py
+          python -m pyshacl \
+            -s patterns/component-end-of-use-provenance/shape.ttl \
+            -i none -f human \
+            patterns/component-end-of-use-provenance/shape-data.ttl
+          python patterns/recycled-polymer-carbon-footprint-provenance/validation/run_queries.py
+          python -m pyshacl \
+            -s patterns/recycled-polymer-carbon-footprint-provenance/shape.ttl \
+            -i none -f human \
+            patterns/recycled-polymer-carbon-footprint-provenance/shape-data.ttl
+
+      - name: Download ROBOT 1.9.10
+        run: |
+          wget -q -O robot.jar \
+            https://github.com/ontodev/robot/releases/download/v1.9.10/robot.jar
+
+      - name: Generate the catalog-resolved five-page viewer
+        run: |
+          java -jar robot.jar merge \
+            --input src/ontology/matsus-edit.owl \
+            --catalog src/ontology/catalog-v001.xml \
+            --output pattern-viewer-closure.ttl
+          mkdir -p _site/dev/doc
+          printf '<!doctype html><html><body></body></html>\n' > _site/dev/doc/index.html
+          python docs/pattern-viewer/build.py \
+            --closure pattern-viewer-closure.ttl \
+            --output _site/dev/patterns \
+            --documentation-url ../doc/
+          python docs/pattern-viewer/integrate.py _site/dev --version dev
+
+      - name: Check completeness, links, diagrams, filtering and exports
+        run: |
+          python docs/pattern-viewer/check_site.py _site/dev
+          python docs/pattern-viewer/check_browser.py _site/dev
