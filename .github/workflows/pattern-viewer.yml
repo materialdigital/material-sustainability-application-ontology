@@ -4,9 +4,15 @@ on:
   pull_request:
     branches: [main]
     paths:
+      - .github/workflows/docs.yml
       - .github/workflows/pattern-viewer.yml
       - docs/pattern-viewer/**
       - patterns/**
+      - project-odk.yaml
+      - src/ontology/*-edit.owl
+      - src/ontology/catalog-v001.xml
+      - src/ontology/components/**
+      - src/ontology/imports/**
 
 permissions:
   contents: read
