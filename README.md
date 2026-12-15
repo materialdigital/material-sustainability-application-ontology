@@ -1,84 +1,90 @@
-# Material Sustainability Application Ontology (Mat.Sus)
+# Material Sustainability Application Ontology (MatSus)
 
 MatSus is a material-centred application ontology based on the
-[Platform MaterialDigital Core Ontology (PMDco)](https://github.com/materialdigital/core-ontology). 
-It connects materials science and engineering concepts with sustainability-relevant
-information across material life cycles. Current development covers, among other
-areas, sustainability and life-cycle assessment, circularity and end-of-use
-processes, material provenance and supply-chain traceability, and information
-relevant to digital product passports.
+[Platform MaterialDigital Core Ontology (PMDco)](https://github.com/materialdigital/core-ontology).
 
-## Status and versions
+It aims to connect materials science and engineering (MSE) with
+sustainability-related properties, processes, assessments and information
+across material life cycles.
 
-### Development status
+## Scope
+
+MatSus approaches material sustainability through six conceptual dimensions.
+
+<p align="center">
+  <img src="docs/pattern-viewer/assets/material-sustainability-scope.svg"
+       alt="Six dimensions of material sustainability"
+       width="500">
+</p>
+
+| Dimension | Scope |
+|---|---|
+| Circularity | Recyclability and secondary resources |
+| Footprint | Resource intensity and emission metrics |
+| Parsimony | Material reduction and lean engineering |
+| Longevity | Durability and service life |
+| Resource Security | Sourcing provenance and supply criticality |
+| Material Stewardship | Toxicity and environmental safety |
+
+These dimensions guide ontology development. Implementation coverage
+currently varies across them.
+
+## How to use and explore
 
 MatSus is under active development.
-The first formal release is planned for December 2026.
 
-Persistent publication through `https://w3id.org/pmd/matsus/` and versioned
-GitHub Pages documentation are planned for autumn 2026, ahead of the first
-formal release.
-
-### Editors' version
+- [Ontology in OWL format](matsus.owl)
+- [Ontology in Turtle format](matsus.ttl)
+- [Ontology in JSON format](matsus.json)
+- [Versions and releases](https://github.com/materialdigital/material-sustainability-application-ontology/releases)
 
 The authoritative editable source is
 [src/ontology/matsus-edit.owl](src/ontology/matsus-edit.owl).
 
-## Development
+## Modelling patterns and examples
+
+Explore the available modelling patterns, example data and validation profiles.
+
+- [Component end-of-use provenance](patterns/component-end-of-use-provenance/)
+- [Recycled polymer carbon-footprint provenance](patterns/recycled-polymer-carbon-footprint-provenance/)
+- [Building-block patterns](patterns/)
+
+## Repository and technical resources
+
+| Resource | Purpose |
+|---|---|
+| [patterns/](patterns/) | Modelling patterns and examples |
+| [docs/](docs/) | Supporting documentation |
+| [src/ontology/](src/ontology/) | Ontology development sources |
+| [components/](src/ontology/components/) | Curated ontology and integration components |
+| [imports/](src/ontology/imports/) | External ontology imports |
+
+<details>
+<summary>Development and maintenance infrastructure</summary>
 
 MatSus is developed using OWL and managed with the
 [Ontology Development Kit (ODK)](https://github.com/INCATools/ontology-development-kit).
 
-We invite contributions to the further development of MatSus. You can contribute by:
+- [Quality-control queries](src/sparql/)
+- [Build and publication workflows](.github/workflows/)
+- [Persistent IRI configuration](w3id/)
 
-- **reporting bugs or inconsistencies** in the ontology, documentation, or generated artifacts;
-- **requesting new terms or features** relevant to material sustainability, materials science and engineering, or related application scenarios;
-- **raising modelling questions** about definitions, class hierarchies, relations, reuse of external ontologies, or alignment with PMDco;
-- **suggesting improvements** to the ontology structure, documentation, competency questions, validation, or examples;
-- **proposing relevant sources or existing ontology terms** that should be considered for reuse or alignment.
+External ontology dependencies are pinned and reviewed before updates.
 
-Please use the repository's
-[issue tracker](https://github.com/materialdigital/material-sustainability-application-ontology/issues)
-to report bugs, request terms or features, raise modelling concerns, and propose
-concrete improvements.
+</details>
 
-MatSus uses pinned external ontology dependencies. Updates to PMDco and other
-external sources are reviewed deliberately before their pinned versions are
-changed and imports are refreshed.
+## Contribute and collaborate
 
-## Repository structure
+We welcome contributions from researchers, industrial partners
+and ontology developers.
 
-| Path | Description |
-|------|-------------|
-| `.github/workflows/` | GitHub Actions CI, documentation and release workflows |
-| `src/ontology/` | Authoritative ontology source and ODK build files |
-| `src/ontology/components/` | Curated MatSus ontology and integration components |
-| `src/ontology/imports/` | Pinned external ontology imports |
-| `src/sparql/` | Repository-specific quality checks |
-| `w3id/.htaccess` | Proposed persistent-IRI redirect configuration for future publication |
+| How to participate | Where to start |
+|---|---|
+| Report errors, suggest terms or raise modelling questions | [Open an issue](https://github.com/materialdigital/material-sustainability-application-ontology/issues) |
+| Propose application scenarios or scientific collaboration | [Contact Platform MaterialDigital](mailto:info@material-digital.de) |
+| Discuss ontology development with the community | [PMD Ontology Playground](https://www.lists.kit.edu/sympa/subscribe/ontology-playground?previous_action=info) |
+| Contribute to ontology development | [Contribution guidelines](CONTRIBUTING.md) |
 
-## Contribution
-
-We welcome contributions to the Material Sustainability Application Ontology (MatSus).
-
-- **Issue tracker**:
-  [github.com/materialdigital/material-sustainability-application-ontology/issues](https://github.com/materialdigital/material-sustainability-application-ontology/issues)
-  Report errors, request new terms or features, or flag modelling concerns.
-
-- **Discussion forum**:
-  [github.com/materialdigital/material-sustainability-application-ontology/discussions](https://github.com/materialdigital/material-sustainability-application-ontology/discussions)
-  Discuss modelling decisions and broader topics with the community.
-
-- **Application ontology template**:
-  [materialdigital/application-ontology-template](https://github.com/materialdigital/application-ontology-template/)
-  MaterialDigital template and infrastructure for PMD application ontologies.
-
-- **PMD Ontology Playground meetings**:
-  Every second Friday, 1–2 pm CET.
-  [Register via the mailing list](https://www.lists.kit.edu/sympa/subscribe/ontology-playground?previous_action=info)
-
-- **Contact**:
-  [info@material-digital.de](mailto:info@material-digital.de)
 
 ## Authorship, maintenance and licensing
 

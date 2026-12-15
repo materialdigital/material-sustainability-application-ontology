@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 720 630" role="img"
+aria-labelledby="title description">
+<title id="title">Material sustainability</title>
+<desc id="description">Six conceptual dimensions: circularity,
+footprint, parsimony, longevity, resource security and
+material stewardship.</desc>
+<style>
+.outer {fill:#efedf8;stroke:#a49ac9;stroke-width:2}
+.label {font-family:Arial,sans-serif;font-size:21px;
+font-weight:600;fill:#39334e;text-anchor:middle}
+.centre {font-family:Arial,sans-serif;font-size:26px;
+font-weight:700;fill:#39334e;text-anchor:middle}
+</style>
+<circle class="outer" cx="360" cy="112" r="104"/>
+<circle class="outer" cx="536" cy="213" r="104"/>
+<circle class="outer" cx="536" cy="417" r="104"/>
+<circle class="outer" cx="360" cy="518" r="104"/>
+<circle class="outer" cx="184" cy="417" r="104"/>
+<circle class="outer" cx="184" cy="213" r="104"/>
+<text class="label" x="360" y="119.0">Circularity</text>
+<text class="label" x="536" y="220.0">Footprint</text>
+<text class="label" x="536" y="424.0">Parsimony</text>
+<text class="label" x="360" y="525.0">Longevity</text>
+<text class="label" x="184" y="411.5">Resource</text>
+<text class="label" x="184" y="436.5">Security</text>
+<text class="label" x="184" y="207.5">Material</text>
+<text class="label" x="184" y="232.5">Stewardship</text>
+<circle cx="360" cy="315" r="115"
+fill="#c6bde3" stroke="#fff" stroke-width="4"/>
+<text class="centre" x="360" y="307">Material</text>
+<text class="centre" x="360" y="340">Sustainability</text>
+</svg>
