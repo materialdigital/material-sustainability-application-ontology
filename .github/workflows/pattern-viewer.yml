@@ -45,6 +45,11 @@ jobs:
             "playwright==1.55.0" "pyshacl>=0.30,<1"
           python -m playwright install --with-deps chromium
 
+      - name: Test static-site reference resolution
+        run: |
+          python -m unittest discover \
+            -s docs/pattern-viewer -p 'test_*.py' -v
+
       - name: Validate asserted Pattern 1 and Pattern 2 application profiles
         run: |
           python patterns/component-end-of-use-provenance/validation/run_queries.py
