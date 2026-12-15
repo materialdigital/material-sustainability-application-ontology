@@ -162,7 +162,8 @@ jobs:
     name: Build & deploy docs
     needs: check
     if: needs.check.outputs.ontology-exists == 'true'
-    runs-on: ubuntu-latest
+    # Playwright 1.55.0 supports Ubuntu 24.04; ubuntu-latest is now 26.04.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Checkout repository
