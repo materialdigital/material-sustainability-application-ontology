@@ -84,7 +84,9 @@ dpp-info:ProductQuality a owl:Class ;
     dcterms:source dpp-info: ;
     rdfs:comment "A piece of DPP information about a quality of a product."@en ;
     rdfs:subClassOf dpp-info:DPPInformation ;
-    skos:editorialNote "This class covers information about a quality. The described quality is a separate entity in the BFO quality branch."@en .
+    skos:altLabel "product quality information"@en ;
+    skos:editorialNote "This class covers information about a quality. The described quality is a separate entity in the BFO quality branch."@en ,
+        "The alternative label is a MatSus display aid. Use general DPP information for an assessment whose subject is a circular-economy disposition."@en .
 
 dpp-info:certificateDocument a owl:ObjectProperty ;
     rdfs:label "certificate document"@en ;
