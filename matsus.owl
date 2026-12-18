@@ -6563,6 +6563,8 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
         <dcterms:source rdf:resource="http://w3id.org/dppo/ontology/dpp-info/"/>
         <rdfs:comment xml:lang="en">A piece of DPP information about a quality of a product.</rdfs:comment>
         <rdfs:label xml:lang="en">Product quality</rdfs:label>
+        <skos:altLabel xml:lang="en">product quality information</skos:altLabel>
+        <skos:editorialNote xml:lang="en">The alternative label is a MatSus display aid. Use general DPP information for an assessment whose subject is a circular-economy disposition.</skos:editorialNote>
         <skos:editorialNote xml:lang="en">This class covers information about a quality. The described quality is a separate entity in the BFO quality branch.</skos:editorialNote>
     </owl:Class>
     
@@ -6623,6 +6625,19 @@ More formally, the value of a physical quantity Q with respect to a unit (U) is 
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/IAO_0000027"/>
         <rdfs:label xml:lang="en">file data item</rdfs:label>
         <skos:definition xml:lang="en">A file data item is a data item that represents a file stored on a hard drive. It might also include essential attributes like its name, location, download URL, size, type, and timestamps for creation, modification, and access. It might also capture permissions and ownership details to control how the file can be accessed or modified.</skos:definition>
+    </owl:Class>
+    
+
+
+    <!-- https://w3id.org/pmd/automatce/AUTOMATCE_0010074 -->
+
+    <owl:Class rdf:about="https://w3id.org/pmd/automatce/AUTOMATCE_0010074">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000016"/>
+        <dcterms:source rdf:resource="https://github.com/materialdigital/automatce/blob/3a50735f8ed6fcb3caa94db1838337d60fa98fd4/src/ontology/components/automatce-dismantling_information.owl"/>
+        <rdfs:label xml:lang="en">product quality</rdfs:label>
+        <skos:altLabel xml:lang="en">product quality disposition</skos:altLabel>
+        <skos:definition xml:lang="en">A disposition of a product or component to satisfy requirements for an intended circular economy route, based on relevant condition, completeness, functional, and standard-based criteria.</skos:definition>
+        <skos:editorialNote xml:lang="en">The alternative label is a MatSus display aid. The disposition inheres in the product or component. An assessment record can be about that disposition.</skos:editorialNote>
     </owl:Class>
     
 
@@ -33672,8 +33687,10 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
     <owl:Class rdf:about="https://w3id.org/pmd/matsus/MATSUS_0000002">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/matsus/MATSUS_0000001"/>
         <rdfs:label xml:lang="en">recycled material</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010006"/>
         <skos:definition xml:lang="en">A recovered material produced through a recycling process in which waste material is reprocessed into a product, material, or substance for its original or another purpose.</skos:definition>
         <skos:editorialNote xml:lang="en">Recycled and secondary material can overlap. No disjointness between them is asserted.</skos:editorialNote>
+        <skos:editorialNote xml:lang="en">Waste production residues and discarded products can yield recycled material when they are actually reprocessed by recycling. Mere collection or the potential for recycling is insufficient. A recycled-content share measures a proportion and is represented separately from the recycled material itself.</skos:editorialNote>
     </owl:Class>
     
 
@@ -33683,8 +33700,11 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
     <owl:Class rdf:about="https://w3id.org/pmd/matsus/MATSUS_0000003">
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/matsus/MATSUS_0000001"/>
         <rdfs:label xml:lang="en">secondary material</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010127"/>
         <skos:definition xml:lang="en">A recovered material suitable for use in manufacturing or material processing instead of or alongside virgin material.</skos:definition>
+        <skos:editorialNote xml:lang="en">MatSus requires recovery and suitability for use instead of or alongside virgin material. AutoMatCE describes an intention to substitute primary material. Origin as a by-product or production residue alone does not establish recovery or suitability.</skos:editorialNote>
         <skos:editorialNote xml:lang="en">Secondary material is a positive recovery-derived category rather than the complement of virgin material. It may also be recycled material.</skos:editorialNote>
+        <skos:example xml:lang="en">Recovered aluminium alloy verified against a foundry specification and suitable for blending with virgin alloy feedstock.</skos:example>
     </owl:Class>
     
 
@@ -34109,7 +34129,9 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
         <rdfs:subClassOf rdf:resource="https://w3id.org/pmd/co/PMD_0000000"/>
         <rdfs:comment xml:lang="en">Primary material includes material obtained through extraction or harvesting and any subsequent processing of natural-resource inputs. In circular-economy usage, it is contrasted with material originating from recovery or recycling.</rdfs:comment>
         <rdfs:label xml:lang="en">primary material</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010128"/>
         <skos:definition xml:lang="en">A material produced from natural resources without recovered material as its material source.</skos:definition>
+        <skos:editorialNote xml:lang="en">MatSus classifies primary material by provenance. AutoMatCE additionally requires first use in a production process. Natural-resource-derived stock awaiting first use can already qualify under the MatSus definition.</skos:editorialNote>
         <skos:editorialNote xml:lang="en">The definition uses the provenance-based sense of primary material in European circular-economy discourse. MatSus asserts no equivalence, disjointness or hierarchy between primary and virgin material.</skos:editorialNote>
     </owl:Class>
     
@@ -34643,8 +34665,10 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
     <owl:Class rdf:about="https://w3id.org/pmd/matsus/MATSUS_0000086">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000016"/>
         <rdfs:label xml:lang="en">reusability</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010076"/>
         <skos:definition xml:lang="en">A disposition of a material entity to be used again for a specified purpose without material reprocessing under stated conditions.</skos:definition>
         <skos:editorialNote xml:lang="en">Bearers may include objects, aggregates and portions of matter. Distinguish capability from actual reuse and designation for reuse. EU Waste Framework Directive reuse terminology is narrower, focusing on non-waste products or components reused for the same purpose.</skos:editorialNote>
+        <skos:editorialNote xml:lang="en">State the intended purpose and the technical, safety and quality conditions relevant to the physical capability. AutoMatCE focuses on products or components in their original function and includes legal constraints. Record regulatory eligibility and actual reuse separately from the capability.</skos:editorialNote>
         <skos:example xml:lang="en">A recovered component suitable for further use after inspection.</skos:example>
     </owl:Class>
     
@@ -34655,8 +34679,10 @@ European Commission: Directorate-General for Research and Innovation, Biodegrada
     <owl:Class rdf:about="https://w3id.org/pmd/matsus/MATSUS_0000087">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/BFO_0000016"/>
         <rdfs:label xml:lang="en">remanufacturability</rdfs:label>
+        <rdfs:seeAlso rdf:resource="https://w3id.org/pmd/automatce/AUTOMATCE_0010231"/>
         <skos:definition xml:lang="en">A disposition of a used material entity to undergo reprocessing that produces a product meeting equivalent-new performance and quality requirements under specified conditions.</skos:definition>
         <skos:editorialNote xml:lang="en">Interpret consistently with MatSus remanufacturing process MATSUS_0000036. Do not assert equivalence with the distinct remanufacturing definition in Regulation (EU) 2024/1781. Typical bearers are used products and components.</skos:editorialNote>
+        <skos:editorialNote xml:lang="en">Manufactured materials can themselves constitute products or components. Reprocessing them into new feedstock through recycling is distinct from remanufacturing to equivalent-new performance and quality. AutoMatCE focuses on products or components restored to a specified performance or quality state, which need not be equivalent to new.</skos:editorialNote>
         <skos:example xml:lang="en">A used industrial component suitable for remanufacturing to equivalent-new requirements.</skos:example>
     </owl:Class>
     
