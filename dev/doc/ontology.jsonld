@@ -26415,7 +26415,14 @@
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://w3id.org/dppo/ontology/dpp-info/DPPInformation"
   } ],
+  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
+    "@language" : "en",
+    "@value" : "product quality information"
+  } ],
   "http://www.w3.org/2004/02/skos/core#editorialNote" : [ {
+    "@language" : "en",
+    "@value" : "The alternative label is a MatSus display aid. Use general DPP information for an assessment whose subject is a circular-economy disposition."
+  }, {
     "@language" : "en",
     "@value" : "This class covers information about a quality. The described quality is a separate entity in the BFO quality branch."
   } ]
@@ -27114,6 +27121,31 @@
   "@id" : "https://orcid.org/0009-0003-1503-4422",
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@value" : "Kamilla Zaripova"
+  } ]
+}, {
+  "@id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010074",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://purl.org/dc/terms/source" : [ {
+    "@id" : "https://github.com/materialdigital/automatce/blob/3a50735f8ed6fcb3caa94db1838337d60fa98fd4/src/ontology/components/automatce-dismantling_information.owl"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#label" : [ {
+    "@language" : "en",
+    "@value" : "product quality"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
+    "@id" : "http://purl.obolibrary.org/obo/BFO_0000016"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#altLabel" : [ {
+    "@language" : "en",
+    "@value" : "product quality disposition"
+  } ],
+  "http://www.w3.org/2004/02/skos/core#definition" : [ {
+    "@language" : "en",
+    "@value" : "A disposition of a product or component to satisfy requirements for an intended circular economy route, based on relevant condition, completeness, functional, and standard-based criteria."
+  } ],
+  "http://www.w3.org/2004/02/skos/core#editorialNote" : [ {
+    "@language" : "en",
+    "@value" : "The alternative label is a MatSus display aid. The disposition inheres in the product or component. An assessment record can be about that disposition."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/co/PMD_0000000",
@@ -61957,6 +61989,9 @@
     "@language" : "en",
     "@value" : "recycled material"
   } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010006"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/matsus/MATSUS_0000001"
   } ],
@@ -61967,6 +62002,9 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote" : [ {
     "@language" : "en",
     "@value" : "Recycled and secondary material can overlap. No disjointness between them is asserted."
+  }, {
+    "@language" : "en",
+    "@value" : "Waste production residues and discarded products can yield recycled material when they are actually reprocessed by recycling. Mere collection or the potential for recycling is insufficient. A recycled-content share measures a proportion and is represented separately from the recycled material itself."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/matsus/MATSUS_0000003",
@@ -61974,6 +62012,9 @@
   "http://www.w3.org/2000/01/rdf-schema#label" : [ {
     "@language" : "en",
     "@value" : "secondary material"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010127"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/matsus/MATSUS_0000001"
@@ -61984,7 +62025,14 @@
   } ],
   "http://www.w3.org/2004/02/skos/core#editorialNote" : [ {
     "@language" : "en",
+    "@value" : "MatSus requires recovery and suitability for use instead of or alongside virgin material. AutoMatCE describes an intention to substitute primary material. Origin as a by-product or production residue alone does not establish recovery or suitability."
+  }, {
+    "@language" : "en",
     "@value" : "Secondary material is a positive recovery-derived category rather than the complement of virgin material. It may also be recycled material."
+  } ],
+  "http://www.w3.org/2004/02/skos/core#example" : [ {
+    "@language" : "en",
+    "@value" : "Recovered aluminium alloy verified against a foundry specification and suitable for blending with virgin alloy feedstock."
   } ]
 }, {
   "@id" : "https://w3id.org/pmd/matsus/MATSUS_0000004",
@@ -62670,6 +62718,9 @@
     "@language" : "en",
     "@value" : "primary material"
   } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010128"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "https://w3id.org/pmd/co/PMD_0000000"
   } ],
@@ -62678,6 +62729,9 @@
     "@value" : "A material produced from natural resources without recovered material as its material source."
   } ],
   "http://www.w3.org/2004/02/skos/core#editorialNote" : [ {
+    "@language" : "en",
+    "@value" : "MatSus classifies primary material by provenance. AutoMatCE additionally requires first use in a production process. Natural-resource-derived stock awaiting first use can already qualify under the MatSus definition."
+  }, {
     "@language" : "en",
     "@value" : "The definition uses the provenance-based sense of primary material in European circular-economy discourse. MatSus asserts no equivalence, disjointness or hierarchy between primary and virgin material."
   } ]
@@ -63658,6 +63712,9 @@
     "@language" : "en",
     "@value" : "reusability"
   } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010076"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000016"
   } ],
@@ -63668,6 +63725,9 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote" : [ {
     "@language" : "en",
     "@value" : "Bearers may include objects, aggregates and portions of matter. Distinguish capability from actual reuse and designation for reuse. EU Waste Framework Directive reuse terminology is narrower, focusing on non-waste products or components reused for the same purpose."
+  }, {
+    "@language" : "en",
+    "@value" : "State the intended purpose and the technical, safety and quality conditions relevant to the physical capability. AutoMatCE focuses on products or components in their original function and includes legal constraints. Record regulatory eligibility and actual reuse separately from the capability."
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",
@@ -63680,6 +63740,9 @@
     "@language" : "en",
     "@value" : "remanufacturability"
   } ],
+  "http://www.w3.org/2000/01/rdf-schema#seeAlso" : [ {
+    "@id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010231"
+  } ],
   "http://www.w3.org/2000/01/rdf-schema#subClassOf" : [ {
     "@id" : "http://purl.obolibrary.org/obo/BFO_0000016"
   } ],
@@ -63690,6 +63753,9 @@
   "http://www.w3.org/2004/02/skos/core#editorialNote" : [ {
     "@language" : "en",
     "@value" : "Interpret consistently with MatSus remanufacturing process MATSUS_0000036. Do not assert equivalence with the distinct remanufacturing definition in Regulation (EU) 2024/1781. Typical bearers are used products and components."
+  }, {
+    "@language" : "en",
+    "@value" : "Manufactured materials can themselves constitute products or components. Reprocessing them into new feedstock through recycling is distinct from remanufacturing to equivalent-new performance and quality. AutoMatCE focuses on products or components restored to a specified performance or quality state, which need not be equivalent to new."
   } ],
   "http://www.w3.org/2004/02/skos/core#example" : [ {
     "@language" : "en",

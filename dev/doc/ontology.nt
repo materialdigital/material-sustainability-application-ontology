@@ -4435,6 +4435,8 @@ _:genid253 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <http://w3id.org/dppo/ontology/dpp-info/ProductQuality> <http://purl.org/dc/terms/source> <http://w3id.org/dppo/ontology/dpp-info/> .
 <http://w3id.org/dppo/ontology/dpp-info/ProductQuality> <http://www.w3.org/2000/01/rdf-schema#comment> "A piece of DPP information about a quality of a product."@en .
 <http://w3id.org/dppo/ontology/dpp-info/ProductQuality> <http://www.w3.org/2000/01/rdf-schema#label> "Product quality"@en .
+<http://w3id.org/dppo/ontology/dpp-info/ProductQuality> <http://www.w3.org/2004/02/skos/core#altLabel> "product quality information"@en .
+<http://w3id.org/dppo/ontology/dpp-info/ProductQuality> <http://www.w3.org/2004/02/skos/core#editorialNote> "The alternative label is a MatSus display aid. Use general DPP information for an assessment whose subject is a circular-economy disposition."@en .
 <http://w3id.org/dppo/ontology/dpp-info/ProductQuality> <http://www.w3.org/2004/02/skos/core#editorialNote> "This class covers information about a quality. The described quality is a separate entity in the BFO quality branch."@en .
 # 
 # http://w3id.org/dppo/ontology/dpp-info/RepairInstruction
@@ -4475,6 +4477,15 @@ _:genid253 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/
 <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000027> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/IAO_0000027> .
 <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000027> <http://www.w3.org/2000/01/rdf-schema#label> "file data item"@en .
 <https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000027> <http://www.w3.org/2004/02/skos/core#definition> "A file data item is a data item that represents a file stored on a hard drive. It might also include essential attributes like its name, location, download URL, size, type, and timestamps for creation, modification, and access. It might also capture permissions and ownership details to control how the file can be accessed or modified."@en .
+# 
+# https://w3id.org/pmd/automatce/AUTOMATCE_0010074
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010074> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010074> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/BFO_0000016> .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010074> <http://purl.org/dc/terms/source> <https://github.com/materialdigital/automatce/blob/3a50735f8ed6fcb3caa94db1838337d60fa98fd4/src/ontology/components/automatce-dismantling_information.owl> .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010074> <http://www.w3.org/2000/01/rdf-schema#label> "product quality"@en .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010074> <http://www.w3.org/2004/02/skos/core#altLabel> "product quality disposition"@en .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010074> <http://www.w3.org/2004/02/skos/core#definition> "A disposition of a product or component to satisfy requirements for an intended circular economy route, based on relevant condition, completeness, functional, and standard-based criteria."@en .
+<https://w3id.org/pmd/automatce/AUTOMATCE_0010074> <http://www.w3.org/2004/02/skos/core#editorialNote> "The alternative label is a MatSus display aid. The disposition inheres in the product or component. An assessment record can be about that disposition."@en .
 # 
 # https://w3id.org/pmd/co/PMD_0000000
 <https://w3id.org/pmd/co/PMD_0000000> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -25997,15 +26008,20 @@ _:genid3377 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://w3id.org/pmd/matsus/MATSUS_0000002> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/pmd/matsus/MATSUS_0000002> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/matsus/MATSUS_0000001> .
 <https://w3id.org/pmd/matsus/MATSUS_0000002> <http://www.w3.org/2000/01/rdf-schema#label> "recycled material"@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000002> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://w3id.org/pmd/automatce/AUTOMATCE_0010006> .
 <https://w3id.org/pmd/matsus/MATSUS_0000002> <http://www.w3.org/2004/02/skos/core#definition> "A recovered material produced through a recycling process in which waste material is reprocessed into a product, material, or substance for its original or another purpose."@en .
 <https://w3id.org/pmd/matsus/MATSUS_0000002> <http://www.w3.org/2004/02/skos/core#editorialNote> "Recycled and secondary material can overlap. No disjointness between them is asserted."@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000002> <http://www.w3.org/2004/02/skos/core#editorialNote> "Waste production residues and discarded products can yield recycled material when they are actually reprocessed by recycling. Mere collection or the potential for recycling is insufficient. A recycled-content share measures a proportion and is represented separately from the recycled material itself."@en .
 # 
 # https://w3id.org/pmd/matsus/MATSUS_0000003
 <https://w3id.org/pmd/matsus/MATSUS_0000003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/pmd/matsus/MATSUS_0000003> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/matsus/MATSUS_0000001> .
 <https://w3id.org/pmd/matsus/MATSUS_0000003> <http://www.w3.org/2000/01/rdf-schema#label> "secondary material"@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000003> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://w3id.org/pmd/automatce/AUTOMATCE_0010127> .
 <https://w3id.org/pmd/matsus/MATSUS_0000003> <http://www.w3.org/2004/02/skos/core#definition> "A recovered material suitable for use in manufacturing or material processing instead of or alongside virgin material."@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000003> <http://www.w3.org/2004/02/skos/core#editorialNote> "MatSus requires recovery and suitability for use instead of or alongside virgin material. AutoMatCE describes an intention to substitute primary material. Origin as a by-product or production residue alone does not establish recovery or suitability."@en .
 <https://w3id.org/pmd/matsus/MATSUS_0000003> <http://www.w3.org/2004/02/skos/core#editorialNote> "Secondary material is a positive recovery-derived category rather than the complement of virgin material. It may also be recycled material."@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000003> <http://www.w3.org/2004/02/skos/core#example> "Recovered aluminium alloy verified against a foundry specification and suitable for blending with virgin alloy feedstock."@en .
 # 
 # https://w3id.org/pmd/matsus/MATSUS_0000004
 <https://w3id.org/pmd/matsus/MATSUS_0000004> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
@@ -26278,7 +26294,9 @@ _:genid3379 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://w3id.org/pmd/matsus/MATSUS_0000040> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/pmd/co/PMD_0000000> .
 <https://w3id.org/pmd/matsus/MATSUS_0000040> <http://www.w3.org/2000/01/rdf-schema#comment> "Primary material includes material obtained through extraction or harvesting and any subsequent processing of natural-resource inputs. In circular-economy usage, it is contrasted with material originating from recovery or recycling."@en .
 <https://w3id.org/pmd/matsus/MATSUS_0000040> <http://www.w3.org/2000/01/rdf-schema#label> "primary material"@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000040> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://w3id.org/pmd/automatce/AUTOMATCE_0010128> .
 <https://w3id.org/pmd/matsus/MATSUS_0000040> <http://www.w3.org/2004/02/skos/core#definition> "A material produced from natural resources without recovered material as its material source."@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000040> <http://www.w3.org/2004/02/skos/core#editorialNote> "MatSus classifies primary material by provenance. AutoMatCE additionally requires first use in a production process. Natural-resource-derived stock awaiting first use can already qualify under the MatSus definition."@en .
 <https://w3id.org/pmd/matsus/MATSUS_0000040> <http://www.w3.org/2004/02/skos/core#editorialNote> "The definition uses the provenance-based sense of primary material in European circular-economy discourse. MatSus asserts no equivalence, disjointness or hierarchy between primary and virgin material."@en .
 # 
 # https://w3id.org/pmd/matsus/MATSUS_0000041
@@ -26638,16 +26656,20 @@ _:genid3388 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org
 <https://w3id.org/pmd/matsus/MATSUS_0000086> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/pmd/matsus/MATSUS_0000086> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/BFO_0000016> .
 <https://w3id.org/pmd/matsus/MATSUS_0000086> <http://www.w3.org/2000/01/rdf-schema#label> "reusability"@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000086> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://w3id.org/pmd/automatce/AUTOMATCE_0010076> .
 <https://w3id.org/pmd/matsus/MATSUS_0000086> <http://www.w3.org/2004/02/skos/core#definition> "A disposition of a material entity to be used again for a specified purpose without material reprocessing under stated conditions."@en .
 <https://w3id.org/pmd/matsus/MATSUS_0000086> <http://www.w3.org/2004/02/skos/core#editorialNote> "Bearers may include objects, aggregates and portions of matter. Distinguish capability from actual reuse and designation for reuse. EU Waste Framework Directive reuse terminology is narrower, focusing on non-waste products or components reused for the same purpose."@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000086> <http://www.w3.org/2004/02/skos/core#editorialNote> "State the intended purpose and the technical, safety and quality conditions relevant to the physical capability. AutoMatCE focuses on products or components in their original function and includes legal constraints. Record regulatory eligibility and actual reuse separately from the capability."@en .
 <https://w3id.org/pmd/matsus/MATSUS_0000086> <http://www.w3.org/2004/02/skos/core#example> "A recovered component suitable for further use after inspection."@en .
 # 
 # https://w3id.org/pmd/matsus/MATSUS_0000087
 <https://w3id.org/pmd/matsus/MATSUS_0000087> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <https://w3id.org/pmd/matsus/MATSUS_0000087> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://purl.obolibrary.org/obo/BFO_0000016> .
 <https://w3id.org/pmd/matsus/MATSUS_0000087> <http://www.w3.org/2000/01/rdf-schema#label> "remanufacturability"@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000087> <http://www.w3.org/2000/01/rdf-schema#seeAlso> <https://w3id.org/pmd/automatce/AUTOMATCE_0010231> .
 <https://w3id.org/pmd/matsus/MATSUS_0000087> <http://www.w3.org/2004/02/skos/core#definition> "A disposition of a used material entity to undergo reprocessing that produces a product meeting equivalent-new performance and quality requirements under specified conditions."@en .
 <https://w3id.org/pmd/matsus/MATSUS_0000087> <http://www.w3.org/2004/02/skos/core#editorialNote> "Interpret consistently with MatSus remanufacturing process MATSUS_0000036. Do not assert equivalence with the distinct remanufacturing definition in Regulation (EU) 2024/1781. Typical bearers are used products and components."@en .
+<https://w3id.org/pmd/matsus/MATSUS_0000087> <http://www.w3.org/2004/02/skos/core#editorialNote> "Manufactured materials can themselves constitute products or components. Reprocessing them into new feedstock through recycling is distinct from remanufacturing to equivalent-new performance and quality. AutoMatCE focuses on products or components restored to a specified performance or quality state, which need not be equivalent to new."@en .
 <https://w3id.org/pmd/matsus/MATSUS_0000087> <http://www.w3.org/2004/02/skos/core#example> "A used industrial component suitable for remanufacturing to equivalent-new requirements."@en .
 # 
 # https://w3id.org/pmd/matsus/MATSUS_0000088
