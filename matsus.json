@@ -3105,6 +3105,12 @@
           "pred" : "http://purl.org/dc/terms/source",
           "val" : "http://w3id.org/dppo/ontology/dpp-info/"
         }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "product quality information"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
+          "val" : "The alternative label is a MatSus display aid. Use general DPP information for an assessment whose subject is a circular-economy disposition."
+        }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
           "val" : "This class covers information about a quality. The described quality is a separate entity in the BFO quality branch."
         } ]
@@ -3176,6 +3182,25 @@
         "basicPropertyValues" : [ {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "A file data item is a data item that represents a file stored on a hard drive. It might also include essential attributes like its name, location, download URL, size, type, and timestamps for creation, modification, and access. It might also capture permissions and ownership details to control how the file can be accessed or modified."
+        } ]
+      }
+    }, {
+      "id" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010074",
+      "lbl" : "product quality",
+      "type" : "CLASS",
+      "meta" : {
+        "basicPropertyValues" : [ {
+          "pred" : "http://purl.org/dc/terms/source",
+          "val" : "https://github.com/materialdigital/automatce/blob/3a50735f8ed6fcb3caa94db1838337d60fa98fd4/src/ontology/components/automatce-dismantling_information.owl"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#altLabel",
+          "val" : "product quality disposition"
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#definition",
+          "val" : "A disposition of a product or component to satisfy requirements for an intended circular economy route, based on relevant condition, completeness, functional, and standard-based criteria."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
+          "val" : "The alternative label is a MatSus display aid. The disposition inheres in the product or component. An assessment record can be about that disposition."
         } ]
       }
     }, {
@@ -26011,11 +26036,17 @@
       "type" : "CLASS",
       "meta" : {
         "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010006"
+        }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "A recovered material produced through a recycling process in which waste material is reprocessed into a product, material, or substance for its original or another purpose."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
           "val" : "Recycled and secondary material can overlap. No disjointness between them is asserted."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
+          "val" : "Waste production residues and discarded products can yield recycled material when they are actually reprocessed by recycling. Mere collection or the potential for recycling is insufficient. A recycled-content share measures a proportion and is represented separately from the recycled material itself."
         } ]
       }
     }, {
@@ -26024,11 +26055,20 @@
       "type" : "CLASS",
       "meta" : {
         "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010127"
+        }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "A recovered material suitable for use in manufacturing or material processing instead of or alongside virgin material."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
+          "val" : "MatSus requires recovery and suitability for use instead of or alongside virgin material. AutoMatCE describes an intention to substitute primary material. Origin as a by-product or production residue alone does not establish recovery or suitability."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
           "val" : "Secondary material is a positive recovery-derived category rather than the complement of virgin material. It may also be recycled material."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#example",
+          "val" : "Recovered aluminium alloy verified against a foundry specification and suitable for blending with virgin alloy feedstock."
         } ]
       }
     }, {
@@ -26519,8 +26559,14 @@
       "meta" : {
         "comments" : [ "Primary material includes material obtained through extraction or harvesting and any subsequent processing of natural-resource inputs. In circular-economy usage, it is contrasted with material originating from recovery or recycling." ],
         "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010128"
+        }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "A material produced from natural resources without recovered material as its material source."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
+          "val" : "MatSus classifies primary material by provenance. AutoMatCE additionally requires first use in a production process. Natural-resource-derived stock awaiting first use can already qualify under the MatSus definition."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
           "val" : "The definition uses the provenance-based sense of primary material in European circular-economy discourse. MatSus asserts no equivalence, disjointness or hierarchy between primary and virgin material."
@@ -27154,11 +27200,17 @@
       "type" : "CLASS",
       "meta" : {
         "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010076"
+        }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "A disposition of a material entity to be used again for a specified purpose without material reprocessing under stated conditions."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
           "val" : "Bearers may include objects, aggregates and portions of matter. Distinguish capability from actual reuse and designation for reuse. EU Waste Framework Directive reuse terminology is narrower, focusing on non-waste products or components reused for the same purpose."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
+          "val" : "State the intended purpose and the technical, safety and quality conditions relevant to the physical capability. AutoMatCE focuses on products or components in their original function and includes legal constraints. Record regulatory eligibility and actual reuse separately from the capability."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#example",
           "val" : "A recovered component suitable for further use after inspection."
@@ -27170,11 +27222,17 @@
       "type" : "CLASS",
       "meta" : {
         "basicPropertyValues" : [ {
+          "pred" : "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+          "val" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010231"
+        }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#definition",
           "val" : "A disposition of a used material entity to undergo reprocessing that produces a product meeting equivalent-new performance and quality requirements under specified conditions."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
           "val" : "Interpret consistently with MatSus remanufacturing process MATSUS_0000036. Do not assert equivalence with the distinct remanufacturing definition in Regulation (EU) 2024/1781. Typical bearers are used products and components."
+        }, {
+          "pred" : "http://www.w3.org/2004/02/skos/core#editorialNote",
+          "val" : "Manufactured materials can themselves constitute products or components. Reprocessing them into new feedstock through recycling is distinct from remanufacturing to equivalent-new performance and quality. AutoMatCE focuses on products or components restored to a specified performance or quality state, which need not be equivalent to new."
         }, {
           "pred" : "http://www.w3.org/2004/02/skos/core#example",
           "val" : "A used industrial component suitable for remanufacturing to equivalent-new requirements."
@@ -32647,6 +32705,10 @@
       "sub" : "https://nfdi.fiz-karlsruhe.de/ontology/NFDI_0000027",
       "pred" : "is_a",
       "obj" : "http://purl.obolibrary.org/obo/IAO_0000027"
+    }, {
+      "sub" : "https://w3id.org/pmd/automatce/AUTOMATCE_0010074",
+      "pred" : "is_a",
+      "obj" : "http://purl.obolibrary.org/obo/BFO_0000016"
     }, {
       "sub" : "https://w3id.org/pmd/co/PMD_0000001",
       "pred" : "is_a",
